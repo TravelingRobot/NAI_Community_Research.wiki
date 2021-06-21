@@ -112,7 +112,7 @@ New Author's Note (at insertion -4, closer to front of context and thus more lik
 
 *(Zaltys cautioned against the use of ```[ Editor's Note: ...]``` - the training set has no mention of "Editor's note", but many mentions of "Author's note" so using ```[ Author's Note: ...]``` for both A/N and the "Editor's note" should prove stronger. Think of it as one Author's note distributed over context. Still needs to be confirmed by testing though.)*
 
-### Should I split up entries over different positions (like in EWIJSON Featherlite/Futureman)?
+### Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
 Not much research on it yet I believe...
 
 ## Various Lore tricks
