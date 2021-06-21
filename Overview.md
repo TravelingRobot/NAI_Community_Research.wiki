@@ -116,7 +116,7 @@ Not much research on it yet I believe...
 ### Symbols & Punctuation
 * Binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
     * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
-* & still seems to work as 'and' or for lists instead of "," (as in CAT<nip>, etc.) (Noli, Shincore)
+* & still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
 
 # Author's Note<a name="authors-note" />
 * Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?
