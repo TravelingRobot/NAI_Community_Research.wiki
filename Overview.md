@@ -60,7 +60,7 @@ Using [] seems to work best.
 [ Lydia projects herself throughout shuttle interior, her avatar luminescent pink hologram]\
 [ Lydia is unfamiliar with you]
 ```
-## Regex magic for lore keys
+## Regex magic for lore keys<a name="regex" />
 * Important to note: *Regular* keys are case-insensitive, but *regex keys* are not. Flags are now supported so you can just add the *i* flag to make regex keys case-insensitve ```/giraffe/i```
 * Using placeholder with regex (Yaflow): you need the $ before regex too so: ```$/${name}/```
 * Regex AND pattern (Valahraban): Matches a paragraph with the 3 (or less, or more) words in any order. ```/^(?=.*word1)(?=.*word2)(?=.*word3).*$/```
