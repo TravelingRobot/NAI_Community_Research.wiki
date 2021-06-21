@@ -2,7 +2,7 @@
 [The tl;dr (for new users)](#the-tl-dr)\
 [Lore formats](#lore-formats)\
 [Author's Note](#authors-note)\
-[Instructions to the AI](#instructions-ai)
+[Instructions to the AI](#instructions-ai)\
 [Generation Settings](#generation-settings)
 
 # The tl;dr (for new users)<a name="the-tl-dr" />
