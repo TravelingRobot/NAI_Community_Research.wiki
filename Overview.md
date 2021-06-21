@@ -95,15 +95,19 @@ Not much research on it yet I believe...
 * Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
 
 # Author's Note<a name="authors-note" />
-* Not too much research into it I believe (apart from  what we already had for AID)?
+* Not too much research into good keywords to use it I believe (apart from  what we already had for AID)?
+## Example A/Ns
+(from Shincore)\
+```[use first person perspective;setting: modern day USA;writing style: strikingly vivid, descriptive, inventive, talkative;format: rewrite input text in detailed and verbose purple prose;genre: LITEROTICA;rating: XXX-rated;content warning: ...;storyline: ...]```
 
 # Instructions to the AI<a name="instructions-ai" />
 You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
 
 # Generation settings<a name="generation-settings" />
+Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there
 ## Monky's preferred settings
-"(currently slightly prone to being repetitive after a few paragraphs of AI output);"
+>(currently slightly prone to being repetitive after a few paragraphs of AI output)
 
 Variable|Setting
 -|-
@@ -116,3 +120,18 @@ Tail-Free Sampling|0.5
 Repition Penalty|1.2
 Repition Penalty Range|512
 Repitition Penalty Slope|4.05
+
+## Shincore's settings 
+> (alteration of Monkys)
+
+Variable|Setting
+-|-
+Randomness|0.8
+Max Output Length|60
+Min Output Length|30
+Top-K Sampling|disabled
+Nucleus|disabled
+Tail-Free Sampling|0.8
+Repition Penalty|1.3
+Repition Penalty Range|512
+Repitition Penalty Slope|2.97
