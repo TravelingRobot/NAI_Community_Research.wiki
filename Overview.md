@@ -157,7 +157,7 @@ Tone: (not too strong)
 * [ Input: ...]
 * [ Action: ...]
 * [ Setting: ...]
-* [ Event: ...] (very strong, *but* it seems the AI doesn't describe it, the AI assumes it happened. For example if you want an Event where a person is hit by a lightning bolt, the story is likely to continue after it is assumed to have been described and happened. This obviously limits the usefulness of this command.)
+* [ Event: ...] (very strong, *but* might not always have the AI describe the event, instead the AI might assume it happened.)
 * [ Describe: ...]
 * [ POV: ...]
 * [ Do: ...] (also see below, assumes protagonist) 
@@ -165,12 +165,11 @@ Tone: (not too strong)
 
 ## Director's note for a COYA style (Rando)
 You can also use this to mimic AID's COYA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
-Initially this was used in combination with the following in memory:
+This might be reinforced with the following in memory:
 ```
 [ Rewrite Input text in prose and the story continues.]
 [ Rewrite Say text in dialogue and the story continues.]
 ```
-But it seems like even these instructions are not strictly necessary? (Needs confirmation)
 
 # Generation settings<a name="generation-settings" />
 Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there. (Note that NAI let's you easily import/export generation settings. I only write them down here so we can begin to see patterns)
