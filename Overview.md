@@ -77,7 +77,7 @@ Using [] seems to work best.
 
 ## Where should I position entries?
 ### OPVAM's scaffolding system
-* uses sentence insertion
+* uses newline insertion
 
 Position|Priority|Reserve|Type
 -|-|-|-
