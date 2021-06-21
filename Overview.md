@@ -60,6 +60,12 @@ Using [] seems to work best.
 [ Lydia projects herself throughout shuttle interior, her avatar luminescent pink hologram]\
 [ Lydia is unfamiliar with you]
 ```
+## Regex magic for lore keys
+* Important to note: *Regular* keys are case-insensitive, but *regex keys* are not. Flags are now supported so you can just add the *i* flag to make regex keys case-insensitve ```/giraffe/i```
+* Using placeholder with regex (Yaflow): you need the $ before regex too so: ```$/${name}/```
+* Regex AND pattern (Valahraban): Matches a paragraph with the 3 (or less, or more) words in any order. ```/^(?=.*word1)(?=.*word2)(?=.*word3).*$/```
+* Regex NOT pattern 1 (Valahraban): Does *not* match a word if certain words are in front of it. ```/(?<!(Gold|Pink) )Rathian/``` matches "Rathian" only if it is not preceded by "Gold" or "Pink" (so "Gold Rathian" is not a match)
+* Regex NOT pattern 2 (Valahraban): Does *not* match a word if certain words are after it. ```/Deviant(?! (Rathalos|Rathian|Monster))/``` matches "Deviant" if not followed by "Rathalos", "Rathian" or "Monster" (so "Deviant Monster" is no match)
 
 ## Where should I position entries?
 ### OPVAM's scaffolding system
@@ -94,6 +100,8 @@ New Author's Note (at insertion -4, closer to front of context and thus more lik
 [ Theme: action]
 ```
 
+*(Zaltys cautioned against the use of ```[ Editor's Note: ...]``` - the training set has no mention of "Editor's note", but many mentions of "Author's note" so using ```[ Author's Note: ...]``` for both A/N and the "Editor's note" should prove stronger. Think of it as one Author's note distributed over context. Still needs to be confirmed by testing though.)*
+
 ### Should I split up entries over different positions (like in EWIJSON Featherlite/Futureman)?
 Not much research on it yet I believe...
 
@@ -108,7 +116,7 @@ Not much research on it yet I believe...
 ### Symbols & Punctuation
 * Binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
     * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
-* & still seems to work as 'and' (as in CAT<nip>, etc.) (Shincore)
+* & still seems to work as 'and' or for lists instead of "," (as in CAT<nip>, etc.) (Noli, Shincore)
 
 # Author's Note<a name="authors-note" />
 * Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?
@@ -143,7 +151,7 @@ storyline:
 * POV:
 
 ## Director's note for a COYA style (Rando)
-You can also use this to mimic AID's COYA style with [say/do: Your text] - no shitty fine-tune necessary!. (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
+You can also use this to mimic AID's COYA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
 Initially this was used in combination with the following in memory:
 ```
 [ Rewrite Input text in prose and the story continues.]
@@ -152,8 +160,9 @@ Initially this was used in combination with the following in memory:
 But it seems like even these instructions are not strictly necessary? (Needs confirmation)
 
 # Generation settings<a name="generation-settings" />
-Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there
-## Monky's preferred settings
+Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there. (Note that NAI let's you easily import/export generation settings. I only write them down here so we can begin to see patterns)
+
+## Monky's preferred settings 
 >(currently slightly prone to being repetitive after a few paragraphs of AI output)
 
 Variable|Setting
@@ -182,3 +191,17 @@ Tail-Free Sampling|0.8
 Repition Penalty|1.3
 Repition Penalty Range|512
 Repitition Penalty Slope|2.97
+
+## Vegetables are not geese settings
+
+Variable|Setting
+-|-
+Randomness|0.65
+Max Output Length|60
+Min Output Length|20
+Top-K Sampling|disabled
+Nucleus|disabled
+Tail-Free Sampling|0.5
+Repition Penalty|1.4
+Repition Penalty Range|512
+Repitition Penalty Slope|3.33
