@@ -143,12 +143,14 @@ storyline:
 ```[describe:a gun fight;]```
 
 ## List of confirmed commands for director notes (GruntBull)
-* Input:
-* Action:
-* Setting:
-* Event:
-* Describe:
-* POV:
+* [ Input: ...]
+* [ Action: ...]
+* [ Setting: ...]
+* [ Event: ...]
+* [ Describe: ...]
+* [ POV: ...]
+* [ Do: ...] (also see below, assumes protagonist) 
+* [ Say: ...] (weaker than the rest, but works. Also see below, assumes protagonist) 
 
 ## Director's note for a COYA style (Rando)
 You can also use this to mimic AID's COYA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
