@@ -97,7 +97,7 @@ Not much research on it yet I believe...
 # Author's Note<a name="authors-note" />
 * Not too much research into it I believe (apart from  what we already had for AID)?
 
-# Instrutions to the AI<a name="instructions-ai" />
+# Instructions to the AI<a name="instructions-ai" />
 You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
 
