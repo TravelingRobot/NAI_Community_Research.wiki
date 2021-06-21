@@ -77,7 +77,7 @@ Using [] seems to work best.
 * ~~Regex NOT pattern 1 (Valahraban): Does *not* match a word if certain words are in front of it. ```/(?<!(Gold|Pink) )Rathian/``` matches "Rathian" only if it is not preceded by "Gold" or "Pink" (so "Gold Rathian" is not a match)~~ (does work on some browser, but not on all. So this one might break for some people. Usage not recommended, especially if you want to share your lore entries *thanks for the heads-up Bunny!*)
 * Regex NOT pattern 2 (Valahraban): Does *not* match a word if certain words are after it. ```/Deviant(?! (Rathalos|Rathian|Monster))/``` matches "Deviant" if not followed by "Rathalos", "Rathian" or "Monster" (so "Deviant Monster" is no match)
 
-## Where should I position entries?
+## Where should I position entries?<a name="position" />
 ### OPVAM's scaffolding system
 * uses newline insertion
 
