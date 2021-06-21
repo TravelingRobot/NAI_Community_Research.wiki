@@ -141,7 +141,7 @@ scene:
 goal:
 situation:
 storyline:
-Tone: 
+Tone: (not too strong)
 ```
 ## Example
 (from Shincore)\
