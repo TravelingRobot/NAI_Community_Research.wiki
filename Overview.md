@@ -1,9 +1,17 @@
 # Table of Contents
+[Introduction](#Introduction)\
 [The tl;dr (for new users)](#the-tl-dr)\
 [Lore formats](#lore-formats)\
 [Author's Note](#authors-note)\
 [Instructions to the AI](#instructions-ai)\
 [Generation Settings](#generation-settings)
+
+# Introduction
+In here I try my best to pull together the key findings from people's research efforts in #community-research in the NAI discord. People are moving very fast and are discovering cool new things every day. However, I think at this point we need to start to pull everything together and the later we start the more work might be wasted.
+
+I am basically working backwards through the chat log, skimming the messages and trying to summarize what I think are key findings. Expect a ton of spelling mistakes and lots of stuff missing (there just is too much, I have to really skim through the chat logs). I cannot stress enough this is very very preliminary - use at your own risk!
+
+Mainly my hope is that this will assist people in their research efforts a bit and to provide something for people that like to use some experimental ideas until they are more definitely confirmed by testing (and then hopefully end up on the [NAI wiki](https://naidb.miraheze.org/wiki/Main_Page))
 
 # The tl;dr (for new users)<a name="the-tl-dr" />
 For now, write your entries in [concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F). Put [] around them. For entries longer than a few words, repeat the title word  of the entry or signal pronoun (he/she/it) every 10 tokens to make sure the AI does not "forget" what you are talking about.
@@ -120,10 +128,10 @@ Not much research on it yet I believe...
 
 # Author's Note<a name="authors-note" />
 * Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?
-## Shincore's A/N categories
+## A/N categories (Shincore, GruntBull)
 ```setting:
-writing style: strikingly vivd& descriptive& verbose
-format: rewrite input text in prose and the story continues
+writing style: (suggested by Shincore: "strikingly vivd& descriptive& verbose")
+format: (suggested by Shincore: "rewrite input text in prose and the story continues")
 theme: 
 author:
 focus:
@@ -133,8 +141,9 @@ scene:
 goal:
 situation:
 storyline:
+Tone: 
 ```
-### Example
+## Example
 (from Shincore)\
 ```[use first person perspective;setting: modern day USA;writing style: strikingly vivid, descriptive, inventive, talkative;format: rewrite input text in detailed and verbose purple prose;genre: LITEROTICA;rating: XXX-rated;content warning: ...;storyline: ...]```
 
@@ -142,7 +151,7 @@ storyline:
 * You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
 
-## List of confirmed commands for director notes (GruntBull)
+## List of confirmed commands for director notes (Monky & GruntBull)
 * [ Input: ...]
 * [ Action: ...]
 * [ Setting: ...]
