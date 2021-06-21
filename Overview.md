@@ -1,8 +1,15 @@
-# The tl;dr (for new users)
+# Table of Contents
+[The tl;dr (for new users)](#the-tl-dr)\
+[Lore formats](#lore-formats)\
+[Author's Note](#authors-note)\
+[Instructions to the AI](#instructions-ai)
+[Generation Settings](#generation-settings)
+
+# The tl;dr (for new users)<a name="the-tl-dr" />
 For now, write your entries in [concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F). Put [] around them. For entries longer than a few words, repeat the title word  of the entry or signal pronoun (he/she/it) every 10 tokens to make sure the AI does not "forget" what you are talking about.
 * Example: ```[ Mark's a 35 year old witty man. He is strong and has red hair.]```
 
-# Lore formats
+# Lore formats<a name="lore-formats" />
 ## Which format is better?
 First empirical results by Basileus suggest no significant difference between single paragraph or multi-line prose, JSON, single or multi-line caveman (*n* for each format = 100, *ps* > 0.2 (not corrected for multiple testing!))
 
@@ -87,14 +94,14 @@ Not much research on it yet I believe...
 ```[ Invisibility cloak makes user imperceptible, completely transparent& hidden from sight.]```
 * Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
 
-# Author's Note
+# Author's Note<a name="authors-note" />
 * Not too much research into it I believe (apart from  what we already had for AID)?
 
-# Instrutions to the AI
+# Instrutions to the AI<a name="instructions-ai" />
 You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
 
-# Generation settings
+# Generation settings<a name="generation-settings" />
 ## Monky's preferred settings
 "(currently slightly prone to being repetitive after a few paragraphs of AI output);"
 
