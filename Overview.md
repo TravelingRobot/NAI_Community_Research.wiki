@@ -17,7 +17,7 @@ Mainly my hope is that this will assist people in their research efforts a bit a
 
 # The tl;dr (for new users)<a name="the-tl-dr" />
 For now, write your entries in [concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F). Put [] around them. For entries longer than a few words, repeat the title word  of the entry or signal pronoun (he/she/it) every 10 tokens to make sure the AI does not "forget" what you are talking about.
-* Example: ```[ Mark's a 35 year old witty man. He is strong and has red hair.]```
+* Example: ```[ Mark is a 35 year old witty man. He is strong and has red hair.]```
 
 ## Can I just import my old AID world info in zaltys/catnip/featherlite, etc.?
 In short: Yes, it just will not be the ideal for NAI.
