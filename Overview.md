@@ -38,9 +38,14 @@ Using [] seems to work best.
 
 ```[{"Albedo":{"nameFull":"Albedo","gender":"female","age":"18","race":"succubus","height":"170cm","weight":"90lbs","eyes":"golden/silted-pupil","hair":"black","skin":"white","appear":"black feathered wings, large breasts","wears":"a white dress with golden spiders web, black angel wings, and a golden necklace, white horns on head","mind":"calm, level-headed, strict, capable, loves Ainz/Momonga, hates humans","summary":"Overseer of the Guardians of the Great Tomb of Nazarick, virgin, created by Tabula.","class":"Unholy Knight","powers":"Succubus, Immune to disease, high offensive power, high defense power"}}]```
 
+## Rando's revised "no more JSON format" (sorry for the name. If it sticks we can call it something else?)
+> JSON is making me mad. When an unlikely result (like an elf child being 70 in Overlord) happens, it still tends to go nuts and grab info even outside the brackets and inside other brackets.I'm testing out converting it to a format that reminds the AI who it's talking about for every category.
+
+```[Mare nameFull: Mare Bello Fiore; Mare gender: male; Mare age: 76; Mare race: Dark Elf; Mare height: 104cm; Mare weight: 42lbs; Mare eyes: right eye blue, left eye green; Mare hair: brown; Mare skin: tan; Mare appear: young dark elf child, looks feminine (is male), crossdresser; Mare wears: blue dragon scale suit, white vest with gold embroidery, short white skirt, green leaf cloak, white gloves, a black wooden staff, an acorn necklace; Mare mind: shy, cowardly, reads books, lazy, dislikes talking, likes sleeping, likes to eat, innocent; Mare summary: Floor Guardian of the 6th floor with his twin sister Aura, created by Bukubukuchagama.; Mare class: Druid; Mare powers: high leveled magical power, speed, endurance, enhanced strength, invisibility;]```
+
 ## Monky's NAI Caveman
 * Use <= 18 tokens per line
-* Repeat signal pronoun (he/she/it) every 10 token
+* Repeat signal pronoun (he/she/it) every 10 token (so about middle of the line)
 * Might work better with "Descriptions: Write in prose" in A/N. (RollForPanda)
 ### Examples
 ```[ Lucy hair shining golden, very long, her skin pale white, heavily scarred]\
@@ -98,16 +103,53 @@ Not much research on it yet I believe...
 * Making invisibility work (Valahraban):
 ```[ Invisibility cloak makes user imperceptible, completely transparent& hidden from sight.]```
 * Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
+* Mixed ethnicity (Shincore): ```Asian&'Pacific Islander' mix``` (this is without using the word ethnicity)
+
+### Symbols & Punctuation
+* Binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
+    * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
+* & still seems to work as 'and' (as in CAT<nip>, etc.) (Shincore)
 
 # Author's Note<a name="authors-note" />
-* Not too much research into good keywords to use it I believe (apart from  what we already had for AID)?
-## Example A/Ns
+* Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?
+## Shincore's A/N categories
+```setting:
+writing style: strikingly vivd& descriptive& verbose
+format: rewrite input text in prose and the story continues
+theme: 
+author:
+focus:
+genre:
+rating:
+scene:
+goal:
+situation:
+storyline:
+```
+### Example
 (from Shincore)\
 ```[use first person perspective;setting: modern day USA;writing style: strikingly vivid, descriptive, inventive, talkative;format: rewrite input text in detailed and verbose purple prose;genre: LITEROTICA;rating: XXX-rated;content warning: ...;storyline: ...]```
 
-# Instructions to the AI<a name="instructions-ai" />
-You can use [] in your input to give "instructions" to the AI\
+# Director Instructions to the AI<a name="instructions-ai" />
+* You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
+
+## List of confirmed commands for director notes (GruntBull)
+* Input:
+* Action:
+* Setting:
+* Event:
+* Describe:
+* POV:
+
+## Director's note for a COYA style (Rando)
+You can also use this to mimic AID's COYA style with [say/do: Your text] - no shitty fine-tune necessary!. (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
+Initially this was used in combination with the following in memory:
+```
+[ Rewrite Input text in prose and the story continues.]
+[ Rewrite Say text in dialogue and the story continues.]
+```
+But it seems like even these instructions are not strictly necessary? (Needs confirmation)
 
 # Generation settings<a name="generation-settings" />
 Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there
