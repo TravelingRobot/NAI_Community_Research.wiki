@@ -157,7 +157,7 @@ Tone: (not too strong)
 * [ Input: ...]
 * [ Action: ...]
 * [ Setting: ...]
-* [ Event: ...]
+* [ Event: ...] (very strong, *but* it seems the AI doesn't describe it, the AI assumes it happened. For example if you want an Event where a person is hit by a lightning bolt, the story is likely to continue after it is assumed to have been described and happened. This obviously limits the usefulness of this command.)
 * [ Describe: ...]
 * [ POV: ...]
 * [ Do: ...] (also see below, assumes protagonist) 
