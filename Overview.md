@@ -13,6 +13,8 @@ I am basically working backwards through the chat log, skimming the messages and
 
 Mainly my hope is that this will assist people in their research efforts a bit and to provide something for people that like to use some experimental ideas until they are more definitely confirmed by testing (and then hopefully end up on the [NAI wiki](https://naidb.miraheze.org/wiki/Main_Page))
 
+**To be clear: This is not meant to be a replacement for the [NAI Wiki](https://naidb.miraheze.org/wiki/Main_Page) (nor could it be)! This is a supposed to be a log of the frenzy of early research activity on the NAI discord after NAI entered open beta. If you are looking for advice on using the AI with methods that are *known and confirmed* to work use the NAI wiki!**
+
 # The tl;dr (for new users)<a name="the-tl-dr" />
 For now, write your entries in [concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F). Put [] around them. For entries longer than a few words, repeat the title word  of the entry or signal pronoun (he/she/it) every 10 tokens to make sure the AI does not "forget" what you are talking about.
 * Example: ```[ Mark's a 35 year old witty man. He is strong and has red hair.]```
