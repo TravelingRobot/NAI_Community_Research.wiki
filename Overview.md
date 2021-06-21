@@ -62,14 +62,14 @@ Using [] seems to work best.
 
 Position|Priority|Reserve|Type
 -|-|-|-
--12|-300|200|Memory
--10|-800|150|Lore: Concepts (multiple)
--10|-700|150|Lore: Places (multiple)
--10|-600|150|Lore: Races (multiple)
--10|-500|150|Lore: Factions (multiple)
--8|-200|200|Lore: Editors's Note
--6|-400|200|Lore: Characters
--4|-100|200|Author's Note
+-12|-100|200|Memory
+-10|-200|100|Lore: Concepts (multiple)
+-10|-300|100|Lore: Places (multiple)
+-10|-400|100|Lore: Races (multiple)
+-10|-500|100|Lore: Factions (multiple)
+-8|-600|200|Lore: Editors's Note
+-6|-700|100|Lore: Characters
+-4|-800|200|Author's Note
 0|0|512|Story
 
 #### What is "Editor's Note"?
