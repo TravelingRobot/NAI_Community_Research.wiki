@@ -1,0 +1,111 @@
+# The tl;dr (for new users)
+For now, write your entries in [concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F). Put [] around them. For entries longer than a few words, repeat the title word  of the entry or signal pronoun (he/she/it) every 10 tokens to make sure the AI does not "forget" what you are talking about.
+* Example: ```[ Mark's a 35 year old witty man. He is strong and has red hair.]```
+
+# Lore formats
+## Which format is better?
+First empirical results by Basileus suggest no significant difference between single paragraph or multi-line prose, JSON, single or multi-line caveman (*n* for each format = 100, *ps* > 0.2 (not corrected for multiple testing!))
+
+*(Note by TravellingRobot: I suspect that we may find once we are taking the **type** of entry into account that we might find differences. My theory is that the more abstract and the more relational you get the more you need the syntactic sugar of prose. For concrete things you might be better off just using something more condensed. Obv would need more testing)*
+
+*(Methodology: default generation settings with maxed output length; scenario: Aliens-esque sci-fi action horror; moderately large context (~800 tokens with developed memory, A/N, preceding paragraphs, and a few other lorebook entries triggered as well, to make it as true to a "real world" use case as possible)*\
+*(Exact results: Single paragraph prose: 78% consistency, JSON formatted: 78% consistency, Multi-line prose: 74% consistency, Single paragraph caveman:74% consistency, Multi-line caveman: 70% consistency)*
+
+## Encapsulation signs
+Using [] seems to work best.
+
+## Rando's JSON/Python Dict style
+* Essentially make a JSON and then minify it to one whole line
+### Why use JSON?
+* Can be manipulated with code
+* Useful for using scraped content as Lore entry
+### Examples:
+```[{"Aliens":{"speciesType":"dangerous and terrifying insectoid monsters","behaviors":"ambush predators who strike with stealth and speed","motives":"behavior is driven by instinct, hunger, and animalistic cunning","appear":"Aliens are tall and sleek with serpentine grace and sinuous tails. Alien bodies are covered in glistening dark black chitin with sharp claws and teeth."}}]```
+
+```[{"Lucy":{"sex": "female","speech": "Lucy is a mute & speaks only in sign language.","hair": "shining golden, very long", "skin": "pale white, heavily scarred", "eyes": "bright blue, sparkle brilliantly", "wears": "polished black leather armor", "weighs": "fifty five pounds", "height": "3.5", "race":"angel (wingless)"} }]```
+
+```[{"Albedo":{"nameFull":"Albedo","gender":"female","age":"18","race":"succubus","height":"170cm","weight":"90lbs","eyes":"golden/silted-pupil","hair":"black","skin":"white","appear":"black feathered wings, large breasts","wears":"a white dress with golden spiders web, black angel wings, and a golden necklace, white horns on head","mind":"calm, level-headed, strict, capable, loves Ainz/Momonga, hates humans","summary":"Overseer of the Guardians of the Great Tomb of Nazarick, virgin, created by Tabula.","class":"Unholy Knight","powers":"Succubus, Immune to disease, high offensive power, high defense power"}}]```
+
+## Monky's NAI Caveman
+* Use <= 18 tokens per line
+* Repeat signal pronoun (he/she/it) every 10 token
+* Might work better with "Descriptions: Write in prose" in A/N. (RollForPanda)
+### Examples
+```[ Lucy hair shining golden, very long, her skin pale white, heavily scarred]\
+[ Lucy eyes bright blue, sparkle brilliantly, her outfit polished black leather armor]\
+[ Lucy weighs fifty five pounds, she three and half foot tall]
+[ Lucy note: wingless angel]
+```
+
+```[ Lydia AI 'Miss Fortune' shuttle, Lydia and 'Miss Fortune' belong Zennifer]\
+[ Lydia operates 'Miss Fortune' shuttle, her objective deliver packages for Zennifer]\
+[ Lydia speech program features drunken accent, her behavior analytical helpful by design]\
+[ Lydia projects herself throughout shuttle interior, her avatar luminescent pink hologram]\
+[ Lydia is unfamiliar with you]
+```
+
+## Where should I position entries?
+### OPVAM's scaffolding system
+* uses sentence insertion
+
+Position|Priority|Reserve|Type
+-|-|-|-
+-12|-300|200|Memory
+-10|-800|150|Lore: Concepts (multiple)
+-10|-700|150|Lore: Places (multiple)
+-10|-600|150|Lore: Races (multiple)
+-10|-500|150|Lore: Factions (multiple)
+-8|-200|200|Lore: Editors's Note
+-6|-400|200|Lore: Characters
+-4|-100|200|Author's Note
+0|0|512|Story
+
+#### What is "Editor's Note"?
+OPVAM had the idea to split up the Author's note into two entries:
+* Editor's Note: The overall theme/structure to your story
+* Author's Note: Things you want to change as the story progresses
+##### Example:
+Original Author's Note:\
+```[ Author's note: This is a story about the Game of Thrones. Writing Style: detailed, gritty. Setting: medieval. Theme: violence, gore. Rating: M.]```
+
+New Editor's Note (at insertion -8):\
+```[ Author's note: This is a story about the Game of Thrones. Writing Style: detailed, gritty. Setting: medieval. Theme: gore.]```
+
+New Author's Note (at insertion -4, closer to front of context and thus more likely to be used by the AI):\
+```[ Author's note: In this scene Jon battles a White Walker]
+[ Rating: M]
+[ Theme: action]
+```
+
+### Should I split up entries over different positions (like in EWIJSON Featherlite/Futureman)?
+Not much research on it yet I believe...
+
+## Various Lore tricks
+* Make someone mute (Monky):
+```[ speech: Lucy is a mute & speaks only in sign language]```
+* Making invisibility work (Valahraban):
+```[ Invisibility cloak makes user imperceptible, completely transparent& hidden from sight.]```
+* Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
+
+# Author's Note
+* Not too much research into it I believe (apart from  what we already had for AID)?
+
+# Instrutions to the AI
+You can use [] in your input to give "instructions" to the AI\
+```[describe:a gun fight;]```
+
+# Generation settings
+## Monky's preferred settings
+"(currently slightly prone to being repetitive after a few paragraphs of AI output);"
+
+Variable|Setting
+-|-
+Randomness|0.8
+Max Output Length|60
+Min Output Length|20
+Top-K Sampling|disabled
+Nucleus|disabled
+Tail-Free Sampling|0.5
+Repition Penalty|1.2
+Repition Penalty Range|512
+Repitition Penalty Slope|4.05
