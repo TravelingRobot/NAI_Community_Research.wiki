@@ -1,7 +1,13 @@
+last updated (German time): 13.00 pm, 22/06/2021\
+summarized all chat messages after 19/06 [discord link](https://discord.com/channels/836774308772446268/837581164436258837/855567608026890241)
+
 # Table of Contents
 [Introduction](#Introduction)\
 [The tl;dr (for new users)](#the-tl-dr)\
 [Lore formats](#lore-formats)\
+[Regex for Lore Keys](#regex)\
+[Positioning Entries](#position)\
+[Various Lore Tricks](#lore-tricks)\
 [Author's Note](#authors-note)\
 [Instructions to the AI](#instructions-ai)\
 [Generation Settings](#generation-settings)
@@ -25,6 +31,9 @@ In short: Yes, it just will not be the ideal for NAI.
 Slightly longer answer (careful - mostly just my own opinion): In general most formats seem to work okayish, but will not be ideal for NAI. NAI's model are likely to have their own strength and weaknesses, and formats that played to dragon's strength might not play to Calliope's/Sigurd's strength. (Dragon: much bigger base model so better at "understanding" implied semantic relations, tight token/character limit so formats should use as little characters as possible; versus NAI models: need things to be spelled out more explicity, but no need to be super stingy with your characters)
 
 # Lore formats<a name="lore-formats" />
+Starting off with a word of caution by zaltys:
+> I'd recommend not going overboard with format research, as NAI is always working on new models and the way the 'formats' work is likely to change without much warning.
+
 ## Which format is better?
 First empirical results by Basileus suggest no significant difference between single paragraph or multi-line prose, JSON, single or multi-line caveman (*n* for each format = 100, *ps* > 0.19 (not corrected for multiple testing!))
 
@@ -36,7 +45,7 @@ First empirical results by Basileus suggest no significant difference between si
 ## Encapsulation signs
 Using [] seems to work best.
 
-## Rando's JSON/Python Dict style
+## Rando's JSON style
 * Essentially make a JSON and then minify it to one whole line
 ### Why use JSON?
 * Can be manipulated with code
@@ -48,6 +57,25 @@ Using [] seems to work best.
 
 ```[{"Albedo":{"nameFull":"Albedo","gender":"female","age":"18","race":"succubus","height":"170cm","weight":"90lbs","eyes":"golden/silted-pupil","hair":"black","skin":"white","appear":"black feathered wings, large breasts","wears":"a white dress with golden spiders web, black angel wings, and a golden necklace, white horns on head","mind":"calm, level-headed, strict, capable, loves Ainz/Momonga, hates humans","summary":"Overseer of the Guardians of the Great Tomb of Nazarick, virgin, created by Tabula.","class":"Unholy Knight","powers":"Succubus, Immune to disease, high offensive power, high defense power"}}]```
 
+```[{"Illithid, mind flayer": "Illithids are eldritch creatures with 3 to 6 tentacles coming out of their face where their mouths should be. Blue black skin. Orange eyes. No nose or ears. They eat the brains of sentient creatures and are psionic."}]```
+
+> If I didn't tell it where the mind flayer's tentacles came out of, it wouldn't understand.\
+kept having them come from his back\
+same with the number of tentacles\
+he had hundreds at one point
+
+## RollForPanda's Python Dict Style
+> it's literally just a Python Dictionary, without the " before and after the : (I've found it helps stop leaking). I've also found I don't have to reinforce who I'm referring to within the lore entry. I haven't tested a lot, but so far it looks promising.
+### Examples
+
+```
+[ Jane = {"Gender: Female", "Race: Advura", "Head: Elongated, Chitinous,", "Hair: Hairless", "Eyes: Not visible, Covered by chitin", "Skin: Grey, Chitinous"}]
+```
+
+```
+[ Vonari = {"Name: Vonari Rishai", "Age: 30", "Gender: Female", "Species: Advura", "Movement: On all fours, Predatory Grace", "Length: Very Long", "Build: Slender, Lithe", "Body: Covered in blue, shiny, tough chitin", "Head: Elongated, smooth, chitinous", "Hair: Hairless", "Eyes: Not Visible, covered by chitin", "Feet: Clawed, Three Digits", "Tail: Long, Flexible, Segmented, Bladed tip", "Back: Dorsal Spines, Sensitive, Quill-Like", "Clothing: Naked", "Home: SSV Ikiro, Deck 2", "Rank: Commander", "Job: Executive Officer", "Personality: Determined, Loyal, Protective", "Sexuality: Straight", "Relationships: Single"}]
+```
+
 ## Rando's revised "no more JSON format" (sorry for the name. If it sticks we can call it something else?)
 > JSON is making me mad. When an unlikely result (like an elf child being 70 in Overlord) happens, it still tends to go nuts and grab info even outside the brackets and inside other brackets.I'm testing out converting it to a format that reminds the AI who it's talking about for every category.
 
@@ -57,28 +85,62 @@ Using [] seems to work best.
 * Use <= 18 tokens per line
 * Repeat signal pronoun (he/she/it) every 10 token (so about middle of the line)
 * Might work better with "Descriptions: Write in prose" in A/N. (RollForPanda)
+### Basic Format (copied from Fuzzy)
+```
+[ NAME 7token REINFORCEMENT 7token ]
+[ NAME 7token REINFORCEMENT 7token ]
+```
 ### Examples
-```[ Lucy hair shining golden, very long, her skin pale white, heavily scarred]
+```
+[ Lucy hair shining golden, very long, her skin pale white, heavily scarred]
 [ Lucy eyes bright blue, sparkle brilliantly, her outfit polished black leather armor]
 [ Lucy weighs fifty five pounds, she three and half foot tall]
 [ Lucy note: wingless angel]
 ```
 
-```[ Lydia AI 'Miss Fortune' shuttle, Lydia and 'Miss Fortune' belong Zennifer]
+```
+[ Lydia AI 'Miss Fortune' shuttle, Lydia and 'Miss Fortune' belong Zennifer]
 [ Lydia operates 'Miss Fortune' shuttle, her objective deliver packages for Zennifer]
 [ Lydia speech program features drunken accent, her behavior analytical helpful by design]
 [ Lydia projects herself throughout shuttle interior, her avatar luminescent pink hologram]
 [ Lydia is unfamiliar with you]
 ```
-## Regex magic for lore keys<a name="regex" />
+
+```
+[ Jane hair light green, somewhat short, her skin deep purple, heavily tattooed]
+[ Jane eyes glossy orange, fairly dull, outfit rusted yellow metal exoskeleton]
+[ Jane stature humongous, weighs 2500 pounds, she 15 ft tall]
+```
+> fairly accurate with no real sorcery involved. -6 position and -400 priority is about it.
+> AI gets inventive as always, assumes she's an alien (fair) and adds extra eyes and metal limbs
+> but it gets the defined part
+
+```
+[ Fox-girls are human-looking girls with fox traits]
+[ Fox girl traits are fox-like ears, tail, claws, and attitude]
+```
+
+#### Kitsunes (rando)
+(added here because it is sort of between prose and caveman imho...)
+```
+[Kitsunes: girls that have the form of a human, but have fox ears and one or more fox tails.]
+[Genre: anime;]
+```
+> Adding this entry and the genre seemed to finally do it. Clearly more anime is needed in the finetune though.
+
+## NAI Featherlite (Rinter)
+* Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions)
+> there's not much to say really. Replace bullet with [ ], and you don't need to worry about space removal between words and symbols. That's about it :smile:
+
+# Regex magic for lore keys<a name="regex" />
 * Important to note: *Regular* keys are case-insensitive, but *regex keys* are not. Flags are now supported so you can just add the *i* flag to make regex keys case-insensitve ```/giraffe/i```
 * Using placeholder with regex (Yaflow): you need the $ before regex too so: ```$/${name}/```
 * Regex AND pattern (Valahraban): Matches a paragraph with the 3 (or less, or more) words in any order. ```/^(?=.*word1)(?=.*word2)(?=.*word3).*$/```
 * ~~Regex NOT pattern 1 (Valahraban): Does *not* match a word if certain words are in front of it. ```/(?<!(Gold|Pink) )Rathian/``` matches "Rathian" only if it is not preceded by "Gold" or "Pink" (so "Gold Rathian" is not a match)~~ (does work on some browser, but not on all. So this one might break for some people. Usage not recommended, especially if you want to share your lore entries *thanks for the heads-up Bunny!*)
 * Regex NOT pattern 2 (Valahraban): Does *not* match a word if certain words are after it. ```/Deviant(?! (Rathalos|Rathian|Monster))/``` matches "Deviant" if not followed by "Rathalos", "Rathian" or "Monster" (so "Deviant Monster" is no match)
 
-## Where should I position entries?<a name="position" />
-### OPVAM's scaffolding system
+# Where should I position entries?<a name="position" />
+## OPVAM's scaffolding system
 * uses newline insertion
 
 Position|Priority|Reserve|Type
@@ -93,11 +155,14 @@ Position|Priority|Reserve|Type
 -4|-800|200|Author's Note
 0|0|512|Story
 
-#### What is "Editor's Note"?
+Note on token limit (ght901)
+> Just as a note for people using these settings. If you don't keep the tokens used by that Lorebook entry under the number of reserved tokens it will be almost guaranteed (there's a small chance the first might not) to be trimmed
+
+### What is "Editor's Note"?
 OPVAM had the idea to split up the Author's note into two entries:
 * Editor's Note: The overall theme/structure to your story
 * Author's Note: Things you want to change as the story progresses
-##### Example:
+#### Example:
 Original Author's Note:\
 ```[ Author's note: This is a story about the Game of Thrones. Writing Style: detailed, gritty. Setting: medieval. Theme: violence, gore. Rating: M.]```
 
@@ -105,25 +170,29 @@ New Editor's Note (at insertion -8):\
 ```[ Author's note: This is a story about the Game of Thrones. Writing Style: detailed, gritty. Setting: medieval. Theme: gore.]```
 
 New Author's Note (at insertion -4, closer to front of context and thus more likely to be used by the AI):\
-```[ Author's note: In this scene Jon battles a White Walker]
+```
+[ Author's note: In this scene Jon battles a White Walker]
 [ Rating: M]
 [ Theme: action]
 ```
 
 *(Zaltys cautioned against the use of ```[ Editor's Note: ...]``` - the training set has no mention of "Editor's note", but many mentions of "Author's note" so using ```[ Author's Note: ...]``` for both A/N and the "Editor's note" should prove stronger. Think of it as one Author's note distributed over context. Still needs to be confirmed by testing though.)*
 
-### Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
+## Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
 Not much research on it yet I believe...
 
-## Various Lore tricks
+# Various Lore tricks<a name="lore-tricks" />
 * Make someone mute (Monky):
 ```[ speech: Lucy is a mute & speaks only in sign language]```
 * Making invisibility work (Valahraban):
 ```[ Invisibility cloak makes user imperceptible, completely transparent& hidden from sight.]```
 * Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
 * Mixed ethnicity (Shincore): ```Asian&'Pacific Islander' mix``` (this is without using the word ethnicity)
-
-### Symbols & Punctuation
+* Defining personality with Myers-Briggs (Shincore): NAI seems to understand the [Myers-Briggs 16 personality types](https://www.verywellmind.com/the-myers-briggs-type-indicator-2795583#the-mbti-types) (ISTJ, ESTJ, etc.) *might need more testing*
+* Defining a bald characters remains...tricky for now? (various): "Bald seems to consistently generate hair, but mentions that there is no facial hair. Although that was with human characters." (RollforPanda). ```hairless``` seems to work for *non-human* characters? ```invisible Hair``` seems to somewhat work (?)
+* "Help! NAI makes the skin of my character furry!" Monky: "```smooth skin``` has ALWAYS helped when the ai wanted to make furry skin (or facial hair on women)"
+ 
+## Symbols & Punctuation
 * Binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
     * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
 * & still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
@@ -131,7 +200,8 @@ Not much research on it yet I believe...
 # Author's Note<a name="authors-note" />
 * Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?
 ## A/N categories (Shincore, GruntBull)
-```setting:
+```
+setting:
 writing style: (suggested by Shincore: "strikingly vivd& descriptive& verbose")
 format: (suggested by Shincore: "rewrite input text in prose and the story continues")
 theme: 
@@ -170,9 +240,12 @@ This might be reinforced with the following in memory:
 [ Rewrite Input text in prose and the story continues.]
 [ Rewrite Say text in dialogue and the story continues.]
 ```
+(also see the "Input Enhancer" scenario under the featured scenarios)
 
 # Generation settings<a name="generation-settings" />
-Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there. (Note that NAI let's you easily import/export generation settings. I only write them down here so we can begin to see patterns)
+Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there. (Note that NAI let's you easily import/export generation settings. I only write them down here so we can begin to see patterns).
+
+Also note that AWK's setting [discord link](https://discord.com/channels/836774308772446268/837581164436258837/856602210371895336) (new candidate for default) seems to look promising.
 
 ## Monky's preferred settings 
 >(currently slightly prone to being repetitive after a few paragraphs of AI output)
