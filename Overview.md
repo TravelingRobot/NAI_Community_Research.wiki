@@ -1,5 +1,5 @@
-last updated (German time): 13.00 pm, 22/06/2021\
-summarized all chat messages after beta launch (14/06 - [discord link](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
+last updated (German time): 1.30pm, 22/06/2021\
+summarized all chat messages after beta launch (14/06 - [discord link for my cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
 [Introduction](#Introduction)\
