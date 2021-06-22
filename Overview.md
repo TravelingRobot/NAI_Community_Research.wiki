@@ -58,16 +58,16 @@ Using [] seems to work best.
 * Repeat signal pronoun (he/she/it) every 10 token (so about middle of the line)
 * Might work better with "Descriptions: Write in prose" in A/N. (RollForPanda)
 ### Examples
-```[ Lucy hair shining golden, very long, her skin pale white, heavily scarred]\
-[ Lucy eyes bright blue, sparkle brilliantly, her outfit polished black leather armor]\
+```[ Lucy hair shining golden, very long, her skin pale white, heavily scarred]
+[ Lucy eyes bright blue, sparkle brilliantly, her outfit polished black leather armor]
 [ Lucy weighs fifty five pounds, she three and half foot tall]
 [ Lucy note: wingless angel]
 ```
 
-```[ Lydia AI 'Miss Fortune' shuttle, Lydia and 'Miss Fortune' belong Zennifer]\
-[ Lydia operates 'Miss Fortune' shuttle, her objective deliver packages for Zennifer]\
-[ Lydia speech program features drunken accent, her behavior analytical helpful by design]\
-[ Lydia projects herself throughout shuttle interior, her avatar luminescent pink hologram]\
+```[ Lydia AI 'Miss Fortune' shuttle, Lydia and 'Miss Fortune' belong Zennifer]
+[ Lydia operates 'Miss Fortune' shuttle, her objective deliver packages for Zennifer]
+[ Lydia speech program features drunken accent, her behavior analytical helpful by design]
+[ Lydia projects herself throughout shuttle interior, her avatar luminescent pink hologram]
 [ Lydia is unfamiliar with you]
 ```
 ## Regex magic for lore keys<a name="regex" />
