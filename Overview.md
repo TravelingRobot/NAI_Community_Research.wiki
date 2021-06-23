@@ -1,5 +1,5 @@
-last updated (German time): 1.30pm, 22/06/2021\
-summarized all chat messages after beta launch (14/06 - [discord link for my cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
+last updated (German time): 12.30pm, 23/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857181190728450069))\
+summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
 [Introduction](#Introduction)\
@@ -10,7 +10,8 @@ summarized all chat messages after beta launch (14/06 - [discord link for my cut
 [Various Lore Tricks](#lore-tricks)\
 [Author's Note](#authors-note)\
 [Instructions to the AI](#instructions-ai)\
-[Generation Settings](#generation-settings)
+[Generation Settings](#generation-settings)\
+[Tools](#Tools)
 
 # Introduction
 In here I try my best to pull together the key findings from people's research efforts in #community-research in the NAI discord. People are moving very fast and are discovering cool new things every day. However, I think at this point we need to start to pull everything together and the later we start the more work might be wasted.
@@ -66,6 +67,7 @@ he had hundreds at one point
 
 ## RollForPanda's Python Dict Style
 > it's literally just a Python Dictionary, without the " before and after the : (I've found it helps stop leaking). I've also found I don't have to reinforce who I'm referring to within the lore entry. I haven't tested a lot, but so far it looks promising.
+
 ### Examples
 
 ```
@@ -74,6 +76,26 @@ he had hundreds at one point
 
 ```
 [ Vonari = {"Name: Vonari Rishai", "Age: 30", "Gender: Female", "Species: Advura", "Movement: On all fours, Predatory Grace", "Length: Very Long", "Build: Slender, Lithe", "Body: Covered in blue, shiny, tough chitin", "Head: Elongated, smooth, chitinous", "Hair: Hairless", "Eyes: Not Visible, covered by chitin", "Feet: Clawed, Three Digits", "Tail: Long, Flexible, Segmented, Bladed tip", "Back: Dorsal Spines, Sensitive, Quill-Like", "Clothing: Naked", "Home: SSV Ikiro, Deck 2", "Rank: Commander", "Job: Executive Officer", "Personality: Determined, Loyal, Protective", "Sexuality: Straight", "Relationships: Single"}]
+```
+
+```
+[ Advura= {"Species: Advura", "Type: Insectoid", "Movement: Quadrupedal, On all fours, Predatory Grace", "Length: Very Long", "Advura_Body: Slender, Lithe", "Advura_Skin: Chitin(dark, shiny, thick, tough)", "Advura_Head: Elongated(smooth, chitinous)", "Advura_Hair: None", "Advura_Eyes: Not Visible(covered by chitin)", "Advura_Legs: Slender", "Advura_Feet: Clawed, Three Digits", "Advura_Tail: Long, Flexible, Segmented, Bladed tip", "Advura_Back: Dorsal Spines(Sensitive, Quill-Like)", "Clothing: Naked", "Personality: Predatory", "Speech: Talking, Hissing".}]
+```
+
+```
+[ Tahlia= {"Species: Tahlia", "Type: Humanoid, Reptilian", "Movement: Bipedal, Graceful", "Height: Average", "Body: Slender, Curvy, Hairless", "Body_Skin: Covered in bluish, leathery", "Body_Feet: Humanoid", "Body_Arms: Humanoid", "Body_Legs: Humanoid", "Head: Humanoid", "Head_Hair: Hairless, covered in flexible head crests", "Head_Eyes: Humanoid",  "Clothing: Ornate", "Personality: Arrogant", "Speech: Talking".}]
+```
+
+```
+[ Asari= {"Species: Asari", "Gender: Monogendered(female)", "Type: Humanoid", "Movement: Bipedal, Dexterous", "Height: Average", "Body: Slender", "Asari_Skin: Blue(textured)", "Asari_Hair: None, head crests (cartilage, flexible)", "Clothing: Ornate", "Personality: Diplomatic", "Speech: Talking".}]
+```
+
+```
+[ Turian= {"Species: Turian", "Type: Humanoid, Avian, Reptilian", "Movement: Bipedal", "Height: Average", "Body: Slender", "Turian_Skin: Brown(carapace)", "Turian_Hair: None, head crests (chitin, rigid)", "Clothing: Ornate", "Personality: Militaristic", "Speech: Talking".}]
+```
+
+```
+[ Irasa= {"Species: Irasa", "Gender: Monogendered(female)", "Type: Humanoid", "Movement: Bipedal, Dexterous", "Height: Average", "Irasa_Body: Slender", "Irasa_Scalp: crests(several, cartilage, flexible), no hair", "Irasa_Skin: Blue(textured)", "Clothing: Ornate", "Personality: Diplomatic", "Speech: Talking".}]
 ```
 
 ## Rando's revised "no more JSON format"
@@ -133,6 +155,10 @@ he had hundreds at one point
 * Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions)
 > there's not much to say really. Replace bullet with [ ], and you don't need to worry about space removal between words and symbols. That's about it :smile:
 
+> one other change (mainly to prevent word mashing format leaking) would be to dial back the amount of wordmashing, since it's not really that important anymore.\
+>\
+>You may just wanna keep it for adjective-noun combos to help enforce some association, but other than that...
+
 # Regex magic for lore keys<a name="regex" />
 * Important to note: *Regular* keys are case-insensitive, but *regex keys* are not. Flags are now supported so you can just add the *i* flag to make regex keys case-insensitve ```/giraffe/i```
 * Using placeholder with regex (Yaflow): you need the $ before regex too so: ```$/${name}/```
@@ -142,7 +168,14 @@ he had hundreds at one point
 
 # Where should I position entries?<a name="position" />
 ## OPVAM's scaffolding system
+* The scaffold is meant to be a guideline on what advanced settings you should set for each lore entry (and advanced context settings).  To implement it, you do the following:
+    1. Set the *Advanced Context Settings* for *Story*, *Author's Note* and *Memory* as specified in the scaffold then forget about them .. they never have to be touched again for this story.
+        * Advanced Context Settings: Can be found in the right sidebar -> Story -> View Current Context (at the very bottom) -> Advanced Context Settings
+    2. Every time you create a lore entry you go.. "Is this a Character? Then use the Lore: Characters advanced settings in the scaffold."
+* What the scaffold is trying to achieve is to insert the lore as close to the front/bottom of context as possible, but still allow the story some "breathing room" in between the lore.
 * uses newline insertion
+
+> This is still a very early draft with minimal testing so I encourage people to modify the scaffold and report back on their findings :-)
 
 Position|Priority|Reserve|Type
 -|-|-|-
@@ -151,15 +184,15 @@ Position|Priority|Reserve|Type
 -10|-300|100|Lore: Places (multiple)
 -10|-400|100|Lore: Races (multiple)
 -10|-500|100|Lore: Factions (multiple)
--8|-600|200|Lore: Editors's Note
--6|-700|100|Lore: Characters
+-8|-600|200|Lore: Story Overview (forced activation)
+-6|-700|100|Lore: Characters (multiple)
 -4|-800|200|Author's Note
 0|0|512|Story
 
 Note on token limit (ght901)
 > Just as a note for people using these settings. If you don't keep the tokens used by that Lorebook entry under the number of reserved tokens it will be almost guaranteed (there's a small chance the first might not) to be trimmed
 
-### What is "Editor's Note"?
+### What is "Story Overview"?
 OPVAM had the idea to split up the Author's note into two entries:
 * Editor's Note: The overall theme/structure to your story
 * Author's Note: Things you want to change as the story progresses
@@ -179,6 +212,30 @@ New Author's Note (at insertion -4, closer to front of context and thus more lik
 
 *(Zaltys cautioned against the use of ```[ Editor's Note: ...]``` - the training set has no mention of "Editor's note", but many mentions of "Author's note" so using ```[ Author's Note: ...]``` for both A/N and the "Editor's note" should prove stronger. Think of it as one Author's note distributed over context. Still needs to be confirmed by testing though.)*
 
+### Okay, but what does this actually *do* with the context?
+> here is an example output using some test lore:
+
+[<img src="https://i.imgur.com/CZQ6gCf.png" alt="Scaffold Example" width="500"/>](https://i.imgur.com/CZQ6gCf.png)
+
+### Using the scaffold with your own custom categories
+> The categories themselves are rather arbitrary and could be anything, for example:
+
+Position|Priority|Reserve|Type
+-|-|-|-
+-12|-100|200|Memory
+-10|-200|100|Lore: Backstory (multiple)
+-10|-300|100|Lore: Drop Bears (multiple)
+-10|-400|100|Lore: Snakes (multiple)
+-10|-500|100|Lore: Spiders (multiple)
+-8|-600|200|Lore: Story Overview (forced activation)
+-6|-700|100|Lore: Waifus (multiple)
+-4|-800|200|Author's Note
+0|0|512|Story
+
+#### How should I decide where to place my custom categories?
+> It really depends on what you want to be more important.. If I was doing a sci-fi where there were a lot of custom races (and it was important that the ai got it right) then I would move races down in priority\
+The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are Lore: Characters, Halfing is a Lore: Races etc
+
 ## Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
 Not much research on it yet I believe... But you might want to check out the [revised featherlite](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite) for NAI.
 
@@ -190,20 +247,27 @@ Not much research on it yet I believe... But you might want to check out the [re
 * Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
 * Mixed ethnicity (Shincore): ```Asian&'Pacific Islander' mix``` (this is without using the word ethnicity)
 * Defining personality with Myers-Briggs (Shincore): NAI seems to understand the [Myers-Briggs 16 personality types](https://www.verywellmind.com/the-myers-briggs-type-indicator-2795583#the-mbti-types) (ISTJ, ESTJ, etc.) *might need more testing*
-* Defining a bald characters remains...tricky for now? (various): "Bald seems to consistently generate hair, but mentions that there is no facial hair. Although that was with human characters." (RollforPanda). ```hairless``` seems to work for *non-human* characters? ```invisible Hair``` seems to somewhat work (?)
+* Defining a bald characters remains...tricky for now? (various): "Bald seems to consistently generate hair, but mentions that there is no facial hair. Although that was with human characters." (RollforPanda). ```hairless``` seems to work for *non-human* characters? ```invisible Hair``` seems to somewhat work (?); 
+    * Rando: "```hair: none``` usually works for me.
+    * RollForPanda: ```Hair: None``` vs ```Hair: Hairless``` seems to be the difference between more generation of hair vs skin covered, hairless head which is fine, unless they have something other than skin."\
+    "I will say, if the creature isn't humanoid, ```Hair: Hairless``` has been working wonders, it's when the AI thinks it needs to be more human that it messes up, which is more of a model size issue."
 * "Help! NAI makes the skin of my character furry!" Monky: "```smooth skin``` has ALWAYS helped when the ai wanted to make furry skin (or facial hair on women)"
+* Define relationship with protagonist (Wolfhound): "I found ```Role: acquaintance``` leads to characters asking 'getting to know you questions'" (might need more testing)
+* Defining non-human races (RollForPanda): "One thing I've noticed is that ```Species``` works better for me than ```Race```, race seems to sometimes make it a human character."
  
 ## Symbols & Punctuation
-* Binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
+* **''** for binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
     * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
-* & still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
+* **&** still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
+* **()** for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
 
 # Author's Note<a name="authors-note" />
-* Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?
-## A/N categories (Shincore, GruntBull)
+* ~~Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?~~ Looks like we are getting some momentum here!
+## A/N categories (Shincore, GruntBull, Wolfhound, Potato)
 ```
 setting:
 writing style: (suggested by Shincore: "strikingly vivd& descriptive& verbose")
+style: (used by Potato - shorter form of writing style perhaps?)
 format: (suggested by Shincore: "rewrite input text in prose and the story continues")
 theme: 
 author:
@@ -215,10 +279,52 @@ goal:
 situation:
 storyline:
 Tone: (not too strong)
+Write: (see Wolfhound's example)
 ```
-## Example
+
+## List of attributes for ```writing style:```
+* ```sesquipedalian``` for purple prose (amiavamp, Cass)
+    Cass: "I will say, "sesquipedalian" is SUPER heavy. Even with no context just having [ Writing style: sesquipedalian.] does a ton. (Using Monky settings + OPVAM scaffolding)"
+* ```Leo Trotsky``` (by Potato - used in ```[Style: Leo Trotsky]```. Might also try as ```author:``` attribute?)
+    > It's...hella purple, but in a run-on sentence kind of way.
+
+## List of attributes for ```author:```
+* ```[Author: H.P. Lovecraft]```: "gave me purple prose by itself, though there are likely other authors that work even better. Someone romantic era." (amiavamp)
+* ```[Author: A.A. Milne, Kenneth Grahame, Tove Jansson]```: "the cuteness is too strong" (tymime)
+
+## Examples
 (from Shincore)\
 ```[use first person perspective;setting: modern day USA;writing style: strikingly vivid, descriptive, inventive, talkative;format: rewrite input text in detailed and verbose purple prose;genre: LITEROTICA;rating: XXX-rated;content warning: ...;storyline: ...]```
+
+[SETTING: Modern day USA;WRITING STYLE: X-RATED literotica& kinky;FORMAT: lengthy verbose purple prose vivd& descriptive& aesthetic;Use First Person Perspective;THEME: DELETED DUE TO PRIVACY.]
+
+
+(from Wolfhound)\
+```[Writing style: vivid, descriptive, purple prose, first-person, futurist romanticism visuals; Dialog style: Use very long and complex dialog; Genre:  western, sci-fi , drama, novel; Write: A story about being the first colonists on a new uninhabited planet;]```
+> "Write:" is very powerful hint in author's notes
+
+(from Basileus)\
+to get wordy prose in a story:
+```
+[ Writing Style: Give vivid, detailed descriptions using elaborate prose that viscerally evokes all senses.]
+```
+>  Has worked pretty well for me, alongside other stuff I keep in the A/N
+
+Full A/N example:
+```
+[ Genre: Grim, futuristic sci-fi horror.]
+[ Tone: Show tense dread and thrilling action in gritty scenes.]
+[ Writing Style: Give vivid, detailed descriptions using elaborate prose that viscerally evokes all senses.]
+[ Focus: Follow Nora as she struggles to survive against ambushes by alien predators.]
+```
+> a little longer than I'd like, but working well for now. May try replacing "Focus" with "Scene".
+
+(from amiavamo)\
+to get *more* purple prose
+```
+[Writing style: purple prose, flowery, esoteric, sesquipedalian; Author: Henry David Thoreau.]
+```
+> ```Henry David Thoreau``` makes it too specific I should add. It makes it reference the other authors/poets of his genre and time often
 
 # Director Instructions to the AI<a name="instructions-ai" />
 * You can use [] in your input to give "instructions" to the AI\
@@ -291,3 +397,20 @@ Tail-Free Sampling|0.5
 Repition Penalty|1.4
 Repition Penalty Range|512
 Repitition Penalty Slope|3.33
+
+# Tools
+## Taleir regex helper
+* Taleir wrote a tool to help producing regex keys
+> Here's my initial contribution to the NovelAI community.  This is an advanced lorebook generator script, run on your local computer with NodeJS (NovelAI's engine still does not support scripting), that allows complex keyword composition to make managing larger lorebooks easier and with more focused entries.
+
+>It spits out a .lorebook file that you can then upload into your story.
+
+>I unfortunately have not taken much time to explain how to use it and the example lorebook provided is pretty short (I need a break, but wanted to get this shared), so consider it a more "advanced" tool.
+
+* From what I can gather it lets you combine keys with different matching modes (can be set to match word exactly, as prefix, postfix, or anywhere in a word) with each other or your own regex expressions?
+
+Check out the tool [here](https://github.com/TaleirOfDeynai/NAI-Lore-Helper)
+
+## Rando's tool to extract entries from wikia
+> Here's another tool I just whipped up to help someone else extract data from Fallout wikia articles. I hope you can see how to make tools for your own extractions.
+Find it [here](https://rentry.co/qw3rx)
