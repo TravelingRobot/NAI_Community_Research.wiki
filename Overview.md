@@ -264,7 +264,7 @@ Not much research on it yet I believe... But you might want to check out the [re
 * **()** for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
 
 # Author's Note<a name="authors-note" />
-* ~~Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?~~ Looks like we are getting some momentum here!
+* ~~Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?~~ Looks like we are already getting some momentum here - first findings below!
 ## A/N categories (Shincore, GruntBull, Wolfhound, Potato)
 ```
 setting:
