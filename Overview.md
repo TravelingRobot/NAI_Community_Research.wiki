@@ -298,9 +298,6 @@ Write: (see Wolfhound's example)
 (from Shincore)\
 ```[use first person perspective;setting: modern day USA;writing style: strikingly vivid, descriptive, inventive, talkative;format: rewrite input text in detailed and verbose purple prose;genre: LITEROTICA;rating: XXX-rated;content warning: ...;storyline: ...]```
 
-[SETTING: Modern day USA;WRITING STYLE: X-RATED literotica& kinky;FORMAT: lengthy verbose purple prose vivd& descriptive& aesthetic;Use First Person Perspective;THEME: DELETED DUE TO PRIVACY.]
-
-
 (from Wolfhound)\
 ```[Writing style: vivid, descriptive, purple prose, first-person, futurist romanticism visuals; Dialog style: Use very long and complex dialog; Genre:  western, sci-fi , drama, novel; Write: A story about being the first colonists on a new uninhabited planet;]```
 > "Write:" is very powerful hint in author's notes
