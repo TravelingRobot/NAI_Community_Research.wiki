@@ -256,6 +256,8 @@ Not much research on it yet I believe... But you might want to check out the [re
 * "Help! NAI makes the skin of my character furry!" Monky: "```smooth skin``` has ALWAYS helped when the ai wanted to make furry skin (or facial hair on women)"
 * Define relationship with protagonist (Wolfhound): "I found ```Role: acquaintance``` leads to characters asking 'getting to know you questions'" (might need more testing)
 * Defining non-human races (RollForPanda): "One thing I've noticed is that ```Species``` works better for me than ```Race```, race seems to sometimes make it a human character."
+* Troubles with first name/lastname with "unusual" names (Shincore):
+    > the only way I could get NAI to properly recognize my first and last name as my first name and last name consistently was ```•I/My name: Shin Core first name Shin last name Core``` this was with the no sampling generation settings. every other way NAI would confuse my first name as my last name sometimes, or get them swapped. it also kept referencing my name as Japanese, so that may have caused some confusion as Japanese naming conventions have the surname or family name first.
  
 ## Symbols & Punctuation
 * **''** for binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
