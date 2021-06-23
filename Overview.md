@@ -412,4 +412,5 @@ Check out the tool [here](https://github.com/TaleirOfDeynai/NAI-Lore-Helper)
 
 ## Rando's tool to extract entries from wikia
 > Here's another tool I just whipped up to help someone else extract data from Fallout wikia articles. I hope you can see how to make tools for your own extractions.
+
 Find it [here](https://rentry.co/qw3rx)
