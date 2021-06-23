@@ -215,6 +215,8 @@ New Author's Note (at insertion -4, closer to front of context and thus more lik
 ### Okay, but what does this actually *do* with the context?
 > here is an example output using some test lore:
 
+(click to open larger version)
+
 [<img src="https://i.imgur.com/CZQ6gCf.png" alt="Scaffold Example" width="500"/>](https://i.imgur.com/CZQ6gCf.png)
 
 ### Using the scaffold with your own custom categories
