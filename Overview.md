@@ -1,4 +1,4 @@
-last updated (German time): 12.30pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857632053000536084))\
+last updated (German time): 12.30pm, 23/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857181190728450069))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
@@ -242,15 +242,13 @@ Position|Priority|Reserve|Type
 -4|-800|200|Author's Note
 0|0|512|Story
 
-## Additional Tweak: Seperate Lore from Story with ```***``` (Monky & Kalmarr)
-Forcing a ```***``` might lead to less verbatim repetition from Lore entries. Position it at -5 with -1000 priority
-> (Empty newline, triple asterisk, empty newline) in a forced on entry at -5 position, when combined with the aforementioned stuff, is helping to de-loop the AI by getting it to not verbatim repeat things from 10-15 lines ago without apparent negative effect (ie: recall still works fine)
-
-> I think, relevant to people who don't use OPVAM's LB settings, is that character entries under his settings are at -6 position, and AN is at -4, meaning that the signpost entry was going between the two. I found that the outputs for descriptive testing were more accurate, the descriptions made more sense, and were less unnecessarily repetitive of the information in the prompt/story.
-
 #### How should I decide where to place my custom categories?
 > It really depends on what you want to be more important.. If I was doing a sci-fi where there were a lot of custom races (and it was important that the ai got it right) then I would move races down in priority\
 The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are Lore: Characters, Halfing is a Lore: Races etc
+
+### Additional Tweak: Seperate Lore from Story with ```***``` (Monky & Kalmarr)
+Forcing a ```***``` might lead to less verbatim repetition from Lore entries
+    > (Empty newline, triple asterisk, empty newline) in a forced on entry at -5 position, when combined with the aforementioned stuff, is helping to de-loop the AI by getting it to not verbatim repeat things from 10-15 lines ago without apparent negative effect (ie: recall still works fine)
 
 ## Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
 Not much research on it yet I believe... But you might want to check out the [revised featherlite](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite) for NAI.
