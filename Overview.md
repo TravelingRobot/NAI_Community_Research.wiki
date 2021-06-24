@@ -45,7 +45,7 @@ First empirical results by Basileus suggest no significant difference between si
 
 ## Encapsulation signs
 * Using [] seems to work best.
-* Be mindful about using {}, you *might* have unwanted associations with programming languages (Valahraban)
+* Be mindful about using {}, you *might* get unwanted associations with programming languages (Valahraban)
     > the wiki people say {} is closer to the topic of programming/pure data and I'm inclined to agree
 
 ## Rando's JSON style
