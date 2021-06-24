@@ -379,7 +379,7 @@ This might be reinforced with the following in memory:
 Basileus has started to sample data with different generator settings and have them be rated by [this AI tool](https://prowritingaid.com/). You can find the latest data [here](https://docs.google.com/spreadsheets/d/1a-oHJdBUvwTUam7Y9U9vqEvrcd4fK2q3oqm3H4iI4G0/edit#gid=360498663). I have done some first statistical analysis of the data in [this repo](https://github.com/TravellingRobot/NAI_gen_set_experiment).
 
 First findings:
-* Randomness alone and when not changing the other default settings has no impact on AI rated whatsoever on AI-rated Grammar/Style/Spelling or what they call "Glue Index" (too many "common, low-quality, or nondescript" words)
+* Randomness alone and *when not changing the other default settings* has no impact whatsoever on AI-rated Grammar/Style/Spelling or what they call "Glue Index" (too many "common, low-quality, or nondescript" words)
 
 * Randomness does have a strong (linear) influence on readability. The higher the randomness, the lower the readability score tends to be. In this data the randomness settings explains a whooping 30% of the variation of the Readability Grade! The readability represents "what grade level of students could understand and engage with your writing. For instance, a score of 7 means that seventh-grade students could read your work.". *In general* a lower readability score is thus better. However, if it gets too low, the style might become a bit simplistic.
 
