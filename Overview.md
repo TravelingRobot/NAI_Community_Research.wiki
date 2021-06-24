@@ -1,4 +1,4 @@
-last updated (German time): 12.30pm, 23/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857181190728450069))\
+last updated (German time): 12.30pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857632053000536084))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
@@ -44,7 +44,9 @@ First empirical results by Basileus suggest no significant difference between si
 *(Exact results: Single paragraph prose: 78% consistency, JSON formatted: 78% consistency, Multi-line prose: 74% consistency, Single paragraph caveman:74% consistency, Multi-line caveman: 70% consistency)*
 
 ## Encapsulation signs
-Using [] seems to work best.
+* Using [] seems to work best.
+* Be mindful about using {}, you *might* have unwanted associations with programming languages (Valahraban)
+    > the wiki people say {} is closer to the topic of programming/pure data and I'm inclined to agree
 
 ## Rando's JSON style
 * Essentially make a JSON and then minify it to one whole line
@@ -97,6 +99,12 @@ he had hundreds at one point
 ```
 [ Irasa= {"Species: Irasa", "Gender: Monogendered(female)", "Type: Humanoid", "Movement: Bipedal, Dexterous", "Height: Average", "Irasa_Body: Slender", "Irasa_Scalp: crests(several, cartilage, flexible), no hair", "Irasa_Skin: Blue(textured)", "Clothing: Ornate", "Personality: Diplomatic", "Speech: Talking".}]
 ```
+
+```
+[ Xael = {"Species: Xael", "Type: Humanoid", "Shape: Humanoid", "Movement: Bipedal", "Height: Slightly smaller", "Xael_Body: Slender", "Xael_Face: Flat", "Xael_Eyes: Wide", "Xael_Mouth: Humanoid", "Xael_Nose: Flat(Y-Shaped Slit)", "Xael_Skin: Grey-Blue(Leathery, Rough)", "Xael_Arms: Hands(Four Digits)", "Xael_Legs: Feet(Cloven)", "Loyalty: Xael Empire, Greater Good".}]
+```
+> Note: For anyone that wants to try these out, they are NOT optimized for token count right now, just testing the format frame.
+
 
 ## Rando's revised "no more JSON format"
 (sorry for the name - just had to call it something for the heading for now...)
@@ -234,6 +242,10 @@ Position|Priority|Reserve|Type
 -4|-800|200|Author's Note
 0|0|512|Story
 
+## Additional Tweak: Seperate Lore from Story with ```***``` (Monky & Kalmarr)
+Forcing a ```***``` might lead to less verbatim repetition from Lore entries
+    > (Empty newline, triple asterisk, empty newline) in a forced on entry at -5 position, when combined with the aforementioned stuff, is helping to de-loop the AI by getting it to not verbatim repeat things from 10-15 lines ago without apparent negative effect (ie: recall still works fine)
+
 #### How should I decide where to place my custom categories?
 > It really depends on what you want to be more important.. If I was doing a sci-fi where there were a lot of custom races (and it was important that the ai got it right) then I would move races down in priority\
 The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are Lore: Characters, Halfing is a Lore: Races etc
@@ -258,12 +270,16 @@ Not much research on it yet I believe... But you might want to check out the [re
 * Defining non-human races (RollForPanda): "One thing I've noticed is that ```Species``` works better for me than ```Race```, race seems to sometimes make it a human character."
 * Troubles with first name/lastname with "unusual" names (Shincore):
     > the only way I could get NAI to properly recognize my first and last name as my first name and last name consistently was ```•I/My name: Shin Core first name Shin last name Core``` this was with the no sampling generation settings. every other way NAI would confuse my first name as my last name sometimes, or get them swapped. it also kept referencing my name as Japanese, so that may have caused some confusion as Japanese naming conventions have the surname or family name first.
+
+    > after doing some more tests, the issue that i was having previously with NAI switching my last name for my first seems to be associated with having a japanese/asian name. [...] switching to a western name or a non asian name fixed the inconsistent output. interesting that the association of the ethnicity of a name will cause NAI to make assumptions and change accordingly. 
  
 ## Symbols & Punctuation
-* **''** for binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
+(also see [corresponding section on the NAI wiki](https://naidb.miraheze.org/wiki/Experts%27_AI_Tips#Typography_Symbols))
+* ```''``` for binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
     * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
-* **&** still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
-* **()** for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
+* ```&``` still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
+* ```()``` for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
+* ```***```, ```~~~```, and maybe even ```◇ ◇ ◇``` (Various): can be used to mark a time/scene jump (can also use new lines, but these seem to be weaker).
 
 # Author's Note<a name="authors-note" />
 * ~~Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?~~ Looks like we are already getting some momentum here - first findings below!
@@ -327,6 +343,11 @@ to get *more* purple prose
 ```
 > ```Henry David Thoreau``` makes it too specific I should add. It makes it reference the other authors/poets of his genre and time often
 
+for "beige" prose
+```
+[Writing Style: purple prose, flowery, occult, eldritch, tense; Genre: gothic horror, mystery.]
+```
+
 # Director Instructions to the AI<a name="instructions-ai" />
 * You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
@@ -351,11 +372,45 @@ This might be reinforced with the following in memory:
 (also see the "Input Enhancer" scenario under the featured scenarios)
 
 # Generation settings<a name="generation-settings" />
+
+## Generator settings experiment
+Basileus has started to sample data with different generator settings and have them be rated by [this AI tool](https://prowritingaid.com/). You can find the latest data [here](https://docs.google.com/spreadsheets/d/1a-oHJdBUvwTUam7Y9U9vqEvrcd4fK2q3oqm3H4iI4G0/edit#gid=360498663). I have done some first statistical analysis of the data in [this repo](https://github.com/TravellingRobot/NAI_gen_set_experiment).
+
+First findings:
+* Randomness alone and when not changing the other default settings has no impact on AI rated whatsoever on AI-rated Grammar/Style/Spelling or what they call "Glue Index" (too many "common, low-quality, or nondescript" words)
+
+* Randomness does have a strong (linear) influence on readability. The higher the randomness, the lower the readability score tends to be. In this data the randomness settings explains a whooping 30% of the variation of the Readability Grade! The readability represents "what grade level of students could understand and engage with your writing. For instance, a score of 7 means that seventh-grade students could read your work.". *In general* a lower readability score is thus better. However, if it gets too low, the style might become a bit simplistic.
+
+It is not totally clear what this exactly *means*. We might have to look at the actualy outputs more closely. Good readability is not always better. If on low randomness the AI starts writing really caveman style with lots of short, simple sentences that has good "readability" but is not really the sort of writing style we want.
+
+Picking the two most extreme examples from the dataset already leads to interesting hints how this could be interpreted:
+
+### Good readability, low randomness:
+
+> "The corridors were empty, quiet save for the soft creak of Nora's boots. The corridor walls were a dull gray color with dark metallic veins. She felt her way along the wall, counting the doors as she passed them. She reached the end of the hall without incident.
+>
+> Nora entered the main dining room to find it empty except for a lone figure at one of the tables. Sully sat alone, wearing a thick coat and hat over his hairless head. His long fingers gripped the table edge as he stared into space.
+>
+> He looked up when Nora approached. ""Good morning,"" he said softly, then stood.
+>
+> ""Morning,"" Nora replied. She took a seat opposite him.
+
+### Bad readability, high randomness:
+
+> "The walk down two long corridors lined with closed doors was routine in its ordinariness, a series of intersections with rows of bunks along either side. The colonists'living arrangements were cramped compared to those at the Company's headquarters, which were larger and luxurious. But there was also less privacy for people living alone than at home, given the small number of colony staff members. Nora could see several lights flickering on as other colonists awoke, heard quiet conversation as she passed, and spotted a woman eating cereal from a bowl, her head down and back to the wall.
+> 
+> With a frown, Nora turned right after passing another door with no light indicating activity. After the first hall with the rows of bunk beds ran three more before ending at a common room. She paused beside one last set of lockers where she gathered up her dirty clothes and personal belongings, stuffing them inside the locker with grim determination and pulling the door shut behind her.
+
+* Note how good readability/low randomness has indeed very short ("readable") sentences, but it is not necessarily bad if you want a fast-paced style.
+* "bad readability"/high randomness seems great for long, elaborate descriptions
+* Interestingly in both cases the AI actually "stays on rails", the writing style and feel is just very different
+
+## Different generator settings
 Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there. (Note that NAI let's you easily import/export generation settings. I only write them down here so we can begin to see patterns).
 
 Also note that AWK's setting [discord link](https://discord.com/channels/836774308772446268/837581164436258837/856602210371895336) (new candidate for default) seems to look promising.
 
-## Monky's preferred settings 
+### Monky's preferred settings 
 >(currently slightly prone to being repetitive after a few paragraphs of AI output)
 
 Variable|Setting
@@ -370,7 +425,7 @@ Repition Penalty|1.2
 Repition Penalty Range|512
 Repitition Penalty Slope|4.05
 
-## Shincore's settings 
+### Shincore's settings 
 > (alteration of Monkys)
 
 Variable|Setting
@@ -385,7 +440,7 @@ Repition Penalty|1.3
 Repition Penalty Range|512
 Repitition Penalty Slope|2.97
 
-## Vegetables are not geese settings
+### Vegetables are not geese settings
 
 Variable|Setting
 -|-
