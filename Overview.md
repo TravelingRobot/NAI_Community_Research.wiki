@@ -1,4 +1,4 @@
-last updated (German time): 12.30pm, 23/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857633315628122122))\
+last updated (German time): 4.30pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857634287225929789))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
