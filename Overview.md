@@ -1,4 +1,4 @@
-last updated (German time): 4.30pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857634287225929789))\
+last updated (German time): 9.30pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857708730149896202))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
@@ -309,6 +309,8 @@ Write: (see Wolfhound's example)
     Cass: "I will say, "sesquipedalian" is SUPER heavy. Even with no context just having [ Writing style: sesquipedalian.] does a ton. (Using Monky settings + OPVAM scaffolding)"
 * ```Leo Trotsky``` (by Potato - used in ```[Style: Leo Trotsky]```. Might also try as ```author:``` attribute?)
     > It's...hella purple, but in a run-on sentence kind of way.
+* ```Creative``` to be more "story-like" (Kaelia)
+    > Sometimes you just have to be very literal. It decides that this is no longer a wiki page and is creative writing, so instead of "x says, y says" I get "x assures you, y decides" and so on, and the general flow is just less like a manual and more like, well, writing
 
 ## List of attributes for ```author:```
 * ```[Author: H.P. Lovecraft]```: "gave me purple prose by itself, though there are likely other authors that work even better. Someone romantic era." (amiavamp)
