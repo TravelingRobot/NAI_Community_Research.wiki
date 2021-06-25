@@ -1,4 +1,4 @@
-last updated (German time): 9.30pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857708730149896202))\
+last updated (German time): 3.00pm, 24/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/857972380642967552))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
@@ -48,6 +48,23 @@ First empirical results by Basileus suggest no significant difference between si
 * Be mindful about using {}, you *might* get unwanted associations with programming languages (Valahraban)
     > the wiki people say {} is closer to the topic of programming/pure data and I'm inclined to agree
 
+## Notes on testing formats
+* Gnurro noted that a good test for a format's accuracy is trying to override known AI biases
+### Names with known bias (Cass)
+* Akari (brown or black hair)
+    * Brown 10/30, Brown 7/30 with default
+    * brown hair 10/30, black hair 13/30 outputs using CAT<nip> + default, w/ < hair≡ short& neon pink& spikey>
+    * brown hair 17.5/20 outputs using CAT<nip> and veggies settings
+* Maki baseline (black or brown hair)
+    * Black 14/30, Brown 7/30 with default
+    * Black 12/30, Brown 10/30 with default + CAT<nip> w/ < hair≡ short& neon pink& spikey> )
+
+## Cat<nip> (tested by rando, Cass)
+Catnip [SFW-Doc](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
+* Still seems to still work fine in NAI
+* Writing the entry single line (seperate with ```.```) also seems to work okay
+* can get some rare leaks with & and <>, you might want to ban <>, just in case
+
 ## Rando's JSON style
 * Essentially make a JSON and then minify it to one whole line
 ### Why use JSON?
@@ -57,6 +74,11 @@ First empirical results by Basileus suggest no significant difference between si
 ```[{"Aliens":{"speciesType":"dangerous and terrifying insectoid monsters","behaviors":"ambush predators who strike with stealth and speed","motives":"behavior is driven by instinct, hunger, and animalistic cunning","appear":"Aliens are tall and sleek with serpentine grace and sinuous tails. Alien bodies are covered in glistening dark black chitin with sharp claws and teeth."}}]```
 
 ```[{"Lucy":{"sex": "female","speech": "Lucy is a mute & speaks only in sign language.","hair": "shining golden, very long", "skin": "pale white, heavily scarred", "eyes": "bright blue, sparkle brilliantly", "wears": "polished black leather armor", "weighs": "fifty five pounds", "height": "3.5", "race":"angel (wingless)"} }]```
+<a name="lucy2" />
+```
+[{"Lucy":{"sex":"female","speech":{"accent":"like scottish","yes":"aye","you":"ye","can't, cannot, can not":"cannae","ass":"arse","small, little, tiny":"wee","didn't, did not":"dinae","you'":"ye'","my":"me","and":"an'"},"hair":"shining golden, very long","skin":"pale white","eyes":"bright blue, sparkle brilliantly","wears":"polished black leather armor","weighs":"55lbs","height":"5.5","race":"elf"}}]
+```
+> I tried removing the accent or using the replacements to define it, but it broke it. Seems accent is required to trigger any replacements. Some accents are stronger than others.
 
 ```[{"Albedo":{"nameFull":"Albedo","gender":"female","age":"18","race":"succubus","height":"170cm","weight":"90lbs","eyes":"golden/silted-pupil","hair":"black","skin":"white","appear":"black feathered wings, large breasts","wears":"a white dress with golden spiders web, black angel wings, and a golden necklace, white horns on head","mind":"calm, level-headed, strict, capable, loves Ainz/Momonga, hates humans","summary":"Overseer of the Guardians of the Great Tomb of Nazarick, virgin, created by Tabula.","class":"Unholy Knight","powers":"Succubus, Immune to disease, high offensive power, high defense power"}}]```
 
@@ -273,8 +295,9 @@ Not much research on it yet I believe... But you might want to check out the [re
 * Troubles with first name/lastname with "unusual" names (Shincore):
     > the only way I could get NAI to properly recognize my first and last name as my first name and last name consistently was ```•I/My name: Shin Core first name Shin last name Core``` this was with the no sampling generation settings. every other way NAI would confuse my first name as my last name sometimes, or get them swapped. it also kept referencing my name as Japanese, so that may have caused some confusion as Japanese naming conventions have the surname or family name first.
 
-    > after doing some more tests, the issue that i was having previously with NAI switching my last name for my first seems to be associated with having a japanese/asian name. [...] switching to a western name or a non asian name fixed the inconsistent output. interesting that the association of the ethnicity of a name will cause NAI to make assumptions and change accordingly. 
- 
+    > after doing some more tests, the issue that i was having previously with NAI switching my last name for my first seems to be associated with having a japanese/asian name. [...] switching to a western name or a non asian name fixed the inconsistent output. interesting that the association of the ethnicity of a name will cause NAI to make assumptions and change accordingly.
+* Word substitution for accents (rando). See rando's [2nd JSON example of Lucy](#lucy2) to see an example of word substitution
+
 ## Symbols & Punctuation
 (also see [corresponding section on the NAI wiki](https://naidb.miraheze.org/wiki/Experts%27_AI_Tips#Typography_Symbols))
 * ```''``` for binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
@@ -445,18 +468,24 @@ Repition Penalty Range|512
 Repitition Penalty Slope|2.97
 
 ### Vegetables are not geese settings
+[Link](https://discord.com/channels/836774308772446268/855963388596715531/857729825224523816)
 
 Variable|Setting
 -|-
-Randomness|0.65
-Max Output Length|60
+Randomness|0.45
+Max Output Length|40
 Min Output Length|20
 Top-K Sampling|disabled
 Nucleus|disabled
-Tail-Free Sampling|0.5
-Repition Penalty|1.4
-Repition Penalty Range|512
-Repitition Penalty Slope|3.33
+Tail-Free Sampling|0.992
+Repition Penalty|3
+Repition Penalty Range|1024
+Repitition Penalty Slope|3.6
+
+> I tested multiple runs of the same thing at randomness .45 and TFS at .985 .990 .993 .995 .997 .999 side by side
+
+> and I tested all the values and found that the sweetspot for the style of generation I wanted was more on the .990 side than the .999 side, but higher than .985\
+and tested more and started taking .001 off and stuff, found a specific place where .993 made a logic error that .992 didn't and settled at .992
 
 # Tools
 ## Taleir regex helper
