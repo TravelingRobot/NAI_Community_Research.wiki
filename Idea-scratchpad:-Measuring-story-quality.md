@@ -7,5 +7,6 @@ what aspects we would be looking for in a good text from the AI?
 * Dialog Coherency
 * Tonal Pacing
 * Exciting to read
-* Gramatical correctness
+* Grammatical correctness
 * no weird artifacts etc.
+* Usage of Lore entries
