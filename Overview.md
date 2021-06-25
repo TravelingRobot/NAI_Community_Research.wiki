@@ -59,8 +59,8 @@ First empirical results by Basileus suggest no significant difference between si
     * Black 14/30, Brown 7/30 with default
     * Black 12/30, Brown 10/30 with default + CAT<nip> w/ < hair≡ short& neon pink& spikey> )
 
-## Cat<nip> (tested by rando, Cass)
-Catnip [SFW-Doc](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
+## Cat\<nip\> (tested by rando, Cass)
+Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
 * Still seems to still work fine in NAI
 * Writing the entry single line (seperate with ```.```) also seems to work okay
 * can get some rare leaks with & and <>, you might want to ban <>, just in case
@@ -70,6 +70,7 @@ Catnip [SFW-Doc](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-g
 ### Why use JSON?
 * Can be manipulated with code
 * Useful for using scraped content as Lore entry
+* Supports nesting
 ### Examples:
 ```[{"Aliens":{"speciesType":"dangerous and terrifying insectoid monsters","behaviors":"ambush predators who strike with stealth and speed","motives":"behavior is driven by instinct, hunger, and animalistic cunning","appear":"Aliens are tall and sleek with serpentine grace and sinuous tails. Alien bodies are covered in glistening dark black chitin with sharp claws and teeth."}}]```
 
