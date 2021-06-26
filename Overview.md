@@ -239,6 +239,7 @@ Position|Priority|Reserve|Type
 -10|-500|100|Lore: Factions (multiple)
 -8|-600|200|Lore: Author's Note - General (**Defined in Lore Book**, forced activation)
 -6|-700|100|Lore: Characters (multiple)
+-5|-1000|-|Lore: *** (forced activation; addition by Monkey & Kalmar [see below](#scaffold-tweaks))
 -4|-800|200|Author's Note - Dynamic (**Defined in Author's Note field**)
 0|0|512|Story
 
@@ -289,7 +290,7 @@ Position|Priority|Reserve|Type
 > It really depends on what you want to be more important.. If I was doing a sci-fi where there were a lot of custom races (and it was important that the ai got it right) then I would move races down in priority\
 The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are Lore: Characters, Halfing is a Lore: Races etc
 
-## Additional Tweak: Seperate Lore from Story with ```***``` (Monky & Kalmarr)
+## Additional Tweak: Seperate Lore from Story with ```***``` (Monky & Kalmarr)<a name="scaffold-tweaks" />
 Forcing a ```***``` might lead to less verbatim repetition from Lore entries. Position it at -5 position and -1000 priority.
 > (Empty newline, triple asterisk, empty newline) in a forced on entry at -5 position, when combined with the aforementioned stuff, is helping to de-loop the AI by getting it to not verbatim repeat things from 10-15 lines ago without apparent negative effect (ie: recall still works fine)
 
