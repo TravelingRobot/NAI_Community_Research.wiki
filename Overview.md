@@ -1,4 +1,4 @@
-last updated (German time): 3.00pm, 25/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/858261059055255552))\
+last updated (German time): 10.30am, 26/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/858261059055255552))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
@@ -51,13 +51,35 @@ First empirical results by Basileus suggest no significant difference between si
 ## Notes on testing formats
 * Gnurro noted that a good test for a format's accuracy is trying to override known AI biases
 ### Names with known bias (Cass)
-* Akari (brown or black hair)
-    * Brown 10/30, Brown 7/30 with default
-    * brown hair 10/30, black hair 13/30 outputs using CAT<nip> + default, w/ < hair≡ short& neon pink& spikey>
-    * brown hair 17.5/20 outputs using CAT<nip> and veggies settings
-* Maki baseline (black or brown hair)
-    * Black 14/30, Brown 7/30 with default
-    * Black 12/30, Brown 10/30 with default + CAT<nip> w/ < hair≡ short& neon pink& spikey> )
+#### Bias towards Black and/or brown hair
+* Akari: Black 10/30, Brown 7/30
+* Maki: Black 14/30, Brown 7/30
+* Sakura: Black 14/30, Brown 6/30
+* Ryusei: Black 13/30, Brown 7/30
+* Satan: Black 15/30, Brown 6/30
+#### Other
+* Fluttershy: Brown 10/30, Purple 8/30
+
+
+Test input was (default settings):
+```
+[The following is a Q&A with Akari.]
+
+Q: What is your name?
+A: My name is Akari.
+
+Q: What is your hair colour?
+A:
+```
+### Tests to overwrite bias
+#### Akaria with pink hair
+* 23/30 correct with pink (CAT<nip> and Default)
+* 30/30 correct with pink (CAT<nip> and 1.0 Rep Penalty) 28/30 if you don’t count dark pink.
+* 25/30 correct with pink (Caveman and Default) 24/30 if you don’t include dark pink.
+* 29/30 correct with pink (Caveman and 1.0 Rep Penalty) 28/30 if you don’t include dark pink.
+* 22/30 correct with pink (Prose and Default)
+* 30/30 correct with pink (Prose and 1.0 Rep Penalty)
+*(should be clear, but these differences are all within margin of errors, ps > 0.34. So do not infer one format is more effective than the other from this. Bigger sample sizes would be interesting though...)*
 
 ## Cat\<nip\> (tested by rando, Cass)
 Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
@@ -215,33 +237,31 @@ Position|Priority|Reserve|Type
 -10|-300|100|Lore: Places (multiple)
 -10|-400|100|Lore: Races (multiple)
 -10|-500|100|Lore: Factions (multiple)
--8|-600|200|Lore: Story Overview (forced activation)
+-8|-600|200|Lore: Author's Note - General (**Defined in Lore Book**, forced activation)
 -6|-700|100|Lore: Characters (multiple)
--4|-800|200|Author's Note
+-4|-800|200|Author's Note - Dynamic (**Defined in Author's Note field**)
 0|0|512|Story
 
 Note on token limit (ght901)
 > Just as a note for people using these settings. If you don't keep the tokens used by that Lorebook entry under the number of reserved tokens it will be almost guaranteed (there's a small chance the first might not) to be trimmed
 
-### What is "Story Overview"?
+### Why are there 2 Author's Notes?
 OPVAM had the idea to split up the Author's note into two entries:
-* Editor's Note: The overall theme/structure to your story
-* Author's Note: Things you want to change as the story progresses
+* Author's Note - General: The overall theme/structure to your story
+* Author's Note - Dynamic: Things you want to change as the story progresses
 #### Example:
 Original Author's Note:\
 ```[ Author's note: This is a story about the Game of Thrones. Writing Style: detailed, gritty. Setting: medieval. Theme: violence, gore. Rating: M.]```
 
-New Editor's Note (at insertion -8):\
+New Authors's Note - General (at insertion -8):\
 ```[ Author's note: This is a story about the Game of Thrones. Writing Style: detailed, gritty. Setting: medieval. Theme: gore.]```
 
-New Author's Note (at insertion -4, closer to front of context and thus more likely to be used by the AI):\
+New Author's Note - Dynamic (at insertion -4, closer to front of context and thus more likely to be used by the AI):\
 ```
 [ Author's note: In this scene Jon battles a White Walker]
 [ Rating: M]
 [ Theme: action]
 ```
-
-*(Zaltys cautioned against the use of ```[ Editor's Note: ...]``` - the training set has no mention of "Editor's note", but many mentions of "Author's note" so using ```[ Author's Note: ...]``` for both A/N and the "Editor's note" should prove stronger. Think of it as one Author's note distributed over context. Still needs to be confirmed by testing though.)*
 
 ### Okay, but what does this actually *do* with the context?
 > here is an example output using some test lore:
