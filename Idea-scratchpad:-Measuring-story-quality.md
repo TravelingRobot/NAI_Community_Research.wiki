@@ -12,7 +12,7 @@ what aspects we would be looking for in a good text from the AI?
 * no weird artifacts etc.
 * Usage of Lore entries
 
-# Various established scales
+# Various established scales (just collecting for now)
 
 ## [Transport Narrative Questionnaire](https://www.midss.org/sites/default/files/transport_narrative_questionnaire.pdf)
 * While I was reading the narrative, I could easily picture the events in it taking place.
