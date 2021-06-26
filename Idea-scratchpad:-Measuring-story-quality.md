@@ -12,8 +12,7 @@ what aspects we would be looking for in a good text from the AI?
 * no weird artifacts etc.
 * Usage of Lore entries
 
-# Narrative Cohesiveness
-...
+# Various established scales
 
 ## [Transport Narrative Questionnaire](https://www.midss.org/sites/default/files/transport_narrative_questionnaire.pdf)
 * While I was reading the narrative, I could easily picture the events in it taking place.
@@ -26,3 +25,22 @@ what aspects we would be looking for in a good text from the AI?
 * I found myself thinking of ways the narrative could have turned out differently.
 * I found my mind wandering while reading the narrative.
 * I had a vivid mental image of at least one character in the story.
+
+## [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf)(Adapted for texts)
+### Narrative Understanding
+*  At points, I had a hard time making sense of what was going on in the story.
+* My understanding of the characters is unclear.
+*  I had a hard time recognizing the thread of the story.
+### Attentional Focus
+* I found my mind wandering while reading the story.
+* While reading the story I found myself thinking about other things.
+* I had a hard time keeping my mind on the story
+### Narrative Presence
+* During the program, my mind was inside the world created by the story.
+* The story created a new world, and then that world suddenly disappeared when I finished reading the story.
+* At times during the story, the story world was closer to me than the real world.
+### Emotional Engagement
+* The story affected me emotionally.
+* During the story, when a main character succeeded, I felt happy.
+* During the story, when a main character suffered in some way, I felt sad.
+* I felt sorry for some of the characters in the story.
