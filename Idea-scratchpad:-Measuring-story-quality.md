@@ -121,7 +121,7 @@ what aspects we would be looking for in a good text from the AI?
 * The narrative affected me emotionally.
 
 
-# Various established scales (just collecting - items get sorted below)
+# Various established scales
 ## [Transport Narrative Questionnaire](https://www.midss.org/sites/default/files/transport_narrative_questionnaire.pdf)
 * While I was reading the narrative, I could easily picture the events in it taking place.
 * While I was reading the narrative, activity going on around me was on my mind.
