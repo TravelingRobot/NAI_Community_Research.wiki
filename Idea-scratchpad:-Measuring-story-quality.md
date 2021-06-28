@@ -32,7 +32,7 @@ what aspects we would be looking for in a good text from the AI?
 * This story’s events occur in a plausible order. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * This story’s sentences make sense given sentences before and after them. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * The story appears to be a single plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
-* The plot of the story is plausible.
+* The plot of the story is plausible. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 * The descriptions of things and characters in the story are plausible.
 
 ### Consistent Characterizations
