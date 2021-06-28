@@ -291,7 +291,7 @@ Position|Priority|Reserve|Type
 The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are Lore: Characters, Halfing is a Lore: Races etc
 
 ## Additional Tweak: Seperate Lore from Story with ```***``` (Monky & Kalmarr)<a name="scaffold-tweaks" />
-Forcing a ```***``` might lead to less verbatim repetition from Lore entries. Position it at -5 position and -1000 priority.
+Forcing a ```***``` might lead to less verbatim repetition from Lore entries. Position it at ~~-5~~ -4 position and -1000 priority.
 > (Empty newline, triple asterisk, empty newline) in a forced on entry at -5 position, when combined with the aforementioned stuff, is helping to de-loop the AI by getting it to not verbatim repeat things from 10-15 lines ago without apparent negative effect (ie: recall still works fine)
 
 > I think, relevant to people who don't use OPVAM's LB settings, is that character entries under his settings are at -6 position, and AN is at -4, meaning that the signpost entry was going between the two. I found that the outputs for descriptive testing were more accurate, the descriptions made more sense, and were less unnecessarily repetitive of the information in the prompt/story.
