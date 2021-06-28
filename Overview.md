@@ -239,7 +239,7 @@ Position|Priority|Reserve|Type
 -10|-500|100|Lore: Factions (multiple)
 -8|-600|200|Lore: Author's Note - General (**Defined in Lore Book**, forced activation)
 -6|-700|100|Lore: Characters (multiple)
--5|-1000|-|Lore: *** (forced activation; addition by Monkey & Kalmar [see below](#scaffold-tweaks))
+-4|-1000|-|Lore: *** (forced activation; addition by Monkey & Kalmar [see below](#scaffold-tweaks))
 -4|-800|200|Author's Note - Dynamic (**Defined in Author's Note field**)
 0|0|512|Story
 
@@ -295,6 +295,8 @@ Forcing a ```***``` might lead to less verbatim repetition from Lore entries. Po
 > (Empty newline, triple asterisk, empty newline) in a forced on entry at -5 position, when combined with the aforementioned stuff, is helping to de-loop the AI by getting it to not verbatim repeat things from 10-15 lines ago without apparent negative effect (ie: recall still works fine)
 
 > I think, relevant to people who don't use OPVAM's LB settings, is that character entries under his settings are at -6 position, and AN is at -4, meaning that the signpost entry was going between the two. I found that the outputs for descriptive testing were more accurate, the descriptions made more sense, and were less unnecessarily repetitive of the information in the prompt/story.
+(Later addition)
+> I've found that it actually seems to work a little better, with outputs that are more coherent, at -4. -5 puts it right before the AN (with writing style etc.), and -4 puts it right after.
 
 ## Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
 Not much research on it yet I believe... But you might want to check out the [revised featherlite](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite) for NAI.
