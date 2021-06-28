@@ -29,8 +29,11 @@ what aspects we would be looking for in a good text from the AI?
 * Elements of the story were related to each other.
 * All elements of the story were relevant to the plot.
 * I couldn't follow the plot of the story because it wasn't clear enough.
-* This story’s events occur in a plausible order.
-* This story’s sentences make sense given sentences before and after them.
+* This story’s events occur in a plausible order. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* This story’s sentences make sense given sentences before and after them. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* The story appears to be a single plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
+* The plot of the story is plausible.
+* The descriptions of things and characters in the story are plausible.
 
 ### Consistent Characterizations
 * I had a vivid mental image of at least one character in the story.
@@ -57,9 +60,10 @@ what aspects we would be looking for in a good text from the AI?
 * The plot of the story was original.
 * The plot was typical for this kind of story.
 * The story was innovative
-* This story uses INTERESTING LANGUAGE.
-* This story is enjoyable.
-* This story is of high quality.
+* This story uses interesting language. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* This story is enjoyable. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* This story is of high quality. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* This story’s events occur in a plausible order ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 
 ### Repetitiveness / Plot getting stalled
 * The story was very repetitive.
@@ -72,7 +76,7 @@ what aspects we would be looking for in a good text from the AI?
 * Characters repeated what other characters had said to them.
 * Particular words were used too often in the story.
 * There were similar events that occurred repeatedly in the story.
-* This story avoids repitition.
+* This story avoids repetition. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 
 ### Style
 * The text contains a broad vocabulary.
