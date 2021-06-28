@@ -4,12 +4,10 @@ No idea if this will ever go anywhere, but I want to collect some ideas on what 
 what aspects we would be looking for in a good text from the AI?
 * **Story Soundness**
 * **Creative Story Development**
-* Dialog Coherency
+* **Usage of Lore entries**
 * Repetitiveness
 * Tonal Pacing
-* Grammatical correctness
 * Style
-* Usage of Lore entries
 
 # Various established scales (just collecting - items get sorted below)
 ## [Transport Narrative Questionnaire](https://www.midss.org/sites/default/files/transport_narrative_questionnaire.pdf)
@@ -55,26 +53,83 @@ what aspects we would be looking for in a good text from the AI?
 * The story developed in a logical manner.
 * There's nothing superfluous or unnecessary in this story..
 * It was easy to understand where things were going, and how they got there.
+* Some events in the story were disjointed to the rest of the story.
+* The story includes details that contradict each other.
+* The story lacks logic.
+* The way things happen does not seem plausible.
+* Elements of the story were related to each other.
+* All elements of the story were relevant to the plot.
+* I couldn't follow the plot of the story because it wasn't clear enough.
 
 ### Consistent Characterizations
 * I had a vivid mental image of at least one character in the story.
 * Descriptions of characters in the story are consistent.
 * Characters in the story are described in a contradicting manner.
-* There was sufficient information in the story about the background and motivations of the characters.
 * It is easy to visualize the characters.
 * My understanding of the characters is unclear.
+* The way the characters are described is inconsistent.
+
+### Creativity
+* The plot development in the story was predictable.
+* What happens in the story doesn't match what I expected to happen.
+* The plot of the story was very creative.
+* The plot of the story was imaginative.
+* The plot of the story was novel.
+* I was surprised by the plot of the story.
+* The story had unexpected turns
+* It was surprising how things turned out in the story.
+* There are interesting twists and turns in the story.
+* I was intrigued by the plot.
+* The setting of the story was original.
+* Characters behaved in a predictable way.
+* The plot of the story was unconventional.
+* The plot of the story was original.
+* The plot was typical for this kind of story.
+* The story was innovative
+
+### Repetitiveness / Plot getting stalled
+* The story was very repetitive.
+* In the story, the same things happened again and again.
+* The writing seemed to use the same words over and over.
+* Characters repeated their actions with little variation.
+* The plot had no development.
+* One character did something he or she had already done previously in this story.
+* Characters said or did the same thing many times over.
+* Characters repeated what other characters had said to them.
+* Particular words were used too often in the story.
+* There were similar events that occurred repeatedly in the story.
 
 ### Style
 * The text contains a broad vocabulary.
+* The story used complex vocabulary.
 * The wording of this text is very precise.
 * The text is easy to understand.
-* The language used to write the story was appropriate and effective. 
+* The language used to write the story was appropriate and effective.
+* The writing style is too complicated to be understood easily.
+* The story contained a great deal of detail.
+* The writing style of the story was very good.
+* The writing style was entertaining.
+* The author's choice of words was elegant
 
 ### Tonal Pacing
-* The story moved at an appropriate pace.
+* The story moved at a fast pace.
 * Too much happened at once. 
 * Too little happened at once.
 * The story was exciting to read.
+* It took a long time for things to happen in the story.
+* The story dragged on and on.
+* Nothing seemed to be happening in the story.
+* There was plenty of action in the story.
+* Many things seemed to be happening at once in the story.
+
+### Usage of Lore entries (I would probably leave this for a separate study, but I need to look through the current test set first)
+* The description of the character in the first text matches with the character in the story.
+* The description of the character in the first text contradicts how the same character is later characterized in the story.
+* Traits of the character in the first text can be also be found when the character is described in the story.
+* The character described in the first text seems to have nothing in common with the character of the same name in the story.
+* The character described in the story seems to be based on the character in the first text.
+* The characters of the two texts are similar.
+* The personality and traits of the characters match in both texts.
 
 ### Immersiveres (too high level - will probably not use)
 * While I was reading the narrative, I could easily picture the events in it taking place.
