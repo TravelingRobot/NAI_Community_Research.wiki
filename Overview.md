@@ -1,4 +1,6 @@
-last updated (German time): 1.00am, 28/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/858844313131679745))\
+** NOTE: These findings and observations were all made with _Sigurd v2_. Many of the things in here *should* still hold true for Sigurd v3, but we do not know for sure. Use at your own risk in v3 (and if you - let us know in #community-research how that worked out for you ;-). **
+
+last updated (German time): 6.00Pm, 29/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/859105006544224256))\
 summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
 
 # Table of Contents
@@ -23,8 +25,7 @@ Hopefully this will assist people in their research efforts and provide somethin
 **To be clear: This is not meant to be a replacement for the [NAI Wiki](https://naidb.miraheze.org/wiki/Main_Page) (nor could it be)! This is a supposed to be a log of the frenzy of early research activity on the NAI discord after NAI entered open beta. If you are looking for advice on using NAI with methods that are *known and confirmed* to work use the NAI wiki!**
 
 # The tl;dr (for new users)<a name="the-tl-dr" />
-For now, write your entries in [concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F). Put [] around them. For entries longer than a few words, repeat the title word  of the entry or signal pronoun (he/she/it) every 10 tokens to make sure the AI does not "forget" what you are talking about.
-* Example: ```[ Mark is a 35 year old witty man. He is strong and has red hair.]```
+For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [concise prose](#concise-prose), or [full prose](#full-prose) depending on what feels more natural to you.
 
 ## Can I just import my old AID world info in zaltys/catnip/featherlite, etc.?
 In short: Yes, it just will not be the ideal for NAI.
@@ -80,6 +81,22 @@ A:
 * 22/30 correct with pink (Prose and Default)
 * 30/30 correct with pink (Prose and 1.0 Rep Penalty)
 *(should be clear, but these differences are all within margin of errors, ps > 0.34. So do not infer one format is more effective than the other from this. Bigger sample sizes would be interesting though...)*
+
+## Full Prose<a name="full-prose" />
+So there is a bit of an ongoing debate of full prose versus condensed formats with OccultSage being the main proponent of using full prose for Lore entries. While I disagree with some of his points I'll try to present his arguments that I think are worth considering: 
+* So far no conclusive evidence has been presented against either full prose or the more condensed formats
+* *Well-written* full prose entries have the distinct advantage that they can be used to guide the style of the AI. (In that case you obviously drop the [] around your lore entries)
+* In theory the style of condensed lore entries might leak into your output (but so far this has not been observed to be a huge problem for most common condensed formats enclosed in ```[]``` , even when testing in an empty prompt).
+The following are things I *suspect* to be true (but take with a grain of salt):
+* Full prose give you plenty of syntactic sugar that *might* help making relationships between entities a bit more explicit. This could maybe help with defining more complex relationships/concepts *(this is just my own hunch though)*
+* Condensed formats on the other hand let you focus on just the keywords you want to associate with a topic word. This *might* help with making the relationships between topic word + trait stronger (less "baggage" from connecting words as Rinter has put it)
+So full prose or a condensed format? My take on it is that currently it seems like you will not be doing much wrong either way. So I would recommend to write the entries in what makes the most intuitive sense for you and feel free to experiment with other formats as you see fit.
+
+## Concise Prose<a name="concise-prose" />
+[Concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F) seems to work quite well in NAI (concise prose in this context = very short simple sentences). I only give it a heading here, because it is well suited for beginners. A good starting point is to start with the topic word and try to not let the sentence run longer than 10 tokens. Then begin the next sentence either with the topic word of the entry or a signifier pronout (he/she/it/his/her/its). This way the AI hopefully does not "forget" what you are talking about. Put [] around your entry. Then put a space after the opening ```[``` (so: ```[ Mark...```).
+If you want to experiment with more condensed formats: Transitioning to [NAI caveman](#caveman) is quite easy from concise prose.
+* Example: ```[ Mark is a 35 year old witty man. He is strong and has red hair.]```
+
 
 ## Cat\<nip\> (tested by rando, Cass)
 Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
@@ -205,7 +222,7 @@ he had hundreds at one point
 > Adding this entry and the genre seemed to finally do it. Clearly more anime is needed in the finetune though.
 
 ## NAI Featherlite (Rinter)
-* Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions)
+* Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions); notes on experimental ideas [here](https://github.com/RinterWaptor/NAI-research/wiki/Feather-labs)
 > there's not much to say really. Replace bullet with [ ], and you don't need to worry about space removal between words and symbols. That's about it :smile:
 
 > one other change (mainly to prevent word mashing format leaking) would be to dial back the amount of wordmashing, since it's not really that important anymore.\
@@ -301,8 +318,32 @@ Forcing a ```***``` might lead to less verbatim repetition from Lore entries. Po
 (Later addition)
 > I've found that it actually seems to work a little better, with outputs that are more coherent, at -4. -5 puts it right before the AN (with writing style etc.), and -4 puts it right after.
 
+## Scaffold with splitting up of entries (Fuzzy)
+> Some of my characters accumulated 6 lines of Info-dump and when I looked at the context it looked like one giant void of story, so I once again let myself get inspired by SC2 from ye olden days and have started to split up the LB for Characters and Groups (Races atm, but could be used for Classes or something like that as well?) into General(MAIN),Appear(SEEN) and Mental(HEARD)
+
+> The A/N [Dynamic] is my bruteforce "THIS IS HAPPENING NOW" if I got an idea WHAT I want to happen, but not HOW.
+
+Position|Priority|Reserve|Type
+-|-|-|-
+0|-10|500|Memory
+-15|-200|200|Lore: Concepts
+-13|-500|200|Place: General
+-10|-500|200|Place: Appear
+-11|-550|200|Faction: Overview
+-11|-575|200|Faction: Group
+-11|-600|200|Faction: Rank
+-4|-700|200|Lore: Author's Note - General (**Defined in Lore Book**, forced activation)
+-10|-725|200|Group: General
+-6|-775|200|Group: Appear
+-4|-925|200|Group: Mental
+-10|-750|200|Character: General
+-6|-800|200|Character: Appear
+-4|-1000|200|Character: Mental
+-4|-2000|200|Author's Note - Dynamic (**Defined in Author's Note field**)
+0|0|512|Story
+
 ## Should I split up a single entry into several entries over different positions (like in EWIJSON Featherlite/Futureman)?
-Not much research on it yet I believe... But you might want to check out the [revised featherlite](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite) for NAI.
+Not much research on it yet I believe... But you might want to check out the [revised featherlite section on positioning](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite#priority-and-insertion) for NAI.
 
 # Various Lore tricks<a name="lore-tricks" />
 * Make someone mute (Monky):
@@ -332,10 +373,12 @@ Not much research on it yet I believe... But you might want to check out the [re
 * ```&``` still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
 * ```()``` for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
 * ```***```, ```~~~```, and maybe even ```◇ ◇ ◇``` (Various): can be used to mark a time/scene jump (can also use new lines, but these seem to be weaker).
+    * (Note: ```***``` should work best for v3 (Finetune, Zaltys))
 
 # Author's Note<a name="authors-note" />
 * ~~Not too much research into good keywords to use, I believe (apart from  what [we already had for AID](https://justpaste.it/9ofj1))?~~ Looks like we are already getting some momentum here - first findings below!
 ## A/N categories (Shincore, GruntBull, Wolfhound, Potato)
+The following have been tried by people and might be worth to experiment with:
 ```
 setting:
 writing style: (suggested by Shincore: "strikingly vivd& descriptive& verbose")
@@ -354,6 +397,9 @@ Tone: (not too strong)
 Write: (see Wolfhound's example)
 ```
 
+...That being said the following categories are the ones *actually used in the fine-tune* (Zaltys)
+```[ Author: <author>; Tags: <tag list>; Genre: <genre list> ]```
+
 ## List of attributes for ```writing style:```
 * ```sesquipedalian``` for purple prose (amiavamp, Cass)
     Cass: "I will say, "sesquipedalian" is SUPER heavy. Even with no context just having [ Writing style: sesquipedalian.] does a ton. (Using Monky settings + OPVAM scaffolding)"
@@ -365,6 +411,16 @@ Write: (see Wolfhound's example)
 ## List of attributes for ```author:```
 * ```[Author: H.P. Lovecraft]```: "gave me purple prose by itself, though there are likely other authors that work even better. Someone romantic era." (amiavamp)
 * ```[Author: A.A. Milne, Kenneth Grahame, Tove Jansson]```: "the cuteness is too strong" (tymime)
+* ```[ Author: Vladimir Nabokov]``` Fans of Nabokov might also want to check this [Nabokov generator (discord link)](https://discord.com/channels/836774308772446268/845669718735716362/858577247807471686) (OccultSage)
+
+## Hacking A/N with quotes (OccultSage, Valahraban)
+* Try including a quote from the author's work. That should get you outputs more closely matching that author. 
+```
+[ Author: Lovecraft, Genre: Cosmic horror, Style: Write descriptive prose with an eerie tone.]
+[ "And with strange aeons even death may die."]
+```
+* Should also be very useful if you want to generate a prompt in the style of a certain author
+* OccultSage has taken this approach to the extreme with his [Nabokov generator (discord link)](https://discord.com/channels/836774308772446268/845669718735716362/858577247807471686), by not only using A/N, but also injecting several quotes into context with Lore entries
 
 ## Examples
 (from Shincore)\
@@ -431,33 +487,10 @@ This might be reinforced with the following in memory:
 Basileus has started to sample data with different generator settings and have them be rated by [this AI tool](https://prowritingaid.com/). You can find the latest data [here](https://docs.google.com/spreadsheets/d/1a-oHJdBUvwTUam7Y9U9vqEvrcd4fK2q3oqm3H4iI4G0/edit#gid=360498663). I have done some first statistical analysis of the data in [this repo](https://github.com/TravellingRobot/NAI_gen_set_experiment).
 
 First findings:
-* Randomness alone and *when not changing the other default settings* has no impact whatsoever on AI-rated Grammar/Style/Spelling or what they call "Glue Index" (too many "common, low-quality, or nondescript" words)
-
-* Randomness does have a strong (linear) influence on readability. The higher the randomness, the lower the readability score tends to be. In this data the randomness settings explains a whooping 30% of the variation of the Readability Grade! The readability represents "what grade level of students could understand and engage with your writing. For instance, a score of 7 means that seventh-grade students could read your work.". *In general* a lower readability score is thus better. However, if it gets too low, the style might become a bit simplistic.
-
-It is not totally clear what this exactly *means*. We might have to look at the actualy outputs more closely. Good readability is not always better. If on low randomness the AI starts writing really caveman style with lots of short, simple sentences that has good "readability" but is not really the sort of writing style we want.
-
-Picking the two most extreme examples from the dataset already leads to interesting hints how this could be interpreted:
-
-### Good readability, low randomness:
-
-> "The corridors were empty, quiet save for the soft creak of Nora's boots. The corridor walls were a dull gray color with dark metallic veins. She felt her way along the wall, counting the doors as she passed them. She reached the end of the hall without incident.
->
-> Nora entered the main dining room to find it empty except for a lone figure at one of the tables. Sully sat alone, wearing a thick coat and hat over his hairless head. His long fingers gripped the table edge as he stared into space.
->
-> He looked up when Nora approached. ""Good morning,"" he said softly, then stood.
->
-> ""Morning,"" Nora replied. She took a seat opposite him.
-
-### Bad readability, high randomness:
-
-> "The walk down two long corridors lined with closed doors was routine in its ordinariness, a series of intersections with rows of bunks along either side. The colonists'living arrangements were cramped compared to those at the Company's headquarters, which were larger and luxurious. But there was also less privacy for people living alone than at home, given the small number of colony staff members. Nora could see several lights flickering on as other colonists awoke, heard quiet conversation as she passed, and spotted a woman eating cereal from a bowl, her head down and back to the wall.
-> 
-> With a frown, Nora turned right after passing another door with no light indicating activity. After the first hall with the rows of bunk beds ran three more before ending at a common room. She paused beside one last set of lockers where she gathered up her dirty clothes and personal belongings, stuffing them inside the locker with grim determination and pulling the door shut behind her.
-
-* Note how good readability/low randomness has indeed very short ("readable") sentences, but it is not necessarily bad if you want a fast-paced style.
-* "bad readability"/high randomness seems great for long, elaborate descriptions
-* Interestingly in both cases the AI actually "stays on rails", the writing style and feel is just very different
+* Randomness and sampling affects readability (high readability grade = complex sentences with "big" words)
+* Randomness has a quadratic relationship with Readability (a curve with an inverted "U" shape). It looks like randomness leads to low complexity in the 0.4-0.6 range. Higher or lower than that complexity increases. (See graph [here]())
+* TF-Sampling has a quadratic impact on randomness (curve with uptick to the left). Right now it looks like TFS has barely any influence with TFS > 0.7, below that complexity starts to increase. (See graph [here]())
+* No meaningful effects of randomness and sampling on what ProWritingAid calls "Grammar/Style/Spelling" and "Glue Index" (using filler words).
 
 ## Different generator settings
 Also check #generation-settings in the NAI discord, I currently have no time to also summarize stuff in there. (Note that NAI let's you easily import/export generation settings. I only write them down here so we can begin to see patterns).
