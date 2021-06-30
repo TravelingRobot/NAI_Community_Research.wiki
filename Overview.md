@@ -1,7 +1,9 @@
-** NOTE: These findings and observations were all made with _Sigurd v2_. Many of the things in here *should* still hold true for Sigurd v3, but we do not know for sure. Use at your own risk in v3 (and if you - let us know in #community-research how that worked out for you ;-). **
+**NOTE: These findings and observations were all made with _Sigurd v2_. Many of the things in here *should* still hold true for Sigurd v3, but we do not know for sure. Use at your own risk in v3 (and if you - let us know in #community-research how that worked out for you ;-).**
 
-last updated (German time): 6.00Pm, 29/06/2021 ([discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/859105006544224256))\
-summarized all chat messages after beta launch (14/06 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))
+summarized all chat messages after beta launch (14/06/2021 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))\
+up to launch of Sigurd v3 for Opus (29/06/2021) [discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/859197428846297119)
+
+I will still try to occassionally update this document, but many researchers will move on and tinker with v3 from now on.
 
 # Table of Contents
 [Introduction](#Introduction)\
@@ -35,6 +37,11 @@ Slightly longer answer (careful - mostly just my own opinion): In general most f
 # Lore formats<a name="lore-formats" />
 Starting off with a word of caution by zaltys:
 > I'd recommend not going overboard with format research, as NAI is always working on new models and the way the 'formats' work is likely to change without much warning.
+
+An analogy by Gnurro that I think is a good way to think about Lore entries (and context manipulation in general):
+> the AI can be primed like people is kinda what this whole transformers thing is about.\
+> It's like saying "green, lush, fresh" to make people more likely to say "plants".\
+> All the shortened formats basically do that, but people think they do some hacking/computer thing, while it's actually a language thing. Transformers are just that good at simulating how people associate words.
 
 ## Which format is better?
 First empirical results by Basileus suggest no significant difference between single paragraph or multi-line prose, JSON, single or multi-line caveman (*n* for each format = 100, *ps* > 0.19 (not corrected for multiple testing!))
@@ -225,9 +232,9 @@ he had hundreds at one point
 * Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions); notes on experimental ideas [here](https://github.com/RinterWaptor/NAI-research/wiki/Feather-labs)
 > there's not much to say really. Replace bullet with [ ], and you don't need to worry about space removal between words and symbols. That's about it :smile:
 
-> one other change (mainly to prevent word mashing format leaking) would be to dial back the amount of wordmashing, since it's not really that important anymore.\
->\
->You may just wanna keep it for adjective-noun combos to help enforce some association, but other than that...
+> one other change (mainly to prevent word mashing format leaking) would be to dial back the amount of wordmashing, since it's not really that important anymore.
+
+> the tl;dr of modern featherlite now-a-days is [ pointer topic filter: spectrumofattributes topic moreattributes ] with some wordmashing only between associated words....
 
 # Regex magic for lore keys<a name="regex" />
 * Important to note: *Regular* keys are case-insensitive, but *regex keys* are not. Flags are now supported so you can just add the *i* flag to make regex keys case-insensitve ```/giraffe/i```
@@ -395,23 +402,29 @@ situation:
 storyline:
 Tone: (not too strong)
 Write: (see Wolfhound's example)
+Year: (OccultSage, works surpsingly well - although zaltys noted just doing something like "1867 AD" without "Year:" might work better)
+Period: (OccultSage, could need more testing but first results seem promisings)
 ```
 
 ...That being said the following categories are the ones *actually used in the fine-tune* (Zaltys)
 ```[ Author: <author>; Tags: <tag list>; Genre: <genre list> ]```
 
-## List of attributes for ```writing style:```
+## List of attributes for ```Writing style:```
 * ```sesquipedalian``` for purple prose (amiavamp, Cass)
     Cass: "I will say, "sesquipedalian" is SUPER heavy. Even with no context just having [ Writing style: sesquipedalian.] does a ton. (Using Monky settings + OPVAM scaffolding)"
 * ```Leo Trotsky``` (by Potato - used in ```[Style: Leo Trotsky]```. Might also try as ```author:``` attribute?)
     > It's...hella purple, but in a run-on sentence kind of way.
 * ```Creative``` to be more "story-like" (Kaelia)
     > Sometimes you just have to be very literal. It decides that this is no longer a wiki page and is creative writing, so instead of "x says, y says" I get "x assures you, y decides" and so on, and the general flow is just less like a manual and more like, well, writing
+* ```chaotic and bad``` seems to works quite well...but why would you want this? (Arjuna)
 
-## List of attributes for ```author:```
-* ```[Author: H.P. Lovecraft]```: "gave me purple prose by itself, though there are likely other authors that work even better. Someone romantic era." (amiavamp)
-* ```[Author: A.A. Milne, Kenneth Grahame, Tove Jansson]```: "the cuteness is too strong" (tymime)
-* ```[ Author: Vladimir Nabokov]``` Fans of Nabokov might also want to check this [Nabokov generator (discord link)](https://discord.com/channels/836774308772446268/845669718735716362/858577247807471686) (OccultSage)
+## List of attributes for ```Author:```
+* ```H.P. Lovecraft```: "gave me purple prose by itself, though there are likely other authors that work even better. Someone romantic era." (amiavamp)
+* ```A.A. Milne, Kenneth Grahame, Tove Jansson```: "the cuteness is too strong" (tymime)
+* ```Robert E. Howard```: "It's the most consistent one I've found." (placebomancer)
+
+## List of attributes for ```Tone:```
+* ```light and peaceful``` (Arjuna)
 
 ## Hacking A/N with quotes (OccultSage, Valahraban)
 * Try including a quote from the author's work. That should get you outputs more closely matching that author. 
@@ -461,16 +474,27 @@ for "beige" prose
 # Director Instructions to the AI<a name="instructions-ai" />
 * You can use [] in your input to give "instructions" to the AI\
 ```[describe:a gun fight;]```
+* More experiments by Cass let me believe that it might be most useful to think about these as "stage instructions" like you would see them written out in a play just before a scene
 
-## List of confirmed commands for director notes (Monky & GruntBull)
+## List of confirmed commands for director notes (Monky, GruntBull, Cass)
+* [ SETTING: ] 
+    * to describe the situation that the following scene will play in, although sometimes it might steer strongly towards a "play-like" writing style?
 * [ Input: ...]
 * [ Action: ...]
 * [ Setting: ...]
-* [ Event: ...] (very strong, *but* might not always have the AI describe the event, instead the AI might assume it happened.)
+* [ Event: ...]
+    * very strong, *but* might not always have the AI describe the event, instead the AI might assume it happened. 
+    * I had some limited success in doing an empty line and then ```[ Describe the event in future tense]``` (definetly needs more testing though)
+        ```
+        
+        [ Next, 3 men will barge in and will try to abduct Max]
+        ```
 * [ Describe: ...]
 * [ POV: ...]
-* [ Do: ...] (also see below, assumes protagonist) 
-* [ Say: ...] (weaker than the rest, but works. Also see below, assumes protagonist) 
+* [ Do: ...]
+    * also see below, assumes protagonist
+* [ Say: ...]
+    * weaker than the rest, but works. Also see below, assumes protagonist
 
 ## Director's note for a COYA style (Rando)
 You can also use this to mimic AID's COYA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
