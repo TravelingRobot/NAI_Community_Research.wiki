@@ -1,0 +1,11 @@
+# Notes on Testing Lore Formats
+* Gnurro noted that a good test for a format's accuracy is trying to override known AI biases
+## Names with known bias (Cass)
+### Bias towards Black and/or brown hair
+* Akari: Black 10/30, Brown 7/30
+* Maki: Black 14/30, Brown 7/30
+* Sakura: Black 14/30, Brown 6/30
+* Ryusei: Black 13/30, Brown 7/30
+* Satan: Black 15/30, Brown 6/30
+### Other
+* Fluttershy: Brown 10/30, Purple 8/30
