@@ -8,7 +8,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols-&-Punctuation)\
 [Regex Magic for Lore Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lore-Keys)\
 [Positioning Entries: The Scaffold](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Positioning-Entries:-The-Scaffold)\
-Author's Note\
+[Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Note)\
 Director instructions to the AI\
 Generation Settings
 # Findings for Sigurd v3
