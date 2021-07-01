@@ -1,3 +1,18 @@
+# Table of Contents
+[For new users (the tl;dr)](#the-tl-dr)\
+[General Notes](#general-notes)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Which format is better?](#format-beter)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Encapsulation signs](#encapsulation)\
+[List of Lore Formats](#list-formats)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Full Prose](#full-prose)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Concise Prose](#concise-prose)\
+&nbsp;&nbsp;&nbsp;&nbsp;[NAI Caveman](#caveman)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
+&nbsp;&nbsp;&nbsp;&nbsp;[NAI Featherlite](#featherlite)\
+&nbsp;&nbsp;&nbsp;&nbsp;[JSON style](#json)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Python Dict Style](#python)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Revised "no more JSON format"](#not-json)
+
 # For new users (the tl;dr)<a name="the-tl-dr" />
 For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [concise prose](#concise-prose), or [full prose](#full-prose) depending on what feels more natural to you.
 
@@ -6,7 +21,7 @@ In short: Yes, it just will not be the ideal for NAI.
 
 Slightly longer answer (careful - mostly just my own opinion): In general most formats seem to work okayish, but will not be ideal for NAI. NAI's model are likely to have their own strength and weaknesses, and formats that played to dragon's strength might not play to Calliope's/Sigurd's strength. (Dragon: much bigger base model so better at "understanding" implied semantic relations, tight token/character limit so formats should use as little characters as possible; versus NAI models: need things to be spelled out more explicity, but no need to be super stingy with your characters)
 
-# General notes on Lore Formats
+# General notes on Lore Formats<a name="general-notes" />
 A word of caution by zaltys:
 > I'd recommend not going overboard with format research, as NAI is always working on new models and the way the 'formats' work is likely to change without much warning.
 
@@ -15,16 +30,17 @@ An analogy by Gnurro that I think is a good way to think about Lore entries (and
 > It's like saying "green, lush, fresh" to make people more likely to say "plants".\
 > All the shortened formats basically do that, but people think they do some hacking/computer thing, while it's actually a language thing. Transformers are just that good at simulating how people associate words.
 
-# Which format is better?
+## Which format is better?<a name="format-better" />
 [First empirical results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results) found no significant difference between performance of different formats so far.
 
-# Encapsulation signs
+## Encapsulation signs<a name="encapsulation" />
 * Using ```[]``` seems to work best.
     * As always leave a space after the ```[```. (So: ```[ Mark...]```)
 * Be mindful about using {}, you *might* get unwanted associations with programming languages (Valahraban)
     > the wiki people say {} is closer to the topic of programming/pure data and I'm inclined to agree
 
-# Full Prose<a name="full-prose" />
+# List of Lore Formats<a name="list-formats" />
+## Full Prose<a name="full-prose" />
 So there is a bit of an ongoing debate of full prose versus condensed formats with OccultSage being the main proponent of using full prose for Lore entries. While I disagree with some of his points I'll try to present his arguments that I think are worth considering: 
 * So far no conclusive evidence has been presented against either full prose or the more condensed formats
 * *Well-written* full prose entries have the distinct advantage that they can be used to guide the style of the AI. (In that case you obviously drop the [] around your lore entries)
@@ -34,21 +50,21 @@ The following are things I *suspect* to be true (but take with a grain of salt):
 * Condensed formats on the other hand let you focus on just the keywords you want to associate with a topic word. This *might* help with making the relationships between topic word + trait stronger (less "baggage" from connecting words as Rinter has put it)
 So full prose or a condensed format? My take on it is that currently it seems like you will not be doing much wrong either way. So I would recommend to write the entries in what makes the most intuitive sense for you and feel free to experiment with other formats as you see fit.
 
-# Concise Prose<a name="concise-prose" />
+## Concise Prose<a name="concise-prose" />
 [Concise prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F) seems to work quite well in NAI (concise prose in this context = very short simple sentences). I only give it a heading here, because it is well suited for beginners. A good starting point is to start with the topic word and try to not let the sentence run longer than 10 tokens. Then begin the next sentence either with the topic word of the entry or a signifier pronout (he/she/it/his/her/its). This way the AI hopefully does not "forget" what you are talking about. Put [] around your entry. Then put a space after the opening ```[``` (so: ```[ Mark...```).
 If you want to experiment with more condensed formats: Transitioning to [NAI caveman](#caveman) is quite easy from concise prose.
 * Example: ```[ Mark is a 35 year old witty man. He is strong and has red hair.]```
 
-# Monky's NAI Caveman<a name="caveman" />
+## Monky's NAI Caveman<a name="caveman" />
 * Use <= 18 tokens per line
 * Repeat signal pronoun (he/she/it) every 10 token (so about middle of the line)
 * Might work better with "Descriptions: Write in prose" in A/N. (RollForPanda)
-## Basic Format (copied from Fuzzy)
+### Basic Format (copied from Fuzzy)
 ```
 [ NAME 7token REINFORCEMENT 7token ]
 [ NAME 7token REINFORCEMENT 7token ]
 ```
-## Examples
+### Examples
 ```
 [ Lucy hair shining golden, very long, her skin pale white, heavily scarred]
 [ Lucy eyes bright blue, sparkle brilliantly, her outfit polished black leather armor]
@@ -78,7 +94,7 @@ If you want to experiment with more condensed formats: Transitioning to [NAI cav
 [ Fox girl traits are fox-like ears, tail, claws, and attitude]
 ```
 
-### Kitsunes (rando)
+#### Kitsunes (rando)
 (added here because it is sort of between prose and caveman imho...)
 ```
 [Kitsunes: girls that have the form of a human, but have fox ears and one or more fox tails.]
@@ -86,13 +102,13 @@ If you want to experiment with more condensed formats: Transitioning to [NAI cav
 ```
 > Adding this entry and the genre seemed to finally do it. Clearly more anime is needed in the finetune though.
 
-# Cat\<nip\> (tested by rando, Cass)
+## Cat\<nip\> (tested by rando, Cass)<a name="catnip" />
 Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
 * Still seems to still work fine in NAI
 * Writing the entry single line (seperate with ```.```) also seems to work okay
 * can get some rare leaks with & and <>, you might want to ban <>, just in case
 
-# NAI Featherlite (Rinter)
+## NAI Featherlite (Rinter)<a name="featherlite" />
 * Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions); notes on experimental ideas [here](https://github.com/RinterWaptor/NAI-research/wiki/Feather-labs)
 > there's not much to say really. Replace bullet with [ ], and you don't need to worry about space removal between words and symbols. That's about it :smile:
 
@@ -100,13 +116,13 @@ Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip-
 
 > the tl;dr of modern featherlite now-a-days is [ pointer topic filter: spectrumofattributes topic moreattributes ] with some wordmashing only between associated words....
 
-# Rando's JSON style
+## Rando's JSON style<a name="json" />
 * Essentially make a JSON and then minify it to one whole line
-## Why use JSON?
+### Why use JSON?
 * Can be manipulated with code
 * Useful for using scraped content as Lore entry
 * Supports nesting
-## Examples:
+### Examples:
 ```[{"Aliens":{"speciesType":"dangerous and terrifying insectoid monsters","behaviors":"ambush predators who strike with stealth and speed","motives":"behavior is driven by instinct, hunger, and animalistic cunning","appear":"Aliens are tall and sleek with serpentine grace and sinuous tails. Alien bodies are covered in glistening dark black chitin with sharp claws and teeth."}}]```
 
 ```[{"Lucy":{"sex": "female","speech": "Lucy is a mute & speaks only in sign language.","hair": "shining golden, very long", "skin": "pale white, heavily scarred", "eyes": "bright blue, sparkle brilliantly", "wears": "polished black leather armor", "weighs": "fifty five pounds", "height": "3.5", "race":"angel (wingless)"} }]```
@@ -125,10 +141,10 @@ kept having them come from his back\
 same with the number of tentacles\
 he had hundreds at one point
 
-# RollForPanda's Python Dict Style
+## RollForPanda's Python Dict Style<a name="json" />
 > it's literally just a Python Dictionary, without the " before and after the : (I've found it helps stop leaking). I've also found I don't have to reinforce who I'm referring to within the lore entry. I haven't tested a lot, but so far it looks promising.
 
-## Examples
+### Examples
 
 ```
 [ Jane = {"Gender: Female", "Race: Advura", "Head: Elongated, Chitinous,", "Hair: Hairless", "Eyes: Not visible, Covered by chitin", "Skin: Grey, Chitinous"}]
@@ -163,7 +179,7 @@ he had hundreds at one point
 ```
 > Note: For anyone that wants to try these out, they are NOT optimized for token count right now, just testing the format frame.
 
-# Rando's revised "no more JSON format"
+## Rando's revised "no more JSON format"<a name="not-json" />
 (sorry for the name - just had to call it something for the heading for now...)
 > JSON is making me mad. When an unlikely result (like an elf child being 70 in Overlord) happens, it still tends to go nuts and grab info even outside the brackets and inside other brackets.I'm testing out converting it to a format that reminds the AI who it's talking about for every category.
 
