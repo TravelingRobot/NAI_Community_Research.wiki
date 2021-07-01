@@ -1,10 +1,3 @@
-**NOTE: These findings and observations were all made with _Sigurd v2_. Many of the things in here *should* still hold true for Sigurd v3, but we do not know for sure. Use at your own risk in v3 (and if you - let us know in #community-research how that worked out for you ;-).**
-
-summarized all chat messages after beta launch (14/06/2021 - [discord link for my start cutoff point](https://discord.com/channels/836774308772446268/837581164436258837/853793787691401216))\
-up to launch of Sigurd v3 for Opus (29/06/2021 - [discord link for last end point](https://discord.com/channels/836774308772446268/837581164436258837/859197428846297119))
-
-I will still try to occassionally update this document, but many researchers will move on and tinker with v3 from now on.
-
 # Table of Contents
 [Introduction](#Introduction)\
 [The tl;dr (for new users)](#the-tl-dr)\
