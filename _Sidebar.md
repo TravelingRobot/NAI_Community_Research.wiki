@@ -11,5 +11,4 @@
 ...
 # Other
 [Tools]()\
-[Methodology]()
-
+Research Methodology
