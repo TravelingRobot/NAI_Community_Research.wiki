@@ -5,7 +5,7 @@
 [Lore Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lore-Formats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Format Testing Results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results)\
 Various Lore Tricks\
-Regex Magic for Lore Keys\
+[Regex Magic for Lore Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lore-Keys)\
 Positioning Entries\
 Author's Note\
 Director instructions to the AI\
