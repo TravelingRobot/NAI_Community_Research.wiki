@@ -25,6 +25,6 @@ First empirical results by Basileus suggest no significant difference between si
 
 # Encapsulation signs
 * Using ```[]``` seems to work best.
-    * As always leave a space after the ```[```. (So: ```[ Mark...]```
+    * As always leave a space after the ```[```. (So: ```[ Mark...]```)
 * Be mindful about using {}, you *might* get unwanted associations with programming languages (Valahraban)
     > the wiki people say {} is closer to the topic of programming/pure data and I'm inclined to agree
