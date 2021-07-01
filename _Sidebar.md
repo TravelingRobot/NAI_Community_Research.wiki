@@ -1,4 +1,4 @@
-[Introduction](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Introduction)
+[Introduction](https://github.com/TravellingRobot/NAI_Community_Research/wiki)
 # Findings for Sigurd v2
 [All on one page (about to be sorted in seperated pages soon](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Overview-for-v2)\
 Lore Formats\
