@@ -141,7 +141,7 @@ kept having them come from his back\
 same with the number of tentacles\
 he had hundreds at one point
 
-## RollForPanda's Python Dict Style<a name="json" />
+## RollForPanda's Python Dict Style<a name="python" />
 > it's literally just a Python Dictionary, without the " before and after the : (I've found it helps stop leaking). I've also found I don't have to reinforce who I'm referring to within the lore entry. I haven't tested a lot, but so far it looks promising.
 
 ### Examples
