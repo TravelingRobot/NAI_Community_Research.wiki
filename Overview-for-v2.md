@@ -371,6 +371,7 @@ Not much research on it yet I believe... But you might want to check out the [re
 * ```''``` for binding words together (Shincore): Use '...'. ```Asian/'Pacific Islander'``` for an Asian Pacific Islander, ```'fully automated'```, ```'first name last name'```, etc.
     * Note by Rinter: >"[in AID] ' and _ had some overlapping use case, but generally ' was literal and _ was instructional. Literal in the sense that you're telling the AI to always write it this way, exactly."
 * ```&``` still seems to work as 'and' for lists (basically a replacement of ","; as in CAT<nip>, etc.) (Noli, Shincore)
+    * ```&``` appears to be a powerful list separator. The AI seems to use the list items more reliably in concise formats. Uncertain of value in full prose. (Kalmarr)
 * ```()``` for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
 * ```***```, ```~~~```, and maybe even ```◇ ◇ ◇``` (Various): can be used to mark a time/scene jump (can also use new lines, but these seem to be weaker).
     * (Note: ```***``` should work best for v3 (Finetune, Zaltys))
@@ -427,6 +428,13 @@ Period: (OccultSage, could need more testing but first results seem promisings)
 ```
 * Should also be very useful if you want to generate a prompt in the style of a certain author
 * OccultSage has taken this approach to the extreme with his [Nabokov generator (discord link)](https://discord.com/channels/836774308772446268/845669718735716362/858577247807471686), by not only using A/N, but also injecting several quotes into context with Lore entries
+
+## Punctuation in Author's Notes
+* Using `&` instead of commas in lists (Kalmarr):
+  * In both v2 and v3, using commas to separate lists appears to have a detrimental effect on items later in the list. 
+    * With `[ Writing Style: sesquipedalian, creative ]`, I found that the `creative` attribute was less powerful.
+    * When replacing `,` with `&` in the above example, saw instant effect with more creative and enjoyable writing in outputs. 
+    * `&&` appears to also reinforce the individual list items, perhaps more strongly, but I have not tested it for more than two items in one list.
 
 ## Examples
 (from Shincore)\
