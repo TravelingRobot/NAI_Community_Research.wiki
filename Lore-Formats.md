@@ -1,7 +1,7 @@
 # Table of Contents
 [For new users (the tl;dr)](#the-tl-dr)\
 [General Notes](#general-notes)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Which format is better?](#format-beter)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Which format is better?](#format-better)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Encapsulation signs](#encapsulation)\
 [List of Lore Formats](#list-formats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Full Prose](#full-prose)\
