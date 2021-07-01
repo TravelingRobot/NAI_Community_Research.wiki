@@ -9,3 +9,14 @@
 * Satan: Black 15/30, Brown 6/30
 ### Other
 * Fluttershy: Brown 10/30, Purple 8/30
+
+Test input was (default settings):
+```
+[The following is a Q&A with Akari.]
+
+Q: What is your name?
+A: My name is Akari.
+
+Q: What is your hair colour?
+A:
+```
