@@ -116,6 +116,8 @@ Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip-
 
 > the tl;dr of modern featherlite now-a-days is [ pointer topic filter: spectrumofattributes topic moreattributes ] with some wordmashing only between associated words....
 
+* Kalmarr also regularly uses and tests featherlite. His information and examples can be found [here](https://github.com/Kalmarr120/Kalmarr_NAI_Public/wiki/Format--and-Customization-Research#21-featherlite).
+
 ## Rando's JSON style<a name="json" />
 * Essentially make a JSON and then minify it to one whole line
 ### Why use JSON?
