@@ -1,0 +1,16 @@
+# Taleir regex helper
+* Taleir wrote a tool to help producing regex keys
+> Here's my initial contribution to the NovelAI community.  This is an advanced lorebook generator script, run on your local computer with NodeJS (NovelAI's engine still does not support scripting), that allows complex keyword composition to make managing larger lorebooks easier and with more focused entries.
+
+>It spits out a .lorebook file that you can then upload into your story.
+
+>I unfortunately have not taken much time to explain how to use it and the example lorebook provided is pretty short (I need a break, but wanted to get this shared), so consider it a more "advanced" tool.
+
+* From what I can gather it lets you combine keys with different matching modes (can be set to match word exactly, as prefix, postfix, or anywhere in a word) with each other or your own regex expressions?
+
+Check out the tool [here](https://github.com/TaleirOfDeynai/NAI-Lore-Helper)
+
+# Rando's tool to extract entries from wikia
+> Here's another tool I just whipped up to help someone else extract data from Fallout wikia articles. I hope you can see how to make tools for your own extractions.
+
+Find it [here](https://rentry.co/qw3rx)
