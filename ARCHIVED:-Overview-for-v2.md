@@ -1,3 +1,7 @@
+**This page has been archived! It is only here for version keeping. DO NOT ACTUALLY USE OR EDIT THIS. Use the pages linked in the sidebar!**
+
+***
+
 # Table of Contents
 [Introduction](#Introduction)\
 [The tl;dr (for new users)](#the-tl-dr)\
