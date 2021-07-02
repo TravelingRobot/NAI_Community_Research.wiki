@@ -10,7 +10,7 @@
 [Positioning Entries: The Scaffold](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Positioning-Entries:-The-Scaffold)\
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Note)\
 [Director instructions to the AI](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Director-Instructions)\
-Generation Settings
+[Generation Settings](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Generator-Settings)
 # Findings for Sigurd v3
 ...
 # Other
