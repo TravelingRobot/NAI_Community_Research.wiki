@@ -14,5 +14,5 @@
 # Findings for Sigurd v3
 ...
 # Other
-Tools\
+[Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)
