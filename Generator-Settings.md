@@ -1,4 +1,4 @@
-# Settings to try Based on Target Text Complexity
+# Evidence Based Settings Based on Target Text Complexity
 These recommendations are data-driven recommendations based on the analysis described under Study: Randomness + TFS --> Readability.
 
 Basically these are based on our test runs with one single prompt, modifying only TFS + randomness settings and then rating readability (data collection still ongoing!). The data was then analyzed via (polynomial) regression.
