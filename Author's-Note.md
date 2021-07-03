@@ -22,8 +22,11 @@ Year: (OccultSage, works surpsingly well - although zaltys noted just doing some
 Period: (OccultSage, could need more testing but first results seem promisings)
 ```
 
-...That being said the following categories are the ones *actually used in the fine-tune* (Zaltys)
+That being said the following categories are the ones *actually used in the fine-tune* (Zaltys)
 ```[ Author: <author>; Tags: <tag list>; Genre: <genre list> ]```
+Recommended for tags (Zaltys):
+
+> Themes such as 'military' or 'robots', and misc tags like 'female protagonist', 'France', '1600s', etc.
 
 # List of attributes for ```Writing style:```
 * ```sesquipedalian``` for purple prose (amiavamp, Cass)
