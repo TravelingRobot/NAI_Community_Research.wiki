@@ -22,8 +22,8 @@ You can use [] in your input to give "instructions" to the AI\
 * [ Say: ...]
     * weaker than the rest, but works. Also see below, might need protagonist
 
-# Director's note for a COYA style (Rando)
-You can also use this to mimic AID's COYA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
+# Director's note for a CYOA style (Rando)
+You can also use this to mimic AID's CYOA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
 This might be reinforced with the following in memory:
 ```
 [ Rewrite Input text in prose and the story continues.]
