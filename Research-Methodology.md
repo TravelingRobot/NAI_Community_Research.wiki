@@ -21,6 +21,6 @@ Q: What is your hair colour?
 A:
 ```
 
-# Generating the most likely token (OccultSage)
-Setting Top-K to 1 will *always* generate the most likely output with what the AI considers to be the most likely tokens.
+# Generating the most likely token
+Setting Top-K to 1 will *always* generate the most likely output with what the AI considers to be the most likely tokens. (OccultSage)
 * Useful to test the existing "knowledge" of the AI on concepts, historical facts, etc.
