@@ -38,6 +38,7 @@ Period: (OccultSage, could need more testing but first results seem promisings)
 * ```H.P. Lovecraft```: "gave me purple prose by itself, though there are likely other authors that work even better. Someone romantic era." (amiavamp)
 * ```A.A. Milne, Kenneth Grahame, Tove Jansson```: "the cuteness is too strong" (tymime)
 * ```Robert E. Howard```: "It's the most consistent one I've found." (placebomancer)
+* ```Terry Pratchett```: for silly and whimsical stories (Kalmarr)
 
 # List of attributes for ```Tone:```
 * ```light and peaceful``` (Arjuna)
