@@ -9,12 +9,7 @@ You can use [] in your input to give "instructions" to the AI\
 * [ Action: ...]
 * [ Setting: ...]
 * [ Event: ...]
-    * very strong, *but* might not always have the AI describe the event, instead the AI might assume it happened. 
-    * I had some limited success in doing an empty line and then ```[ Describe the event in future tense]``` (definetly needs more testing though)
-        ```
-        
-        [ Next, 3 men will barge in and will try to abduct Max]
-        ```
+    * strong, *but* might not always have the AI describe the event, instead the AI might assume it happened.
 * [ Describe: ...]
 * [ POV: ...]
 * [ Do: ...]
