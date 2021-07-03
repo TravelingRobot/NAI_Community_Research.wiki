@@ -1,3 +1,6 @@
+# Ermela Tokenizer Tool
+[This tool](https://ermela.net/gpt-3-encoder/) let's you see directly in the browser how things are tokenized.
+
 # Taleir regex helper
 * Taleir wrote a tool to help producing regex keys
 > Here's my initial contribution to the NovelAI community.  This is an advanced lorebook generator script, run on your local computer with NodeJS (NovelAI's engine still does not support scripting), that allows complex keyword composition to make managing larger lorebooks easier and with more focused entries.
