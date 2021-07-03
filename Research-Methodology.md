@@ -23,5 +23,4 @@ A:
 
 # Generating the most likely token
 Setting Top-K to 1 will *always* generate the most likely output with what the AI considers to be the most likely tokens.
-
-    * Useful to test the existing "knowledge" of the AI on concepts, historical facts, etc. (OccultSage)
+* Useful to test the existing "knowledge" of the AI on concepts, historical facts, etc. (OccultSage)
