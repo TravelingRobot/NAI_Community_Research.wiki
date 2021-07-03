@@ -1,4 +1,5 @@
-(from 
+https://discord.com/channels/836774308772446268/837581164436258837/860631667138887695
+From oliacym 07/02/21 11:22am
 This works really well (Sigurd V3):
 
 [ Format: Movie script.]
