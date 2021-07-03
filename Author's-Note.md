@@ -99,7 +99,7 @@ for "beige" prose
 ```
 [Writing Style: purple prose, flowery, occult, eldritch, tense; Genre: gothic horror, mystery.]
 ```
-(from oliacym0
+(from oliacym)
 This works really well (Sigurd V3):
 
 [ Format: Movie script.]
