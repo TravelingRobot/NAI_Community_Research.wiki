@@ -24,3 +24,4 @@ A:
 # Generating the most likely token
 Setting Top-K to 1 will *always* generate the most likely output with what the AI considers to be the most likely tokens. (OccultSage)
 * Useful to test the existing "knowledge" of the AI on concepts, historical facts, etc.
+* Also useful as a first base test to establish if context manipulations like lore book entries, memory, A/N, stage instructions etc. at least work as intended on the most likely tokens. Further testing with different settings can then establish the reliability of the context manipulation.
