@@ -4,6 +4,7 @@ The following categories are the ones *actually used in the fine-tune* (Zaltys)
 [ Author: <author>; Tags: <tag list>; Genre: <genre list> ]
 ```
 ## List of attributes for ```Author```:
+### Fantasy Authors
 * `Robert Jordan` (Kalmarr)
 ## List of attributes for ```Tags```:
 Think of these as the theme of the story
