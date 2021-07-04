@@ -9,7 +9,7 @@ Think of these as the theme of the story
 * `military`  (zaltys, TravelingRobot)
 * `robots` (zaltys, TravelingRobot)
 * `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
-* `France` (seems to always give you something in Paris?) (zaltys, TravelingRobot)
+* `France`: Seems to always give you something in Paris? (zaltys, TravelingRobot)
     * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China)
 * `adventurous` or `adventure`: some more thorough testing to compare them would be nice (placebomancer, TravelingRobot)
 * `Conan the Barbarian` works well but is quite literal - expect Conan to show up. (placebomancer, TravelingRobot)
