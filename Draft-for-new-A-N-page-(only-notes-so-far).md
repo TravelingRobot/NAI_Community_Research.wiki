@@ -1,4 +1,15 @@
-Note about the big ones (zaltys three categories)
+# The Big 3: Author / Tags / Genre
+The following categories are the ones *actually used in the fine-tune* (Zaltys) 
+```
+[ Author: <author>; Tags: <tag list>; Genre: <genre list> ]
+```
+
+## List of attributes for ```Tags:```:
+* `military`  (zaltys, TravelingRobot)
+* `robots` (zaltys, TravelingRobot)
+* `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
+* `France` (seems to always give you something in Paris?)
+    * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China)
 
 Genre
 Cyberpunk (me)
