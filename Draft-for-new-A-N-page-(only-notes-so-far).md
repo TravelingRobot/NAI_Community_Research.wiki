@@ -8,7 +8,7 @@ The following categories are the ones *actually used in the fine-tune* (Zaltys)
 * `military`  (zaltys, TravelingRobot)
 * `robots` (zaltys, TravelingRobot)
 * `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
-* `France` (seems to always give you something in Paris?)
+* `France` (seems to always give you something in Paris?) (zaltys, TravelingRobot)
     * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China)
 
 Genre
