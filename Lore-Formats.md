@@ -56,7 +56,7 @@ If you want to experiment with more condensed formats: Transitioning to [NAI cav
 * Example: ```[ Mark is a 35 year old witty man. He is strong and has red hair.]```
 
 ## Monky's NAI Caveman<a name="caveman" />
-* Use <= 18 tokens per line
+* Use <= 18 tokens per line, encapsulate each line with it's own []
 * Repeat signal pronoun (he/she/it) every 10 token (so about middle of the line)
 * Might work better with "Descriptions: Write in prose" in A/N. (RollForPanda)
 ### Basic Format (copied from Fuzzy)
