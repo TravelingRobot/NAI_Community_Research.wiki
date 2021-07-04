@@ -91,21 +91,22 @@ The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are
 
 > The A/N [Dynamic] is my bruteforce "THIS IS HAPPENING NOW" if I got an idea WHAT I want to happen, but not HOW.
 
-Position|Priority|Reserve|Type
+Position|Priority|Type
 -|-|-|-
-0|-10|500|Memory
--15|-200|200|Lore: Concepts
--13|-500|200|Place: General
--10|-500|200|Place: Appear
--11|-550|200|Faction: Overview
--11|-575|200|Faction: Group
--11|-600|200|Faction: Rank
--4|-700|200|Lore: Author's Note - General (**Defined in Lore Book**, forced activation)
--10|-725|200|Group: General
--6|-775|200|Group: Appear
--4|-925|200|Group: Mental
--10|-750|200|Character: General
--6|-800|200|Character: Appear
--4|-1000|200|Character: Mental
--4|-2000|200|Author's Note - Dynamic (**Defined in Author's Note field**)
-0|0|512|Story
+0|5000|Story
+-13|700|Concepts
+-13|350|Faction: Overview
+-11|325|Faction: Group
+-8|450|Place: General
+-8|300|Faction: Rank
+-8|225|Race: General
+-8|200|Character: General
+-7|100|Character: Side
+-6|425|Place: Appearance
+-6|125|Race: Appearance
+-6|100|Character: Appearance
+-4|25|Character: Mental
+-4|0|Race: Mental
+-3|4900|Author's Note - Dynamic (**Defined in Author's Note field**)
+-2|-5000|Lore: Author's Note - General (**Defined in Lore Book**, forced activation)
+0|4999|Memory
