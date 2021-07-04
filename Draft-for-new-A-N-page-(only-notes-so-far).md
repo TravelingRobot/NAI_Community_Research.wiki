@@ -22,7 +22,6 @@ Cyberpunk (me)
 Tone (instead of writing style, placebomancer)
 
 Author
-Robert Jordan (Kalmarr)
 https://discord.com/channels/836774308772446268/837581164436258837/859928409195020298
 https://discord.com/channels/836774308772446268/837581164436258837/859928825759793173
 https://discord.com/channels/836774308772446268/837581164436258837/859930487732699146
