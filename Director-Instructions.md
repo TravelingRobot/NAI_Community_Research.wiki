@@ -14,7 +14,7 @@ You can use [] in your input to give "instructions" to the AI\
 * [ POV: ...]
 * [ Do: ...]
     * also see below, might need protagonist
-    * ```[ do: *action*]``` always seems to succeed. ```[ do: try *action*]``` always seems to fail (oliacym)
+    * ```[ do: action]``` always seems to succeed. ```[ do: try action]``` always seems to fail (oliacym)
 * [ Say: ...]
     * weaker than the rest, but works. Also see below, might need protagonist
 
