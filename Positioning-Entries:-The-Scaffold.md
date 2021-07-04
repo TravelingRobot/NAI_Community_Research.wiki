@@ -92,7 +92,7 @@ The above example show what I mean.. Beer is a Lore: Concept, Sally and Jack are
 > The A/N [Dynamic] is my bruteforce "THIS IS HAPPENING NOW" if I got an idea WHAT I want to happen, but not HOW.
 
 Position|Priority|Type
--|-|-|-
+-|-|-|
 0|5000|Story
 -13|700|Concepts
 -13|350|Faction: Overview
