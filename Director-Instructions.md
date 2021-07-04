@@ -14,12 +14,13 @@ You can use [] in your input to give "instructions" to the AI\
 * [ POV: ...]
 * [ Do: ...]
     * also see below, might need protagonist
+    * ```[ do: *action*]``` always seems to succeed. ```[ do: try *action*]``` always seems to fail (oliacym)
 * [ Say: ...]
     * weaker than the rest, but works. Also see below, might need protagonist
 
 # Director's note for a CYOA style (Rando)
 You can also use this to mimic AID's CYOA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
-This might be reinforced with the following in memory:
+This might be reinforced with the following in memory (oliacym: at least for basic actions with ```[ do:]``` this seems unnecessary)
 ```
 [ Rewrite Input text in prose and the story continues.]
 [ Rewrite Say text in dialogue and the story continues.]
