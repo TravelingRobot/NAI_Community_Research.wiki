@@ -17,10 +17,6 @@ Think of these as the theme of the story
 Genre
 Cyberpunk (me)
 
-Tags
-Seems sort of like theme
-https://discord.com/channels/836774308772446268/837581164436258837/859871396724998175
-
 Tone (instead of writing style, placebomancer)
 
 Author
