@@ -76,3 +76,6 @@ Example:
 
 ## `period`
 * `Edo` (OccultSage)
+
+## `setting`
+* `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
