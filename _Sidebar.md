@@ -10,7 +10,7 @@
 [Director instructions to the AI](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Director-Instructions)\
 [Generation Settings](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Generator-Settings)
 # Findings for Sigurd v3
-[Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3-(WIP!))
+[Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3-(WIP!))\
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
 ...
 # Other
