@@ -3,6 +3,7 @@
 https://discord.com/channels/836774308772446268/837581164436258837/861490738234916916
 07/04/21
 Using default settings, I was able to have NAI generate a list of genres. Preliminary testing shows that if [ Genre: example genre ] is put into a blank story and you hit send, it generates relevant text.
+
 EXAMPLE:
 [ Genre: Toxic Waste Management ] = Toxic waste is any substance that may cause harm to human health or the environment. It includes not only hazardous substances, such as chemicals and radioactive materials, but also biological wastes (such as animal carcasses), industrial byproducts (including sludge from manufacturing plants), solid wastes (like garbage) and sewage sludges. In addition, toxic waste can be a mixture of different types of wastes in various forms. The term "toxic" does not refer exclusively to harmful effects on humans; it can include damage to non-human lifeforms as well.
 [ Genre: Woodworking ] = The term "woodcarving" is often used interchangeably with woodwork, but there are subtle differences between the two. A true carver creates a three-dimensional object from solid pieces of wood or other materials that have been cut to shape and then joined together in an artistic way. By contrast, a craftsman works on flat surfaces by cutting away excess material and making sure everything fits correctly before adding glue or nails. In this book, I use the terms interchangeably as they all refer to the same skill set — carving techniques for creating beautiful objects out of wood.
