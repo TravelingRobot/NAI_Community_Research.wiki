@@ -45,7 +45,7 @@ Think of these as the theme(s) of the story (?)
 * `wizards` (Kalmarr, Cass, TravelingRobot)
 * `witches` (Kalmarr, Cass, TravelingRobot)
 ### Specific fictional universes
-* `Conan the Barbarian` works well but is quite literal - expect Conan to show up. (placebomancer, TravelingRobot)
+* `Conan the Barbarian` (placebomancer, TravelingRobot)
 * `Discworld` (Kalmarr, Cass, TravelingRobot)
 * `Hogwarts School` might go well together with `witchcraft`? (Cass, TravelingRobot)
 
