@@ -30,7 +30,7 @@ Think of these as the theme(s) of the story (?)
 * `conspiracy` (Cass, TravelingRobot)
 * `private eye` works, but initial testing suggests it likes to go off into scifi or fantasy territory. Think cases with vampires, abductions by aliens, etc. Might need other attributes to stay on the sane side. (Cass, TravelingRobot)
 * `religion` can give you stories about priests or attempts at religious texts
-* `love story` (Cass, TravelingRobot)
+* `love story` note that this just on its own seemed to have worked better than `Genre: romance` in initial testing (Cass, TravelingRobot)
 ### Fantasy / Magic / Supernatural
 * `Fantasy` better capitalized, needs comparison to usage in Genre (various)
 * `occultism` needs more testing but seems to work work for any magic/paranormal related theme from "magic schools" over witches to excorcism (Cass, TravelingRobot)
