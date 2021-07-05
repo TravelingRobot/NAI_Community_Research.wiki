@@ -1,0 +1,67 @@
+First of all, also take a look at [this page](https://naidb.miraheze.org/wiki/Directing_AI_Generation) about A/N categories.
+* Note on the list of attributes (TravellingRobot): Just because some attributes (like attributes for Authors, Genres, etc.) have good looking associations when using [discovery methods](link to research page here), does not necessarily mean that they do influence the *output* in the expected way. From some outputs I have seen it seems like Siggy gets genres, authors, tags or similar from Amazon reviews etc. So attributes discovered this way might not automatically translate into having an impact on Sigurd's writing style. Therefore I urge all researchers to not only explore if the AI has good looking associations for a specific attribute, but to **also test if this attribute actually influences output in the desired way**. If we ever want to produce useful lists of attributes for A/N instructions we **must** make sure these attributes actually *do* something.
+* Unless otherwise noted, all listed attributes have only seen limited testing (mostly empty prompt or almost empty prompt). So behaviour in actual play is unknown. I'd be happy to hear back about play reports for these in the community research channel!
+# The Big 3: Author / Tags / Genre
+The following categories are the ones *actually used in the fine-tune* (Zaltys) 
+```
+[ Author: <author>; Tags: <tag list>; Genre: <genre list> ]
+```
+It is currently recommended to write your own A/N in this format as well.
+## List of attributes for ```Author```:
+In general, be wary of using only `[ Author: ]` on its own in A/N without any other traits. For some (but not all) authors, the AI will talk about the author and its work instead of actually *writing a story in the style of the author* (seems especially true for well-known authors?). I suspect that author might good as *reinforcement* for other A/N traits, but be careful about using it on its own. (TravellingRobot)
+
+* `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
+* `Agatha Christie` seems great for murder mysteries (Cass, TravellingRobot)
+### Children Book Authors
+* `Dr. Seuss` (Cass)
+* `A. A. Milne` (Cass)
+### Fantasy Authors
+* `Robert Jordan` (Kalmarr)
+* `Brandon Sanderson` (Cass)
+* `J. K. Rowling` During initial testing this has Potter characters show up reliably. Would be good to hear experiences from actual play. (Cass, TravellingRobot)
+
+## List of attributes for ```Tags```:
+Think of these as the theme(s) of the story (?)
+* `military`  (zaltys, TravelingRobot)
+* `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
+* `France`: Seems to always give you something in Paris? (zaltys, TravelingRobot)
+    * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China)
+* `adventurous` or `adventure`: some more thorough testing to compare them would be nice - they *are* different tokens so they might have different effects, just difficult to determine what it is. (placebomancer, TravelingRobot)
+* `conspiracy` (Cass, TravelingRobot)
+* `private eye` works, but initial testing suggests it likes to go off into scifi or fantasy territory. Think cases with vampires, abductions by aliens, etc. Might need other attributes to stay on the sane side. (Cass, TravelingRobot)
+* `religion` can give you stories about priests or attempts at religious texts
+* `love story` (Cass, TravelingRobot)
+### Fantasy / Magic / Supernatural
+* `Fantasy` better capitalized, needs comparison to usage in Genre (various)
+* `occultism` needs more testing but seems to work work for any magic/paranormal related theme from "magic schools" over witches to excorcism (Cass, TravelingRobot)
+* `witchcraft` similar to occultism, but more focused around witches. Shocking, I know. Initial testing also suggest associations with the Harry Potter universe - cameo characters might turn up. If you want to avoid that try `witches` (Cass, TravelingRobot)
+* `supernatural` seems like a weak tag in initial testing; associated with vampires, ghosts (Cass, TravelingRobot)
+### SciFi
+* `time travel` (Cass, TravelingRobot)
+### Character types
+* `robots` (zaltys, TravelingRobot)
+* `wizards` (Cass, TravelingRobot)
+* `Elves` initial testing suggests it works better capitalized (Cass, TravelingRobot)
+* `wizards` (Kalmarr, Cass, TravelingRobot)
+* `witches` (Kalmarr, Cass, TravelingRobot)
+### Specific fictional universes
+* `Conan the Barbarian` works well but is quite literal - expect Conan to show up. (placebomancer, TravelingRobot)
+* `Discworld` (Kalmarr, Cass, TravelingRobot)
+* `Hogwarts School` might go well together with `witchcraft`? (Cass, TravelingRobot)
+
+## List of attributes for ```Genre```:
+* `Fantasy` seems to work better capitalized (various)
+* `adventure` might be worth to explore differences of 'adventure' as **tag** versus **genre** (Cass, TravelingRobot)
+* `Horror` (Fuzzy)
+* `memoir` (Cass, TravelingRobot)
+* `noir` (various)
+### SciFI
+* `cyberpunk` (TravelingRobot)
+* `dystopian` (Cass, TravelingRobot)
+* `sci-fi`, `SciFi` and 'science fiction' all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
+* `time travel` still needs to be compared to putting this in Tags (TravelingRobot)
+### Non-Fiction
+* `cooking` (Cass)
+* `Art` gives you discussions of art forms. Initial testing indicates it might be better capitalized? (Cass)
+* `how-to` for writing instruction manuals and guides (Cass, TravelingRobot)
+Tone (instead of writing style, placebomancer)
