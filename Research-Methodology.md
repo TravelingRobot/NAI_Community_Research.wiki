@@ -23,3 +23,7 @@ A: My name is Akari.
 Q: What is your hair colour?
 A:
 ```
+
+# Finding potential attributes to use for A/N etc.
+(pioneered by placebomancer, refined by various others)
+This method is describe on the [knowledge base wiki](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery
