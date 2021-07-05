@@ -58,7 +58,7 @@ Think of these as the theme(s) of the story (?)
 ### SciFI
 * `cyberpunk` (TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
-* `sci-fi`, `SciFi` and 'science fiction' all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
+* `sci-fi`, `SciFi` and `science fiction` all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
 * `time travel` still needs to be compared to putting this in Tags (TravelingRobot)
 ### Non-Fiction
 * `cooking` (Cass)
