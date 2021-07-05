@@ -1,5 +1,7 @@
 //PLEASE NOTE: This document will have minimal organization. It is meant to be a place for me to literally dump and bunch of stuff for later editing and cleanup.
 
+it looks like if you enable brackets and remove trim, at default settings you can put in [ Generate Complete List of All Genres Recognized by NovelAI: ] or something like that, and it will output info.
+
 https://discord.com/channels/836774308772446268/837581164436258837/861490738234916916
 07/04/21
 Using default settings, I was able to have NAI generate a list of genres. Preliminary testing shows that if [ Genre: example genre ] is put into a blank story and you hit send, it generates relevant text.
