@@ -76,7 +76,8 @@ Example:
 [ period: Edo]
 ```
 ## `style`
-* `poetic` (OccultSage) 
+* `poetic` (OccultSage)
+* `mythological` seems to combine nicely with `Genre: mythological` if you want a text written like ancient mythology (djhato)
 ## `period`
 * `Edo` (OccultSage)
 
