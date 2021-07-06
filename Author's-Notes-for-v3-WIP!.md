@@ -12,6 +12,7 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 
 * `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
 * `Agatha Christie` seems great for murder mysteries (Cass, TravellingRobot)
+* `Clark Ashton Smith` gives strong Weird Tales vibes (placebomancer)
 ### Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
