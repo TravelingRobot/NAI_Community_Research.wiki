@@ -81,6 +81,7 @@ Example:
 * `mythological` seems to combine nicely with `Genre: mythological` if you want a text written like ancient mythology (djhato)
 * `mysterious` on its own this mostly seems to pull standard fantasy/magic themes, but in combination with other attributes this can lead to a more brooding tone. Combining this with `Genre: religious` can give you descriptions of ominous religious rituals for example. (djhato, TravelingRobot)
 * `detailed` what it says on the tin. Sigurd will come up with additional details about characters in the story (not sure if for things as well?) (various)
+* `clinical` (Potato)
 ## `period`
 * `Edo` (OccultSage)
 
