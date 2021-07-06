@@ -38,4 +38,4 @@ For example, entering the following:
 [ sword & sorcery, pulp fantasy: Genre]
 [ dark, gritty, violent:
 ```
-generates `Tone]` as a trait. Hence, `tone` seems to have useful associations and *might* be useful to use in A/N. The same cautionary note as for the method above holds true here: Traits discovered this way still have to be confirmed by further testing.
+generates `Tone]` as a trait. Hence, `tone:` seems to have useful associations and *might* be useful to use in A/N. The same cautionary note as for the method above holds true here: Traits discovered this way still have to be confirmed by further testing.
