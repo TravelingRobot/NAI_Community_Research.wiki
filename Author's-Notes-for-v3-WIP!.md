@@ -20,6 +20,7 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 * `Brandon Sanderson` (Cass)
 * `J. K. Rowling` During initial testing this has Potter characters show up reliably. Would be good to hear experiences from actual play. (Cass, TravellingRobot) 
    * Confirmed that in actual play, with unrelated tags, Harry Potter characters or story aspects have not been introduced. As Author, uses interesting descriptive style of prose in outputs. (Kalmarr)
+* `George R. R. Martin` (Kalmarr)
 
 ## List of attributes for ```Tags```:
 Think of these as the theme(s) of the story (?)
