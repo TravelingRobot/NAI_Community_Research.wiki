@@ -83,9 +83,12 @@ Example:
 * `mysterious` on its own this mostly seems to pull standard fantasy/magic themes, but in combination with other attributes this can lead to a more brooding tone. Combining this with `Genre: religious` can give you descriptions of ominous religious rituals for example. (djhato, TravelingRobot)
 * `detailed` what it says on the tin. Sigurd will come up with additional details about characters in the story (not sure if for things as well?) (various)
 * `clinical` (Potato)
+
+## `tone`
+* `gritty` seems good for harsh low-life stories (various)
+
 ## `period`
 * `Edo` (OccultSage)
-
 
 ## `setting`
 * `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
