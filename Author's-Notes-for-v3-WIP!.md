@@ -58,6 +58,7 @@ Think of these as the theme(s) of the story (?)
 * `memoir` (Cass, TravelingRobot)
 * `noir` (various)
 * `mythological` (djhato)
+* `religion` similar to having it in `Tags`? Can give you stories about priests, churches etc. or attempts at religious texts (djhato)
 ### SciFI
 * `cyberpunk` (TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
@@ -78,6 +79,7 @@ Example:
 ## `style`
 * `poetic` (OccultSage)
 * `mythological` seems to combine nicely with `Genre: mythological` if you want a text written like ancient mythology (djhato)
+* `mysterious` on its own this mostly seems to pull standard fantasy/magic themes, but in combination with other attributes this can lead to a more brooding tone. Combining this with `Genre: religious` can give you descriptions of ominous religious rituals for example. (djhato, TravelingRobot)
 ## `period`
 * `Edo` (OccultSage)
 
