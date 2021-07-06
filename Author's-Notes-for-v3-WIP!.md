@@ -45,6 +45,7 @@ Think of these as the theme(s) of the story (?)
 * `Elves` initial testing suggests it works better capitalized (Cass, TravelingRobot)
 * `wizards` (Kalmarr, Cass, TravelingRobot)
 * `witches` (Kalmarr, Cass, TravelingRobot)
+* `covert agents` (Cass,  TravelingRobot)
 ### Specific fictional universes
 * `Conan the Barbarian` (placebomancer, TravelingRobot)
 * `Discworld` (Kalmarr, Cass, TravelingRobot)
