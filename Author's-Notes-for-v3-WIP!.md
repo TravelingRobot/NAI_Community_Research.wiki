@@ -74,7 +74,8 @@ Example:
 [ Genre:]
 [ period: Edo]
 ```
-
+## `style`
+* `poetic` (OccultSage) 
 ## `period`
 * `Edo` (OccultSage)
 
