@@ -6,3 +6,4 @@
 * ```()``` for giving specifics (RollForPanda): "I'm finding a lot of use for ( ) when describing something specific" (also see RollForPanda's Asari and Turian examples above for usage)
 * ```***```, ```~~~```, and maybe even ```◇ ◇ ◇``` (Various): can be used to mark a time/scene jump (can also use new lines, but these seem to be weaker).
     * (Note: ```***``` should work best for v3 (Finetune, Zaltys))
+* `;` might be a good seperator for categories / traits. Mainly because it was used this way to tag metadata in the fine-tune. (Kalmarr)
