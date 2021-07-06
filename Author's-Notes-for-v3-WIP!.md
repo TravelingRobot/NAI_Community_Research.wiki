@@ -56,6 +56,7 @@ Think of these as the theme(s) of the story (?)
 ## List of attributes for ```Genre```:
 * `Fantasy` seems to work better capitalized (various)
 * `adventure` might be worth to explore differences of 'adventure' as **tag** versus **genre** (Cass, TravelingRobot)
+* `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
 * `Horror` (Fuzzy)
 * `memoir` (Cass, TravelingRobot)
 * `noir` (various)
