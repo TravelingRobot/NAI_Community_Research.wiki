@@ -57,6 +57,7 @@ Think of these as the theme(s) of the story (?)
 * `Horror` (Fuzzy)
 * `memoir` (Cass, TravelingRobot)
 * `noir` (various)
+* `mythological` (djhato)
 ### SciFI
 * `cyberpunk` (TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
