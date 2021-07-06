@@ -13,6 +13,7 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 * `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
 * `Agatha Christie` seems great for murder mysteries (Cass, TravellingRobot)
 * `Clark Ashton Smith` gives strong Weird Tales vibes (placebomancer)
+* `Sylvia Day` for romance stories (Basileus, OccultSage)
 ### Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
@@ -91,6 +92,9 @@ Example:
 
 ## `period`
 * `Edo` (OccultSage)
+* `modern times` (Fuzzy)
+* `Middle Ages` (Vegetables are not Geese, TravelingRobot)
 
 ## `setting`
 * `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
+* various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the trait `location` for this, but needs more testing. (TravelingRobot)
