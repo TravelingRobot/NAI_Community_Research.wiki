@@ -24,6 +24,18 @@ Q: What is your hair colour?
 A:
 ```
 
-# Finding potential attributes to use for A/N etc.
+# Finding potential attributes to use for traits in A/N etc.
 (pioneered by placebomancer, refined by various others)
 This method is describe on the [knowledge base wiki](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery
+Note that the method described in  the link above is an *exploratory* method. Attributes discovered this way do no necessarily translate into good attributes that actually influence the output in the desired way. Attributes discovered this way still have to be confirmed by further testing. But this method can be a good first step to discover promising attributes.
+
+# Finding potential traits to use in A/N etc.
+(placebomancer)\
+This is essentially the reverse of the method in the link above.\
+For example, entering the following:
+```
+[ Robert E. Howard: Author]
+[ sword & sorcery, pulp fantasy: Genre]
+[ dark, gritty, violent:
+```
+generates Tone as a trait. Hence, ``tone` seems to have useful associations and *might* be useful to use in A/N. The same cautionary note as for the method above holds true here: Traits discovered this way still have to be confirmed by further testing.
