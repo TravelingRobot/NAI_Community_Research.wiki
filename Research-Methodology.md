@@ -8,9 +8,9 @@ Setting Top-K to 1 will *always* generate the most likely output with what the A
 The top-k = 1 method is good to get a first grasp on what your context manipulation does and can be conducted relatively quickly. Unfortunately, this method is quite far removed from conditions in actual play (i.e. ecological validity is low). 
 
 Getting results that are closer to actual use cases does require: 
-a) sampling of outputs (since realistic outputs vary randomly)
-b) testing under a wide variety of contexts (to understand how specific findings are to certain conditions) 
-c) a valid and reliable measure of story quality (or whatever your target variable is you want to affect).
+a. sampling of outputs (since realistic outputs vary randomly)
+b. testing under a wide variety of contexts (to understand how specific findings are to certain conditions) 
+c. a valid and reliable measure of story quality (or whatever your target variable is you want to affect).
 
 a) and b) take time, work and patience. c) is something we currently simply do not have available.
 
