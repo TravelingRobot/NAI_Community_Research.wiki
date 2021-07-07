@@ -11,12 +11,14 @@ It is currently recommended to write your own A/N in this format as well.
 In general, be wary of using only `[ Author: ]` on its own in A/N without any other traits. For some (but not all) authors, the AI will talk about the author and its work instead of actually *writing a story in the style of the author* (seems especially true for well-known authors?). I suspect that author might good as *reinforcement* for other A/N traits, but be careful about using it on its own. (TravellingRobot)
 
 * `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
-* `Agatha Christie` seems great for murder mysteries (Cass, TravellingRobot)
 * `Clark Ashton Smith` gives strong Weird Tales vibes (placebomancer)
 * `Sylvia Day` for romance stories (Basileus, OccultSage)
 ### Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
+### Crime / Murder Mystery
+* `Agatha Christie` seems great for murder mysteries (Cass, TravellingRobot)
+* `Arthur Conan Doyle` quite strong in initial testing. Siggy knows the recurring support characters (like Lestrade) and clearly tries to imitate the writing style (TravelingRobot)
 ### Fantasy Authors
 * `Robert Jordan` (Kalmarr)
 * `Brandon Sanderson` (Cass)
