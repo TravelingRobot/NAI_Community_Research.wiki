@@ -105,3 +105,11 @@ Example:
 ## `site`
 * `https://powerlisting.fandom.com/wiki/Superpower_Wiki` seems to pull info from this wiki. If you enter a name into an empty prompt it will assign these characters various super-powers. Might be useful for generators? Other fandom wikis might be worth trying as well. (Shincore)
 * `https://www.4chan.org/` start your prompt with something like `Anonymous 06/27/11(Mon)01:24:16 No.15396072` and you got yourself a 4chan generator. The grammar might still be too good though... (Shincore, TravelingRobot)
+
+## `pairing`
+Can be used to introduce well-known characters into the story. However, the characters are not necessarily introduced in the story together.\
+The format seems to use `/` so for example `pairings: Santa/Devil` will introduce both Santa as well as Satan into the story.\
+In principle any character should work, but Sigurd might only know about some famous characters and not about others. For example, Sigurd does not seem to know much  about `Starsky/Hutch` without extra Lorebook entries (it usually makes Starsky female), but it knows enough about Marvel characters that `Ironman/Hulk` works out of the box. Reinforcing with Lorebook entries might be a good idea in some cases, though. Also, some weirder parings might confuse Sigurd enough for him to on only introduce one character. (Cass, Shincore, TravelingRobot)\
+The following is a list of pairingsthat seem to work well:
+* `Santa/Devil` (Cass)
+* `Ironman/Hulk` (Shincore)
