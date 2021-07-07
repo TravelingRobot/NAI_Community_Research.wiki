@@ -124,3 +124,6 @@ In principle any character should work, but Sigurd might only know about some fa
 The following is a list of pairingsthat seem to work well:
 * `Santa/Devil` (Cass)
 * `Ironman/Hulk` (Shincore)
+
+## 'pace'
+* 'slow' has been reported to slow down the tonal pacing of the story (Cass)
