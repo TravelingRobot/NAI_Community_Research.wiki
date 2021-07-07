@@ -5,18 +5,20 @@ You can use [] in your input to give "instructions" to the AI\
 # List of confirmed commands for director notes (Monky, GruntBull, Cass)
 * [ SETTING: ] 
     * to describe the situation that the following scene will play in, although sometimes it might steer strongly towards a "play-like" writing style?
-* [ Input: ...]
-* [ Action: ...]
-* [ Setting: ...]
-* [ Event: ...]
+* [ input: ...]
+* [ action: ...]
+* [ setting: ...]
+* [ event: ...]
     * strong, *but* might not always have the AI describe the event, instead the AI might assume it happened.
-* [ Describe: ...]
+* [ describe: ...]
 * [ POV: ...]
-* [ Do: ...]
+* [ do: ...]
     * also see below, might need protagonist
     * ```[ do: action]``` always seems to succeed. ```[ do: try action]``` always seems to fail (oliacym)
-* [ Say: ...]
+* [ say: ...]
     * weaker than the rest, but works. Also see below, might need protagonist
+
+In general, stage instructions seem to work more reliably in condensed, caveman-like form. This seems to help especially with `[ event:]` instructions (e.g. `[ event: sudden weather change storm]`. (TravelingRobot)
 
 # Director's note for a CYOA style (Rando)
 You can also use this to mimic AID's CYOA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
