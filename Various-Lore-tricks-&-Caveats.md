@@ -9,7 +9,8 @@
     * Rando: "```hair: none``` usually works for me.
     * RollForPanda: ```Hair: None``` vs ```Hair: Hairless``` seems to be the difference between more generation of hair vs skin covered, hairless head which is fine, unless they have something other than skin."\
     "I will say, if the creature isn't humanoid, ```Hair: Hairless``` has been working wonders, it's when the AI thinks it needs to be more human that it messes up, which is more of a model size issue."
-* "Help! NAI makes the skin of my character furry!" Monky: "```smooth skin``` has ALWAYS helped when the ai wanted to make furry skin (or facial hair on women)"
+* "Help! Sigurd makes the skin of my character furry!" Monky: "```smooth skin``` has ALWAYS helped when the ai wanted to make furry skin (or facial hair on women)"
+* "Help! Sigurd makes my character have scales!" Monky: "So, it seems skin as a word (like blue skin) on any non-human seems to often bring up scales. [...] I swapped to flesh instead of skin and this resolved the character having scales"
 * Define relationship with protagonist (Wolfhound): "I found ```Role: acquaintance``` leads to characters asking 'getting to know you questions'" (might need more testing)
 * Defining non-human races (RollForPanda): "One thing I've noticed is that ```Species``` works better for me than ```Race```, race seems to sometimes make it a human character."
 * Troubles with first name/lastname with "unusual" names (Shincore):
