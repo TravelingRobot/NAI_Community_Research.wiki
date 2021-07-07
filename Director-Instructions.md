@@ -18,7 +18,7 @@ You can use [] in your input to give "instructions" to the AI\
 * [ say: ...]
     * weaker than the rest, but works. Also see below, might need protagonist
 
-In general, stage instructions seem to work more reliably in condensed, caveman-like form. This seems to help especially with `[ event:]` instructions (e.g. `[ event: sudden weather change storm]`. (TravelingRobot)
+In general, stage instructions seem to work more reliably in condensed, caveman-like form. This seems to help especially with `[ event:]` instructions. Write them similar to a Caveman or Featherlite entry: Topic word of the instruction first, details after. Keep it short. (e.g. `[ event: sudden weather change storm]`. (TravelingRobot)
 
 # Director's note for a CYOA style (Rando)
 You can also use this to mimic AID's CYOA style with [say/do: Your text] - no awful AID fine-tune necessary! (e.g.: ```[ say: "Hello how are you doing"]```, ```[ do: Smash in the door]```)
