@@ -17,6 +17,7 @@ That being said, *if* you can find the time to do sampling, this should be the b
 4. Unhide the cell with info on collection conditions
 5. Have Excel compute the average rating per condition
 6. Do a simple t-test for independent samples (possible in excel or in an online tool) to see if the differences in quality are due to chance or significant. If you are not sure how to do this just hit me up on discord with your data and I can do that for you (I need the columns with the conditions and ratings)
+7. If you are able to repeat for different types of context, then hit me up with the results so I can run a regression to see if different contexts changes things
 
 # Notes on Testing Lore Formats
 * Gnurro noted that a good test for a format's accuracy might be trying to override known AI biases
