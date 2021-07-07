@@ -4,6 +4,7 @@ Setting Top-K to 1 will *always* generate the most likely output with what the A
 * Also useful as a first base test to establish if context manipulations like lore book entries, memory, A/N, stage instructions etc. at least work as intended on the most likely tokens. Further testing with different settings can then establish the reliability of the context manipulation.
 
 # Gold standard for determining impacts of context manipulation or generation settings on output
+(TravelingRobot)
 The top-k = 1 method is good to get a first grasp on what your context manipulation does and can be conducted relatively quickly. Unfortunately, this method is quite far removed from conditions in actual play (i.e. ecological validity is low). 
 
 Getting results that are closer to actual use cases does require: a) sampling of outputs (since realistic outputs vary randomly), b) testing under a wide variety of contexts (to understand how specific findings are to certain conditions) and c) a valid and reliable measure of story quality (or whatever your target variable is you want to affect).
@@ -16,7 +17,7 @@ That being said, *if* you can find the time to do sampling, this should be the b
 3. Rate each output on story quality (or whatever your target variable is you want to affect) from 1 to 5 in another column.
 4. Unhide the cell with info on collection conditions
 5. Have Excel compute the average rating per condition
-6. Do a simple t-test for independent samples (possible in excel or in an online tool) to see if the differences in quality are due to chance or significant. If you are not sure how to do this just hit me up on discord with your data and I can do that for you (I need the columns with the conditions and ratings)
+6. Do a simple t-test for independent samples (possible in excel or in an online tool) to see if the differences in quality are due to chance or significant. If you are not sure how to do this just hit me up on discord with your data and I can do that for you (my discord ID is in the footer, I need the columns with the conditions and ratings)
 7. If you are able to repeat for different types of context, then hit me up with the results so I can run a regression to see if different contexts changes things
 
 # Notes on Testing Lore Formats
