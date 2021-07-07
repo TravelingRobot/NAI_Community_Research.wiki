@@ -12,6 +12,7 @@ You can use [] in your input to give "instructions" to the AI\
     * strong, *but* might not always have the AI describe the event, instead the AI might assume it happened.
 * [ describe: ...]
 * [ POV: ...]
+    * having the AI  switch to 2nd person mid-story can be tricky but the following seem to work: `[ protagonist: you]`
 * [ do: ...]
     * also see below, might need protagonist
     * ```[ do: action]``` always seems to succeed. ```[ do: try action]``` always seems to fail (oliacym)
