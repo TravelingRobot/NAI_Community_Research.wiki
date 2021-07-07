@@ -108,7 +108,8 @@ Example:
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the trait `location` for this, but needs more testing. (TravelingRobot)
 * `Stargate` (Shincore)
 
-## `site`
+## `site` or `source`
+Both `site:` and `source:` seem to work similarly well, more testing is needded here.
 * `https://powerlisting.fandom.com/wiki/Superpower_Wiki` seems to pull info from this wiki. If you enter a name into an empty prompt it will assign these characters various super-powers. Might be useful for generators? Other fandom wikis might be worth trying as well. (Shincore)
 * `https://www.4chan.org/` start your prompt with something like `Anonymous 06/27/11(Mon)01:24:16 No.15396072` and you got yourself a 4chan generator. The grammar might still be too good though... (Shincore, TravelingRobot)
 
