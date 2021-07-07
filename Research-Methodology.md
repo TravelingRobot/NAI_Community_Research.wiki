@@ -13,7 +13,7 @@ Getting results that are closer to actual use cases does require:
 <li>testing under a wide variety of contexts (to understand how specific findings are to certain conditions)</li>
 <li>a valid and reliable measure of story quality (or whatever your target variable is you want to affect)</li>
 </ol>
-a) and b) take time, work and patience. c) is something we currently simply do not have available.
+a and b take time, work and patience. c is something we currently simply do not have available.
 
 That being said, *if* you can find the time to do sampling, this should be the best we can do *for now* to avoid falling into confirmation bias when testing:
 1. Generate your outputs under the testing conditions you want to compare (remember to have a control condition!). Try not to look at the outputs and record all outputs in excel under one column (or google sheets or similar). For each output, record under what conditions you collected these in  another column
