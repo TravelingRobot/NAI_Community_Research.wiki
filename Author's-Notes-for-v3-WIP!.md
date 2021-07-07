@@ -95,6 +95,8 @@ Example:
 * `detailed` what it says on the tin. Sigurd will come up with additional details about characters in the story (not sure if for things as well?) (various)
 * `clinical` (Potato)
 * `dark` also works in `tone`, unclear which achieves better results. Tends towards demon story in initial testing, but this might be heavily influenced by the type of context (various)
+* `play, stage directions` Can give you output in the format of a play. Probably best to use these two in combination. In initial testing `play` alone was too weak and `stage directions` produces text with *only stage directions and nothing else*. (oliacym, TravelingRobot)
+* `playwriting` seems more focussed on writing *about* plays? Although this probably could work for plays it looks to be weaker than the attributes above (Cass, TravelingRobot) 
 
 ## `tone`
 * `gritty` seems good for harsh low-life stories (various)
