@@ -5,6 +5,8 @@
 * Breaking tropes (Monky) for characters that defy normal tropes: Try doing ```note:``` right before the tricky bit
 * Mixed ethnicity (Shincore): ```Asian&'Pacific Islander' mix``` (this is without using the word ethnicity)
 * Defining personality with Myers-Briggs (Shincore): NAI seems to understand the [Myers-Briggs 16 personality types](https://www.verywellmind.com/the-myers-briggs-type-indicator-2795583#the-mbti-types) (ISTJ, ESTJ, etc.) *might need more testing*
+* Defining skin color (placebomancer):
+    > `skin-tone:` and `complexion:` both work well for human races, but not so much for fantasy races. I'm getting better results from `skin color:` and `skin-color:`  with orcs, for example.
 * Defining a bald characters remains...tricky for now? (various): "Bald seems to consistently generate hair, but mentions that there is no facial hair. Although that was with human characters." (RollforPanda). ```hairless``` seems to work for *non-human* characters? ```invisible Hair``` seems to somewhat work (?); 
     * Rando: "```hair: none``` usually works for me.
     * RollForPanda: ```Hair: None``` vs ```Hair: Hairless``` seems to be the difference between more generation of hair vs skin covered, hairless head which is fine, unless they have something other than skin."\
