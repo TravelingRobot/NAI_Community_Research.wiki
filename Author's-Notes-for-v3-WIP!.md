@@ -37,7 +37,6 @@ Think of these as the theme(s) of the story (?)
 * `private eye` works, but initial testing suggests it likes to go off into scifi or fantasy territory. Think cases with vampires, abductions by aliens, etc. Might need other attributes to stay on the sane side. (Cass, TravelingRobot)
 * `religion` can give you stories about priests or attempts at religious texts
 * `love story` note that this just on its own seemed to have worked better than `Genre: romance` in initial testing (Cass, TravelingRobot)
-* `architectural` will focus on architectural details. Good for temporary injection to describe a building? (Cass, TravelingRobot)
 ### Fantasy / Magic / Supernatural
 * `Fantasy` better capitalized, needs comparison to usage in Genre (various)
 * `occultism` needs more testing but seems to work work for any magic/paranormal related theme from "magic schools" over witches to excorcism (Cass, TravelingRobot)
@@ -52,6 +51,12 @@ Think of these as the theme(s) of the story (?)
 * `wizards` (Kalmarr, Cass, TravelingRobot)
 * `witches` (Kalmarr, Cass, TravelingRobot)
 * `covert agents` (Cass,  TravelingRobot)
+### Topic Matters
+In general, throwing in topic matters into `Tags` seems to work quite well. Sigurd will either talk about the topic or introduce characters or places that fit with it. A lot of those might be most useful for temporary injection for certain characters of certain situations - might also be useful for generators.
+* `architectural` will focus on architectural details. Good for temporary injection to describe a building? (Cass, TravelingRobot)
+* `paleontology` tends to work in description of dinosaurs. Not sure about the usability - maybe for Jurassic Park adventures? (Cass, TravelingRobot)
+* `mixology` will make Sigurd more likely to introduce bartender characters in initial testing (Cass, TravelingRobot)
+* `bread` an example to illustrate how flexible `Tags` is - will make it more  likely for Sigurd to generate bakeries and bakers (Cass, TravelingRobot)
 ### Specific fictional universes
 * `Conan the Barbarian` (placebomancer, TravelingRobot)
 * `Discworld` (Kalmarr, Cass, TravelingRobot)
