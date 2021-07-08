@@ -72,8 +72,8 @@ Think of these as the theme(s) of the story (?). Initial testing suggests that `
 * `witches` (Kalmarr, Cass, TravelingRobot)
 * `covert agents` (Cass,  TravelingRobot)
 ### environments
-* `forest` (Basileus)
-* `ocean` (TravelingRobot)
+Initial tests indicate that you can use `Tags` to indicate the environment the story/scene takes place.\
+Examples that have been tried and seem to work: `forest`, `ocean` (Basileus, TravelingRobot)
 ### Topic Matters
 In general, throwing in topic matters into `Tags` seems to work quite well. Sigurd will either talk about the topic or introduce characters or places that fit with it. A lot of those might be most useful for temporary injection for certain characters of certain situations - might also be useful for generators.
 * `architectural` will focus on architectural details. Good for temporary injection to describe a building? (Cass, TravelingRobot)
