@@ -28,6 +28,7 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 * `Clark Ashton Smith` gives strong Weird Tales vibes (placebomancer)
 * `H. P. Lovecraft` Weird Tales vibes obviously, also seems to imitate the writing style quite well (various)
 ### Fantasy Authors
+* `J.R.R. Tolkien` introduced LOTR characters in initial testing, would be good to hear from actual playtests how good it works (Basileus, TravelingRobot)
 * `Robert Jordan` (Kalmarr)
 * `Brandon Sanderson` (Cass)
 * `J. K. Rowling` During initial testing this has Potter characters show up reliably. Would be good to hear experiences from actual play. (Cass, TravellingRobot) 
