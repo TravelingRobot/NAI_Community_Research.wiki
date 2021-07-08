@@ -18,6 +18,7 @@ You can use [] in your input to give "instructions" to the AI\
     * ```[ do: action]``` always seems to succeed. ```[ do: try action]``` always seems to fail (oliacym)
 * [ say: ...]
     * weaker than the rest, but works. Also see below, might need protagonist
+* [ define: ...] 
 
 In general, stage instructions seem to work more reliably in condensed, caveman-like form. This seems to help especially with `[ event:]` instructions. Write them similar to a Caveman or Featherlite entry: Topic word of the instruction first, details after. Keep it short. (e.g. `[ event: sudden weather change storm]`. (TravelingRobot)
 
