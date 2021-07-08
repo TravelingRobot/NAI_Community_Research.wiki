@@ -81,6 +81,7 @@ Exanples that have been tried and seem to work: `bread`, `candle` (Cass, Traveli
 * `dystopian` (Cass, TravelingRobot)
 * `sci-fi`, `SciFi` and `science fiction` all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
 * `time travel` still needs to be compared to putting this in Tags (TravelingRobot)
+* `Space Western` seems to work better capitalized. Initial testing suggests Sigurd knows the Genre but the attribute on its own seems a bit weak. Might need a fitting context to be good (Cass, TravelingRobot)
 ### Non-Fiction
 * `cooking` (Cass)
 * `Art` gives you discussions of art forms. Initial testing indicates it might be better capitalized? (Cass)
