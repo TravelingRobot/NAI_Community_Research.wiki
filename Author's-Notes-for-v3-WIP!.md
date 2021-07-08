@@ -76,6 +76,7 @@ Exanples that have been tried and seem to work: `bread`, `candle` (Cass, Traveli
 * `noir` (various)
 * `mythological` (djhato)
 * `religion` similar to having it in `Tags`? Can give you stories about priests, churches etc. or attempts at religious texts (djhato)
+* `Western` quite strong keyword in initial testing. Seems to work slightly better capitalized? (Cass, TravelingRobot)
 ### SciFI
 * `cyberpunk` (TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
