@@ -48,6 +48,7 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 ## List of attributes for ```Tags```:
 Think of these as the theme(s) of the story (?). Initial testing suggests that `Tags` is very flexible and can work with a wide array of keywords.
 * `military`  (zaltys, TravelingRobot)
+* `war` sort of works, but seems a bit weak in initial tests (Basileus, TravelingRobot)
 * `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
 * `France`: Seems to always give you something in Paris? (zaltys, TravelingRobot)
     * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China). `setting` might be better in general for those (see below)
