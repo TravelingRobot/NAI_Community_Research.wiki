@@ -117,6 +117,7 @@ Example:
 
 ## `setting`
 * `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
+* `Mass Effect` works quite well. Pulls knowledge about Shepard, Reapers, etc. (Covalent, Cass)
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the trait `location` for this, but needs more testing. (TravelingRobot)
 * `Stargate` (Shincore)
 
