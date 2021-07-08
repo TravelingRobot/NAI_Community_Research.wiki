@@ -156,5 +156,5 @@ The following is a list of pairingsthat seem to work well:
 * `Santa/Devil` (Cass)
 * `Ironman/Hulk` (Shincore)
 
-## 'pace'
+## `pace`
 * 'slow' has been reported to slow down the tonal pacing of the story (Cass)
