@@ -157,4 +157,4 @@ The following is a list of pairingsthat seem to work well:
 * `Ironman/Hulk` (Shincore)
 
 ## `pace`
-* 'slow' has been reported to slow down the tonal pacing of the story (Cass)
+* `slow` has been reported to slow down the tonal pacing of the story (Cass)
