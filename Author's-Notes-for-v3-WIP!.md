@@ -10,8 +10,13 @@ It is currently recommended to write your own A/N in this format as well.
 ## List of attributes for ```Author```:
 In general, be wary of using only `[ Author: ]` on its own in A/N without any other traits. For some (but not all) authors, the AI will talk about the author and its work instead of actually *writing a story in the style of the author* (seems especially true for well-known authors?). I suspect that author might good as *reinforcement* for other A/N traits, but be careful about using it on its own. (TravellingRobot)
 
+* `Charlaine Harris` for mystery stories (Basileus, TravelingRobot)
 * `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
-* `Sylvia Day` for romance stories (Basileus, OccultSage)
+### Romance
+* `J.R. Ward` (Basileus, TravelingRobot)
+* `Sylvia Day` (Basileus, OccultSage)
+* `Nalini Singh` (Basileus, TravelingRobot)
+* `Kresley Cole` (Basileus, TravelingRobot)
 ### Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
@@ -21,12 +26,23 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 ### Horror Authors
 * `Stephen King` (Basileus,  TravelingRobot)
 * `Clark Ashton Smith` gives strong Weird Tales vibes (placebomancer)
+* `H. P. Lovecraft` Weird Tales vibes obviously, also seems to imitate the writing style quite well (various)
 ### Fantasy Authors
 * `Robert Jordan` (Kalmarr)
 * `Brandon Sanderson` (Cass)
 * `J. K. Rowling` During initial testing this has Potter characters show up reliably. Would be good to hear experiences from actual play. (Cass, TravellingRobot) 
    * Confirmed that in actual play, with unrelated tags, Harry Potter characters or story aspects have not been introduced. As Author, uses interesting descriptive style of prose in outputs. (Kalmarr)
 * `George R. R. Martin` (Kalmarr)
+* `Tad Williams` (Basileus, TravelingRobot)
+* `Mark Lawrence` (Basileus, TravelingRobot)
+* `Peter V. Brett`(Basileus, TravelingRobot)
+* `Joe Abercrombie` (Basileus, TravelingRobot)
+* `Robert Jordan` (Basileus, TravelingRobot)
+* `Terry Goodkind` (Basileus, TravelingRobot)
+* `Patrick Rothfuss` (Basileus, TravelingRobot)
+### SciFi Authors
+* `Arthur C. Clarke` (Basileus, TravelingRobot)
+* `Neal Stephenson` for Cyberpunk (Cass)
 
 ## List of attributes for ```Tags```:
 Think of these as the theme(s) of the story (?). Initial testing suggests that `Tags` is very flexible and can work with a wide array of keywords.
@@ -55,6 +71,9 @@ Think of these as the theme(s) of the story (?). Initial testing suggests that `
 * `wizards` (Kalmarr, Cass, TravelingRobot)
 * `witches` (Kalmarr, Cass, TravelingRobot)
 * `covert agents` (Cass,  TravelingRobot)
+### environments
+* `forest` (Basileus)
+* `ocean` (TravelingRobot)
 ### Topic Matters
 In general, throwing in topic matters into `Tags` seems to work quite well. Sigurd will either talk about the topic or introduce characters or places that fit with it. A lot of those might be most useful for temporary injection for certain characters of certain situations - might also be useful for generators.
 * `architectural` will focus on architectural details. Good for temporary injection to describe a building? (Cass, TravelingRobot)
@@ -69,15 +88,17 @@ Exanples that have been tried and seem to work: `bread`, `candle` (Cass, Traveli
 * `Hogwarts School` might go well together with `witchcraft`? (Cass, TravelingRobot)
 
 ## List of attributes for ```Genre```:
-* `Fantasy` seems to work better capitalized (various)
 * `adventure` might be worth to explore differences of 'adventure' as **tag** versus **genre** (Cass, TravelingRobot)
-* `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
 * `Horror` (Fuzzy)
 * `memoir` (Cass, TravelingRobot)
 * `noir` (various)
 * `mythological` (djhato)
 * `religion` similar to having it in `Tags`? Can give you stories about priests, churches etc. or attempts at religious texts (djhato)
 * `Western` quite strong keyword in initial testing. Seems to work slightly better capitalized? (Cass, TravelingRobot)
+### Fantasy
+* `Fantasy` seems to work better capitalized (various)
+* `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
+* `High Fantasy` stronger in initial testing than just `Fantasy` (Vegetables are not geese, TravelingRobot)
 ### SciFI
 * `cyberpunk` can be combined with 'Genre: Western' to give you post-apocalyptic scenarios (might pull from Fallout New Vegas) (Cass, TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
@@ -113,10 +134,11 @@ Example:
 ## `period`
 * `Edo` (OccultSage)
 * `modern times` (Fuzzy)
-* `Middle Ages` (Vegetables are not Geese, TravelingRobot)
+* `Middle Ages` or `Medieval` (Vegetables are not Geese, TravelingRobot)
 
 ## `setting`
 * `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
+* `Toy Story` (Cass)
 * `Mass Effect` works quite well. Pulls knowledge about Shepard, Reapers, etc. (Covalent, Cass)
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the trait `location` for this, but needs more testing. (TravelingRobot)
 * `Stargate` (Shincore)
