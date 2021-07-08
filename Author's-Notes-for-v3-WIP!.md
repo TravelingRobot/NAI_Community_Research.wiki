@@ -47,6 +47,7 @@ Think of these as the theme(s) of the story (?). Initial testing suggests that `
 * `supernatural` seems like a weak tag in initial testing; associated with vampires, ghosts (Cass, TravelingRobot)
 ### SciFi
 * `time travel` (Cass, TravelingRobot)
+* `cyberpunk` might have slightly different effects in Tags versus Genre, needs to be tested. Can be combined with 'Genre: Western' to give you post-apocalyptic scenarios (might pull from Fallout New Vegas) (Cass)
 ### Character types
 * `robots` (zaltys, TravelingRobot)
 * `wizards` (Cass, TravelingRobot)
@@ -78,7 +79,7 @@ Exanples that have been tried and seem to work: `bread`, `candle` (Cass, Traveli
 * `religion` similar to having it in `Tags`? Can give you stories about priests, churches etc. or attempts at religious texts (djhato)
 * `Western` quite strong keyword in initial testing. Seems to work slightly better capitalized? (Cass, TravelingRobot)
 ### SciFI
-* `cyberpunk` (TravelingRobot)
+* `cyberpunk` can be combined with 'Genre: Western' to give you post-apocalyptic scenarios (might pull from Fallout New Vegas) (Cass, TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
 * `sci-fi`, `SciFi` and `science fiction` all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
 * `time travel` still needs to be compared to putting this in Tags (TravelingRobot)
