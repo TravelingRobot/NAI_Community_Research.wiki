@@ -58,7 +58,9 @@ In general, throwing in topic matters into `Tags` seems to work quite well. Sigu
 * `architectural` will focus on architectural details. Good for temporary injection to describe a building? (Cass, TravelingRobot)
 * `paleontology` tends to work in description of dinosaurs. Not sure about the usability - maybe for Jurassic Park adventures? (Cass, TravelingRobot)
 * `mixology` will make Sigurd more likely to introduce bartender characters in initial testing (Cass, TravelingRobot)
-* `bread` an example to illustrate how flexible `Tags` is - will make it more  likely for Sigurd to generate bakeries and bakers (Cass, TravelingRobot)
+### Objects
+It looks like you can throw almost any object into `Tags` and Sigurd might try to somehow incorporate these into the story. Just giving `bread` for example might lead to bakeries and bakers in the story.\
+Exanples that have been tried and seem to work: `bread`, `candle` (Cass, TravelingRobot)
 ### Specific fictional universes
 * `Conan the Barbarian` (placebomancer, TravelingRobot)
 * `Discworld` (Kalmarr, Cass, TravelingRobot)
