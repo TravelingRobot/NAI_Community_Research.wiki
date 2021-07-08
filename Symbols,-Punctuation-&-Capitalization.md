@@ -10,4 +10,5 @@
 * `;` might be a good seperator for categories / traits. Mainly because it was used this way to tag metadata in the fine-tune. (Kalmarr)
 
 # Capitalization
+(various)\
 Capitalization matters! Words can be different [tokens](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens) depending on how they are capitalized. In general you want to use lowercase variants of words for Lorebook entries, memory, A/N, stage instructions, etc. Simply because these should be the variant that the AI has the most training on and hence "understands" better. Exceptions are words where the capitalized variant is more common (names, countries , etc.). In some cases, meta-data tagging in the fine-tune can also make the capitalized variant more useful than the lowercase variant (`Fantasy` seems to get better results in A/N than `fantasy` for example). These exceptions have to be discovered through experimentation.
