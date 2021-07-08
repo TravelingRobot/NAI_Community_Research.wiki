@@ -4,7 +4,8 @@
 
 # `Genre`
 * `Literotica` (Shincore)
-* `Monster Girls` (capitalized)
+* `Monster Girls` better capitalized.
+* `Erotic` better capitalized. (Basileus)
 
 # `style`
 * `erotic` (Basileus)
