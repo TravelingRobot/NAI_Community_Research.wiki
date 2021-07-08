@@ -29,11 +29,11 @@ In general, be wary of using only `[ Author: ]` on its own in A/N without any ot
 * `George R. R. Martin` (Kalmarr)
 
 ## List of attributes for ```Tags```:
-Think of these as the theme(s) of the story (?)
+Think of these as the theme(s) of the story (?). Initial testing suggests that `Tags` is very flexible and can work with a wide array of keywords.
 * `military`  (zaltys, TravelingRobot)
 * `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
 * `France`: Seems to always give you something in Paris? (zaltys, TravelingRobot)
-    * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China)
+    * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China). `setting` might be better in general for those (see below)
 * `adventurous` or `adventure`: some more thorough testing to compare them would be nice - they *are* different tokens so they might have different effects, just difficult to determine what it is. (placebomancer, TravelingRobot)
 * `conspiracy` (Cass, TravelingRobot)
 * `private eye` works, but initial testing suggests it likes to go off into scifi or fantasy territory. Think cases with vampires, abductions by aliens, etc. Might need other attributes to stay on the sane side. (Cass, TravelingRobot)
@@ -41,6 +41,7 @@ Think of these as the theme(s) of the story (?)
 * `love story` note that this just on its own seemed to have worked better than `Genre: romance` in initial testing (Cass, TravelingRobot)
 ### Fantasy / Magic / Supernatural
 * `Fantasy` better capitalized, needs comparison to usage in Genre (various)
+* `magic` seems good for stories with magic schools and wizards (TravelingRobot)
 * `occultism` needs more testing but seems to work work for any magic/paranormal related theme from "magic schools" over witches to excorcism (Cass, TravelingRobot)
 * `witchcraft` similar to occultism, but more focused around witches. Shocking, I know. Initial testing also suggest associations with the Harry Potter universe - cameo characters might turn up. If you want to avoid that try `witches` (Cass, TravelingRobot)
 * `supernatural` seems like a weak tag in initial testing; associated with vampires, ghosts (Cass, TravelingRobot)
