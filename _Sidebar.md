@@ -11,11 +11,10 @@
 [Generation Settings](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Generator-Settings)
 # Findings for Sigurd v3
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3-WIP!)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Author](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Author)
-&nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)
-&nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Genre](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)
+&nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Author](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Author)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Genre](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)\
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
-...
 # Other
 [Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)\
