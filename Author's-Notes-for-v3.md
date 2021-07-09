@@ -10,9 +10,9 @@ The following attributes are the ones *actually used in the fine-tune* (Zaltys)
 It is currently recommended to write your own A/N in this format as well.
 
 The lists of keywords for the big 3 have been moved to their own pages find them here:
-- [List of keywords for ```Author```:](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-keywords-for-Author)
-- [List of keywords for ```Tags```:](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)
-- [List of keywords for ```Genre```:](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)
+- [List of keywords for ```Author```](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-keywords-for-Author)
+- [List of keywords for ```Tags```](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)
+- [List of keywords for ```Genre```](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)
 
 # Supporting attributes
 The following attributes have been confirmed to have been used in the fine-tune, but only infrequently so: `Setting:`, `Location:`, `Biome:`. In theory, these *might* make them more useful than emergent categories (see bellow). However, except for `Setting` which has been confirmed to work fairly well, their effectiveness in actual play has yet to be determined.\
