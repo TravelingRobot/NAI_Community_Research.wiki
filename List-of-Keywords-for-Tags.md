@@ -1,5 +1,5 @@
 # Introduction
-Think of `Tags` as the theme(s) of the story. Initial testing suggests that the `Tags` attribute is mostly useful to tell Sigurd "these topics/character types/things should come up in the story". `Tags` seems to be *very* flexible and can work with a wide array of __noun__ keywords.
+Think of `Tags` as the theme(s) of the story. Initial testing suggests that the `Tags` attribute is mostly useful to tell Sigurd "these topics/character types/things should come up in the story". `Tags` seems to be *very* flexible and can work with a wide array of __noun__ keywords. (TravelingRobot)
 # Uncategorized
 * `military`  (zaltys, TravelingRobot)
 * `war` sort of works, but seems a bit weak in initial tests (Basileus, TravelingRobot)
