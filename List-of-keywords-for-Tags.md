@@ -3,12 +3,12 @@ Think of `Tags` as the theme(s) of the story. Initial testing suggests that the 
 # Uncategorized
 * `military`  (zaltys, TravelingRobot)
 * `war` sort of works, but seems a bit weak in initial tests (Basileus, TravelingRobot)
-* `female protagonist` - needs more testing, sort of works but might need additional attributes to be good (zaltys, TravelingRobot)
+* `female protagonist` - needs more testing, sort of works but might need additional keywords to be good (zaltys, TravelingRobot)
 * `France`: Seems to always give you something in Paris? (zaltys, TravelingRobot)
     * most other countries seem *not* to work or only unreliably so (tried: Japan, Germany, USA, UK, China). `setting` might be better in general for those (see below)
 * `adventurous` or `adventure`: some more thorough testing to compare them would be nice - they *are* different tokens so they might have different effects, just difficult to determine what it is. (placebomancer, TravelingRobot)
 * `conspiracy` (Cass, TravelingRobot)
-* `private eye` works, but initial testing suggests it likes to go off into scifi or fantasy territory. Think cases with vampires, abductions by aliens, etc. Might need other attributes to stay on the sane side. (Cass, TravelingRobot)
+* `private eye` works, but initial testing suggests it likes to go off into scifi or fantasy territory. Think cases with vampires, abductions by aliens, etc. Might need other keywords to stay on the sane side. (Cass, TravelingRobot)
 * `religion` can give you stories about priests or attempts at religious texts
 * `love story` note that this just on its own seemed to have worked better than `Genre: romance` in initial testing (Cass, TravelingRobot)
 # Fantasy / Magic / Supernatural
