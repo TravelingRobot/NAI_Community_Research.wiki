@@ -14,8 +14,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Author](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Author)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Genre](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)\
-[Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
-[Tag Database - Unverified WIP (NSFW)](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tag-Database---Unverified-(NSFW))
+[Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)\
+[Tag Database - Unverified WIP (NSFW)](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tag-Database---Unverified-(NSFW))\
 # Other
 [Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)\
