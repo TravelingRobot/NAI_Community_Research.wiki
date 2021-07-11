@@ -1,6 +1,6 @@
 # Tag Database - Unverified WIP (NSFW)
 
-To view the list, click here: https://docs.google.com/spreadsheets/d/1Jfxf10C_s8n4dcWYQ-kW_X1lVZEkz_ORSuEs-F3-v1U/edit?usp=sharing
+To view the list, click here: https://docs.google.com/spreadsheets/d/1Jfxf10C_s8n4dcWYQ-kW_X1lVZEkz_ORSuEs-F3-v1U/
 
 ### Notes:
 * **Bold** - Tags that have been verified to work.
