@@ -14,7 +14,7 @@ To view the list, click here: https://docs.google.com/spreadsheets/d/1Jfxf10C_s8
 
 # NSFW Tag Database - Unverified WIP (Very NSFW)
 
-To view the NSFW list, click here: (Temporarily unavailable)
+To view the NSFW list, click here: https://docs.google.com/spreadsheets/d/1dgSTNbTwuAydPU4LLoMw4lL1RgDuas7XNixRce9oBZA/
 
 ### Notes:
 * Most "categories" should work as tags.
