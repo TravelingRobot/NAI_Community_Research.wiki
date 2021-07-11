@@ -17,5 +17,6 @@ To view the list, click here: https://docs.google.com/spreadsheets/d/1Jfxf10C_s8
 To view the NSFW list, click here: https://docs.google.com/spreadsheets/d/1dgSTNbTwuAydPU4LLoMw4lL1RgDuas7XNixRce9oBZA/
 
 ### Notes:
+* Very NSFW.
 * Most "categories" should work as tags.
 * **This list is far from exhaustive**.
