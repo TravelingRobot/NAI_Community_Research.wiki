@@ -2,6 +2,12 @@
 
 To view the list, click here: https://docs.google.com/spreadsheets/d/1Jfxf10C_s8n4dcWYQ-kW_X1lVZEkz_ORSuEs-F3-v1U/
 
+### Examples:
+* [ Author: J.R.R. Tolkien; Title: Fellowship of the Ring; Tags: Elves, Hobbits, Middle-earth; Genre: Fantasy ]
+* [ Title: Attack on Titan; Tags: shonen ]
+* [ Setting: Adventurers' Guild ]
+* [ Series: Harry Potter; Genre: Noir ]
+
 ### Notes:
 * **Bold** - Tags verified to work.
 * _italics_ - Tags unable to be verified.
