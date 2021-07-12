@@ -24,5 +24,5 @@ To view the NSFW list, click here: https://docs.google.com/spreadsheets/d/1dgSTN
 
 ### Notes:
 * Very NSFW.
-* Most "categories" should work as tags.
+* Most popular website "categories" should work as tags.
 * **This list is far from exhaustive**.
