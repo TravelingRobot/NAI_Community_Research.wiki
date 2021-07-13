@@ -24,8 +24,8 @@ Example for `Setting`:
 
 Note that it is unclear if all of the big three should be included empty or not when only using a supporting attribute.
 
-## `Title`
-...
+## Title
+* `The Two Towers` (Cass)
 
 ## `Setting`
 Originally used to tag franchises, but seems to also work with movie titles or countries:
@@ -35,6 +35,7 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot)
 * `Stargate` (Shincore)
 * `Dragon Ball` (Cass, TravelingRobot)
+* `The Baby-Sitters Club` (Cass)
 
 # Little Helpers: Emergent Attributes
 The following categories were *not* in the meta-data of the fine-tune. Nonetheless, they have been tested and seem to be useful for steering the writing of Sigurd. Thus, these categories can be seen as emergent properties of the model. In general these are weaker than the Big 3 described above (`Author`, `Tag`, `Genre`). In contrast to the Big 3, these should not be capitalized. If you are not using any of the Big 3 Attributes, it is recommended to still prepend an empty `[ Genre:]`.\
