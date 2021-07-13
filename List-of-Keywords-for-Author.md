@@ -10,6 +10,8 @@
 # Uncategorized
 * `Charlaine Harris` for mystery stories (Basileus, TravelingRobot)
 * `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
+* `Nagaru Tanigawa` (Cass)
+* `William Wordsworth` (Cass)
 # Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
