@@ -15,7 +15,7 @@ The lists of keywords for the big 3 have been moved to their own pages find them
 - [List of keywords for ```Genre```](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)
 
 # Supporting attributes
-The following attributes have been confirmed to have been used in the fine-tune, but only infrequently so: `Setting:`, `Location:`, `Biome:`. In theory, these *might* make them more useful than emergent categories (see bellow). However, except for `Setting` which has been confirmed to work fairly well, their effectiveness in actual play has yet to be determined.\
+The following attributes have been confirmed to have been used in the fine-tune, but only infrequently so: `Title:`, `Setting:`, `Location:`, `Biome:`. In theory, these *might* make them more useful than emergent categories (see bellow). However, except for `Setting` which has been confirmed to work fairly well, their effectiveness in actual play has yet to be determined.\
 In general, these seem to have been listed after `Tags:` and before `Genre:` in the fine-tune so for now it is recommended to place them there.
 
 Example for `Setting`:
@@ -23,6 +23,10 @@ Example for `Setting`:
 `[ Author: ; Tags: ; Setting: Mass Effect; Genre: ]`
 
 Note that it is unclear if all of the big three should be included empty or not when only using a supporting attribute.
+
+## `Title`
+...
+
 ## `Setting`
 Originally used to tag franchises, but seems to also work with movie titles or countries:
 * `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
@@ -30,6 +34,7 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `Mass Effect` works quite well. Pulls knowledge about Shepard, Reapers, etc. (Covalent, Cass)
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot)
 * `Stargate` (Shincore)
+* `Dragon Ball` (Cass, TravelingRobot)
 
 # Little Helpers: Emergent Attributes
 The following categories were *not* in the meta-data of the fine-tune. Nonetheless, they have been tested and seem to be useful for steering the writing of Sigurd. Thus, these categories can be seen as emergent properties of the model. In general these are weaker than the Big 3 described above (`Author`, `Tag`, `Genre`). In contrast to the Big 3, these should not be capitalized. If you are not using any of the Big 3 Attributes, it is recommended to still prepend an empty `[ Genre:]`.\
