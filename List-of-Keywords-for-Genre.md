@@ -11,6 +11,7 @@
 * `Fantasy` seems to work better capitalized (various)
 * `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
 * `High Fantasy` stronger in initial testing than just `Fantasy` (Vegetables are not geese, TravelingRobot)
+* `Fable` (Cass)
 # SciFI
 * `cyberpunk` can be combined with 'Genre: Western' to give you post-apocalyptic scenarios (might pull from Fallout New Vegas) (Cass, TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
