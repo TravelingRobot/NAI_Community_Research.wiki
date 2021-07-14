@@ -1,11 +1,12 @@
 # Uncategorized
 * `adventure` might be worth to explore differences of 'adventure' as **tag** versus **genre** (Cass, TravelingRobot)
 * `Horror` (Fuzzy)
-* `memoir` (Cass, TravelingRobot)
+* `memoir` and *`Biography`*. `Biography` seems to work better capitalized. (Cass, TravelingRobot)
 * `noir` (various)
 * `mythological` (djhato)
 * `religion` similar to having it in `Tags`? Can give you stories about priests, churches etc. or attempts at religious texts (djhato)
 * `Western` quite strong keyword in initial testing. Seems to work slightly better capitalized? (Cass, TravelingRobot)
+* `Drama` (Cass)
 # Fantasy
 * `Fantasy` seems to work better capitalized (various)
 * `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
