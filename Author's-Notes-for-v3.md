@@ -2,12 +2,25 @@
 First of all, also take a look at [this page on the NAI knowledge base](https://naidb.miraheze.org/wiki/Directing_AI_Generation) about A/N categories.
 * Note on the list of keywords (TravellingRobot): Just because some keywords (like keywords for Authors, Genres, etc.) have good looking associations when using discovery methods, that does not necessarily mean that they do influence the *output* in the expected way. From some outputs I have seen it seems like Siggy gets genres, authors, tags or similar from Amazon reviews etc. So keywords discovered this way might not automatically translate into having an impact on Sigurd's writing style. Therefore I urge all researchers to not only explore if the AI has good looking associations for a specific keyword, but to **also test if this keyword actually influences output in the desired way**. If we ever want to produce useful lists of keywords for A/N instructions we **must** make sure these keywords actually *do* something meaningful with the output.
 * Unless otherwise noted, all listed keywords have only seen very limited testing (mostly empty prompt or almost empty prompt). So behaviour in actual play is unknown. I'd be happy to hear back about play reports for these in the community research channel!
+
 # The Big 3: Author / Tags / Genre
 The following attributes are the ones *actually used in the fine-tune* (Zaltys) 
-```
+
+`
 [ Author: <author>; Tags: <tag list>; Genre: <genre list> ]
-```
-It is currently recommended to write your own A/N in this format as well.
+`
+
+It is currently recommended to write your own A/N in this format as well. Note that the fine-tune used an empty whitespace before the *closing* brackets. Limited testing suggests that it might be beneficial to imitate this for the A/N format.
+
+Example:
+
+`[ Author: H. P. Lovecraft; Tags: Cthulhu Mythos, horror; Genre: Horror ]`
+
+If you do not use all of the Big 3 attributes, it is recommended to still type out empty attributes. This seems to reinforce the effect of the remaining attributes.
+
+Example:
+
+`[ Author: ; Tags: Cthulhu Mythos; Genre: ]`
 
 The lists of keywords for the big 3 have been moved to their own pages find them here:
 - [List of keywords for ```Author```](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-keywords-for-Author)
