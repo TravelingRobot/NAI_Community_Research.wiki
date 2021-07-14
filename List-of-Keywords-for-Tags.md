@@ -41,4 +41,5 @@ Exanples that have been tried and seem to work: `bread`, `candle` (Cass, Traveli
 # Specific fictional universes
 * `Conan the Barbarian` (placebomancer, TravelingRobot)
 * `Discworld` (Kalmarr, Cass, TravelingRobot)
+* `the Unseen University` (Cass)
 * `Hogwarts School` might go well together with `witchcraft`? (Cass, TravelingRobot)
