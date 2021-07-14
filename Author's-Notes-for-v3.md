@@ -24,8 +24,12 @@ Example for `Setting`:
 
 Note that it is unclear if all of the big three should be included empty or not when only using a supporting attribute.
 
-## Title
+## `Title`
+*Note:* Initial tests suggest, that in many cases keywords for `Title` work just as well or even better for `Setting`. More testing is needed to confirm the efficiency of the `Title` attribute. (TravelingRobot)
 * `The Two Towers` (Cass)
+* `The Melancholy of Haruhi Suzumiya` (Cass)
+* `Twilight` (Cass)
+* `The Prelude` (Cass)
 
 ## `Setting`
 Originally used to tag franchises, but seems to also work with movie titles or countries:
