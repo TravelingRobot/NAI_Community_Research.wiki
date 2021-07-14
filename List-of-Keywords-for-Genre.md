@@ -9,15 +9,18 @@
 * `Drama` (Cass)
 * `Fable` and `Folklore`. Both might work better capitalized (Cass, TravelingRobot)
 * `Historical Fiction` seems to work better capitalized (Cass, TravelingRobot)
+* `Mystery` (Cass)
 # Fantasy
 * `Fantasy` seems to work better capitalized (various)
 * `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
 * `High Fantasy` stronger in initial testing than just `Fantasy` (Vegetables are not geese, TravelingRobot)
+* `light novel` (Cass)
 # SciFI
 * `cyberpunk` can be combined with 'Genre: Western' to give you post-apocalyptic scenarios (might pull from Fallout New Vegas) (Cass, TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
 * `sci-fi`, `SciFi` and `science fiction` all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
 * `Hard SF` and `hard science fiction` both work, but unclear which keyword is stronger (Cass, TravelingRobot)
+* `military SF` (Cass, TravelingRobot)
 * `time travel` still needs to be compared to putting this in Tags (TravelingRobot)
 * `Space Western` seems to work better capitalized. Initial testing suggests Sigurd knows the Genre but the attribute on its own seems a bit weak. Might need a fitting context to be good (Cass, TravelingRobot)
 # Non-Fiction
