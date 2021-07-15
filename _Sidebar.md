@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Format Testing Results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results)\
 [Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols-&-Punctuation)\
-[Regex Magic for Lore Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lore-Keys)\
+[Regex Magic for Lorebook Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lorebook-Keys)\
 [Positioning Entries: The Scaffold](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Positioning-Entries:-The-Scaffold)\
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Note)\
 [Director instructions to the AI](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Director-Instructions)\
