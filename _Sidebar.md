@@ -1,6 +1,6 @@
 [Introduction](https://github.com/TravellingRobot/NAI_Community_Research/wiki)
 # Findings for Sigurd v2
-[Lore Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lore-Formats)\
+[Lorebook Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lorebook-Formats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Format Testing Results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results)\
 [Various Lore Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lore-tricks-&-Caveats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols-&-Punctuation)\
