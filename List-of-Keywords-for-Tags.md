@@ -43,3 +43,4 @@ Exanples that have been tried and seem to work: `bread`, `candle` (Cass, Traveli
 * `Discworld` (Kalmarr, Cass, TravelingRobot)
 * `The Unseen University` (Cass)
 * `Hogwarts School` might go well together with `witchcraft`? (Cass, TravelingRobot)
+* `The Silmarillion` (Basileus, TravelingRobot)
