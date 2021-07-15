@@ -1,11 +1,11 @@
-These lists contains a collection  of *potential* keywords that have been collected using the [Tag Discovery Method](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery). Note that most keywords in this list have **not** been confirmed with further testing. So there might be a good chance that these keywords work as intended (since Sigurd came up with those), but they have not been tested yet. If you tried out a keyword from the list and can confirm that a keyword works, feel free to ping me (TravelingRobot) or in the community-research channel on  discord to let me know.
+These lists contains a collection  of *potential* keywords. They have been collected by Cass using the [Tag Discovery Method](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery). Note that most keywords in this list have **not** been confirmed with further testing. So there might be a good chance that these keywords work as intended (since Sigurd came up with those), but they have not been tested yet. If you tried out a keyword from the list and can confirm that a keyword works, feel free to ping me (TravelingRobot) or in the community-research channel on  discord to let me know.
 
 # Regular Keyword Database - Unverified WIP
 (mostly SFW, might contain occasional light NSFW)
 
 To view the list, [click here](https://docs.google.com/spreadsheets/d/1Jfxf10C_s8n4dcWYQ-kW_X1lVZEkz_ORSuEs-F3-v1U/).
 
-### Notes:
+### Notes (Cass):
 * **Bold** - Tags verified to work.
 * _italics_ - Tags unable to be verified.
 * `Title:` may be used for any medium (e.g. Books, Light Novels, Movies, etc).
@@ -19,7 +19,7 @@ To view the list, [click here](https://docs.google.com/spreadsheets/d/1Jfxf10C_s
 
 To view the NSFW list, [click here](https://docs.google.com/spreadsheets/d/1dgSTNbTwuAydPU4LLoMw4lL1RgDuas7XNixRce9oBZA/)
 
-### Notes:
+### Notes (Cass):
 * Very NSFW.
 * Most popular website "categories" should work as tags.
 * **This list is far from exhaustive**.
