@@ -38,11 +38,11 @@ Example for `Setting`:
 Note that it is unclear if all of the big three should be included empty or not when only using a supporting attribute.
 
 ## `Title`
-*Note:* Initial tests suggests that in many cases keywords for `Title` work just as well or even better under `Setting`. More testing is needed to confirm the effectiveness of the `Title` attribute. (TravelingRobot)
 * `The Two Towers` (Cass)
 * `The Melancholy of Haruhi Suzumiya` (Cass)
 * `Twilight` (Cass)
 * `The Prelude` (Cass)
+* `Clifford the Big Red Dog` (Cass)
 
 ## `Setting`
 Originally used to tag franchises, but seems to also work with movie titles or countries:
@@ -56,6 +56,8 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `Harry Potter` (Cass, TravelingRobot)
 * `JoJo's Bizarre Adventure` (Cass, TravelingRobot)
 * `My Little Pony` (Cass, TravelingRobot)
+* `South Park` (Cass, TravelingRobot)
+* `The Simpsons` (Cass, TravelingRobot)
 
 # Little Helpers: Emergent Attributes
 The following categories were *not* in the meta-data of the fine-tune. Nonetheless, they have been tested and seem to be useful for steering the writing of Sigurd. Thus, these categories can be seen as emergent properties of the model. In general these are weaker than the Big 3 described above (`Author`, `Tag`, `Genre`). In contrast to the Big 3, these should not be capitalized. If you are not using any of the Big 3 Attributes, it is recommended to still prepend an empty `[ Genre:]`.\
