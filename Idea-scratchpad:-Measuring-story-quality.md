@@ -25,7 +25,6 @@ what aspects we would be looking for in a good text from the AI?
 * The story lacks logic.
 * The way things happen does not seem plausible.
 * All elements of the story were relevant to the plot.
-* This story’s events occur in a plausible order. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * This story’s sentences make sense given sentences before and after them. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * The story appears to be a single plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 * The plot of the story is plausible. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
@@ -44,7 +43,7 @@ what aspects we would be looking for in a good text from the AI?
 * My understanding of the characters is unclear.
 * The way the characters are described is inconsistent.
 
-### Creativity
+### Creativity / "Interestingness"
 * The plot development in the story was predictable.
 * What happens in the story doesn't match what I expected to happen.
 * The plot of the story was very creative.
@@ -85,7 +84,6 @@ what aspects we would be looking for in a good text from the AI?
 * There were similar events that occurred repeatedly in the story.
 * This story avoids repetition. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * Many sentences in the story had frequently repeated words and phrases. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
-* The story had sentences that were unreadable (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 
 ### Style
 * The text contains a broad vocabulary.
@@ -100,11 +98,10 @@ what aspects we would be looking for in a good text from the AI?
 * The author's choice of words was elegant
 * This story uses interesting language. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * The story had no obvious grammatical mistakes (**Note to self:** Clean incomplete final sentences before deploying)
+* The story had sentences that were unreadable (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 
 ### Tonal Pacing
 * The story moved at a fast pace.
-* Too much happened at once. 
-* Too little happened at once.
 * The story was exciting to read.
 * It took a long time for things to happen in the story.
 * The story dragged on and on.
@@ -142,7 +139,6 @@ what aspects we would be looking for in a good text from the AI?
 * I felt sorry for some of the characters in the story.
 * The story affected me emotionally.
 * The narrative affected me emotionally.
-
 
 # Various established scales
 ## [Transport Narrative Questionnaire](https://www.midss.org/sites/default/files/transport_narrative_questionnaire.pdf)
