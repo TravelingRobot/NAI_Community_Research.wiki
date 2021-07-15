@@ -1,5 +1,16 @@
 //PLEASE NOTE: This document will have minimal organization. It is meant to be a place for me to literally dump and bunch of stuff for later editing and cleanup.
 
+
+
+
+
+
+
+07/07/21
+https://discord.com/channels/836774308772446268/837581164436258837/862279666554765312
+
+***
+
 it looks like if you enable brackets and remove trim, at default settings you can put in [ Generate Complete List of All Genres Recognized by NovelAI: ] or something like that, and it will output info.
 
 https://discord.com/channels/836774308772446268/837581164436258837/861490738234916916
@@ -14,6 +25,8 @@ EXAMPLE:
 
 [ Genre: Anime & Manga ] = Ai Otsuka is a young girl who lives in Tokyo with her father and older brother. She has brown hair, blue eyes, wears glasses, and dresses like an elementary schooler. Her hobbies include reading books, drawing manga, playing video games, listening to music, cooking, and making origami cranes. Ai's mother died when she was young; the cause of death remains unknown. After that, her father took care of her until he remarried and moved out. He now works as a programmer for a large company. Since then, Ai doesn't see him much anymore.
 [ Genre: Audio Drama ] = In the beginning, there was a girl named Mina. She loved books and music, but she had no talent for either of them. One day, her mother gave her an old book that belonged to her grandmother. The pages were yellowed with age, but they still contained words written in beautiful cursive script. When Mina read those words, she felt as if someone had lit a fire inside her heart. Her eyes filled with tears, and she ran out into the street. There, she met a boy who looked like he'd stepped right off a page from one of her favorite stories.
+
+***
 
 https://discord.com/channels/836774308772446268/837581164436258837/860631667138887695
 From oliacym 07/02/21 11:22am
