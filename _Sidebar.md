@@ -2,7 +2,7 @@
 # Findings for Sigurd v2
 [Lorebook Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lorebook-Formats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Format Testing Results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results)\
-[Various Lore Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lore-tricks-&-Caveats)\
+[Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols-&-Punctuation)\
 [Regex Magic for Lore Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lore-Keys)\
 [Positioning Entries: The Scaffold](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Positioning-Entries:-The-Scaffold)\
