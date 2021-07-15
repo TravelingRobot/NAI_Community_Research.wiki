@@ -55,6 +55,7 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `The Baby-Sitters Club` (Cass)
 * `Harry Potter` (Cass, TravelingRobot)
 * `JoJo's Bizarre Adventure` (Cass, TravelingRobot)
+* `My Little Pony` (Cass, TravelingRobot)
 
 # Little Helpers: Emergent Attributes
 The following categories were *not* in the meta-data of the fine-tune. Nonetheless, they have been tested and seem to be useful for steering the writing of Sigurd. Thus, these categories can be seen as emergent properties of the model. In general these are weaker than the Big 3 described above (`Author`, `Tag`, `Genre`). In contrast to the Big 3, these should not be capitalized. If you are not using any of the Big 3 Attributes, it is recommended to still prepend an empty `[ Genre:]`.\
