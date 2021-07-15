@@ -35,7 +35,11 @@ Example for `Setting`:
 
 `[ Author: ; Tags: ; Setting: Mass Effect; Genre: ]`
 
-Note that it is unclear if all of the big three should be included empty or not when only using a supporting attribute.
+The exception to this rule is `Title` which should be placed after `Author`.
+
+`[ Author: ; Title: Clifford the Big Red Dog; Tags: ; Genre: ]`
+
+Note that it is unclear if all of the big three should be included empty or not when only using a supporting attribute. For now, it is safer to list out all Big 3 even if you do not use them.
 
 ## `Title`
 * `The Two Towers` (Cass)
