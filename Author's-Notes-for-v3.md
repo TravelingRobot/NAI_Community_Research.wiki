@@ -85,6 +85,7 @@ Example:
 ## `tone`
 * `gritty` seems good for harsh low-life stories (various)
 * `dark` also works in `style`, unclear which achieves better results. Tends towards demon story in initial testing, but this might be heavily influenced by the type of context (various)
+* `whimsical` in initial testing this mostly generates stories with young protagonists (children) in a style appropriate for children. Seems to work slightly better in `tone` than in `style` (placebomancer, Cass, TravelingRobot)
 
 ## `period`
 * `Edo` (OccultSage)
