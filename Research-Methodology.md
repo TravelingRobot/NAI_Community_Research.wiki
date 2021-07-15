@@ -47,7 +47,7 @@ A:
 
 # Finding potential attributes to use for traits in A/N etc.
 (pioneered by placebomancer, refined by various others)
-This method is describe on the [knowledge base wiki](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery
+This method is describe on the [knowledge base wiki](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery)
 Note that the method described in  the link above is an *exploratory* method. Attributes discovered this way do no necessarily translate into good attributes that actually influence the output in the desired way. Attributes discovered this way still have to be confirmed by further testing. But this method can be a good first step to discover promising attributes.
 
 # Finding potential traits to use in A/N etc.
