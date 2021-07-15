@@ -35,7 +35,7 @@ Example for `Setting`:
 
 `[ Author: ; Tags: ; Setting: Mass Effect; Genre: ]`
 
-The exception to this rule is `Title` which should be placed after `Author`.
+The exception to this rule is `Title` which should be placed after `Author`:
 
 `[ Author: ; Title: Clifford the Big Red Dog; Tags: ; Genre: ]`
 
