@@ -63,11 +63,12 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `South Park` (Cass, TravelingRobot)
 * `The Simpsons` (Cass, TravelingRobot)
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot)
-* can also be used to indicate the general type of environment the story takes place (seems to work better than using `Location` for this type of keywords). Keywords that have been confirmed to work: `airplane`, `under the sea` (Cass, placebomancer, TravelingRobot)
 
 ## `Location`
-In many (but not all) cases, `Setting` seems to work better. My suspicion is that `Location` should mostly be used for *specific* locations, but not *general* locations. This hypothesis has seen *very* little testing, however, so it still needs more investigation (TravelingRobot)
+Many of the keywords listed here also seem to work fine in `Setting`. Right now it is unclear which one performs better for locatons or general environments. For now these keywords are listed here, until further testing can be conducted on 'Location' versus 'Setting' (Cass,  TravelingRobot)
 * `Miskatonic University` (placebomancer, TravelingRobot)
+* can also be used to indicate the general type of environment the story takes place. Keywords that have been confirmed to work:: `airplane`, `under the sea`, `beachside inn` (Cass, placebomancer)
+
 
 # Little Helpers: Emergent Attributes
 The following categories were *not* in the meta-data of the fine-tune. Nonetheless, they have been tested and seem to be useful for steering the writing of Sigurd. Thus, these categories can be seen as emergent properties of the model. In general these are weaker than the Big 3 described above (`Author`, `Tag`, `Genre`). In contrast to the Big 3, these should not be capitalized. If you are not using any of the Big 3 Attributes, it is recommended to still prepend an empty `[ Genre:]`.\
