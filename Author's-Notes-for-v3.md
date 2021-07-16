@@ -62,7 +62,7 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `My Little Pony` (Cass, TravelingRobot)
 * `South Park` (Cass, TravelingRobot)
 * `The Simpsons` (Cass, TravelingRobot)
-* various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot)
+* various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot, Cass)
 
 ## `Location`
 Many of the keywords listed here also seem to work fine in `Setting`. Right now it is unclear which one performs better for locatons or general environments. For now these keywords are listed here, until further testing can be conducted on 'Location' versus 'Setting' (Cass,  TravelingRobot)
