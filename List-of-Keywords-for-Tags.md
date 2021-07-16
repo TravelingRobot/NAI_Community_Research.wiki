@@ -27,6 +27,7 @@ Think of `Tags` as the theme(s) of the story. Initial testing suggests that the 
 * `wizards` (Kalmarr, Cass, TravelingRobot)
 * `witches` (Kalmarr, Cass, TravelingRobot)
 * `covert agents` (Cass,  TravelingRobot)
+* `dragons` (Kalmarr, TravelingRobot)
 # Environments
 Initial tests indicate that you can use `Tags` to indicate the environment the story/scene takes place.\
 Examples that have been tried and seem to work: `forest`, `ocean` (Basileus, TravelingRobot)
