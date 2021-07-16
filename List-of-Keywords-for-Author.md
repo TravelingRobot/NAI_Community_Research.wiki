@@ -32,6 +32,7 @@
 * `Robert Jordan` (Basileus, TravelingRobot)
 * `Terry Goodkind` (Basileus, TravelingRobot)
 * `Patrick Rothfuss` (Basileus, TravelingRobot)
+* `Frank Herbert` (Kalmarr, TravelingRobot)
 # Horror Authors
 * `Stephen King` (Basileus,  TravelingRobot)
 * `Clark Ashton Smith` gives strong Weird Tales vibes (placebomancer)
