@@ -102,10 +102,11 @@ Both `site:` and `source:` seem to work similarly well, more testing is needded 
 ## `pairing`
 Can be used to introduce well-known characters into the story. However, the characters are not necessarily introduced in the story together.\
 The format seems to use `/` so for example `pairings: Santa/Devil` will introduce both Santa as well as Satan into the story.\
-In principle any character should work, but Sigurd might only know about some famous characters and not about others. For example, Sigurd does not seem to know much  about `Starsky/Hutch` without extra Lorebook entries (it usually makes Starsky female), but it knows enough about Marvel characters that `Ironman/Hulk` works out of the box. Reinforcing with Lorebook entries might be a good idea in some cases, though. Also, some weirder parings might confuse Sigurd enough for him to on only introduce one character. (Cass, Shincore, TravelingRobot)\
+In principle any character should work, but Sigurd might only know about some famous characters and not about others. For example, Sigurd does not seem to know much  about `Starsky/ Hutch` without extra Lorebook entries (it usually makes Starsky female), but it knows enough about Marvel characters that `Ironman/ Hulk` works out of the box. Reinforcing with Lorebook entries might be a good idea in some cases, though. Also, some weirder parings might confuse Sigurd enough for him to on only introduce one character. (Cass, Shincore, TravelingRobot)\
 The following is a list of pairingsthat seem to work well:
-* `Santa/Devil` (Cass)
-* `Ironman/Hulk` (Shincore)
+* `Santa/ Devil` (Cass)
+* `Ironman/ Hulk` (Shincore)
+* `Harry/ Draco` (Cass)
 
 ## `pace`
 * `slow` has been reported to slow down the tonal pacing of the story (Cass)
