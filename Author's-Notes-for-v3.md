@@ -54,7 +54,6 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `The Big Sleep (1939-40)` seems to give you Noir crime. Other movie titles might also work? (Cass)
 * `Toy Story` (Cass)
 * `Mass Effect` works quite well. Pulls knowledge about Shepard, Reapers, etc. (Covalent, Cass)
-* various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot)
 * `Stargate` (Shincore)
 * `Dragon Ball` (Cass, TravelingRobot)
 * `The Baby-Sitters Club` (Cass)
@@ -63,6 +62,8 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `My Little Pony` (Cass, TravelingRobot)
 * `South Park` (Cass, TravelingRobot)
 * `The Simpsons` (Cass, TravelingRobot)
+* various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot)
+* `airplane` gives you stories that take place in an airplane (`Location: airplane` does not work as intended, however) (Cass, TravelingRobot)
 
 # Little Helpers: Emergent Attributes
 The following categories were *not* in the meta-data of the fine-tune. Nonetheless, they have been tested and seem to be useful for steering the writing of Sigurd. Thus, these categories can be seen as emergent properties of the model. In general these are weaker than the Big 3 described above (`Author`, `Tag`, `Genre`). In contrast to the Big 3, these should not be capitalized. If you are not using any of the Big 3 Attributes, it is recommended to still prepend an empty `[ Genre:]`.\
