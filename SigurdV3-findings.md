@@ -1,5 +1,7 @@
 //PLEASE NOTE: This document will have minimal organization. It is meant to be a place for me to literally dump and bunch of stuff for later editing and cleanup.
 
+https://en.wikipedia.org/wiki/List_of_genres
+https://en.wikipedia.org/wiki/List_of_authors_of_erotic_works
 
 07/15/21
 
