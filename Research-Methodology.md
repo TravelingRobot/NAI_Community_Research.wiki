@@ -16,7 +16,8 @@ In general, getting results that are closer to actual use cases does require:
 <li>testing under a wide variety of contexts (to understand how specific findings are to certain conditions)</li>
 <li>a valid and reliable measure of story quality (or whatever your target variable is you want to affect)</li>
 </ol>
-a and b has gotten *much* easier with nrt, but still requires work, time and patience. For c we still do not have ideal measures for rating every aspects of outputs. 
+
+a and b has gotten *much* easier with nrt, but still requires some work, time and patience. For c we still do not have ideal measures for rating every aspects of outputs. 
 
 That being said, the following are currently the best practice methods:
 
