@@ -19,7 +19,7 @@
 # SciFI
 * `cyberpunk` can be combined with 'Genre: Western' to give you post-apocalyptic scenarios (might pull from Fallout New Vegas) (Cass, TravelingRobot)
 * `dystopian` (Cass, TravelingRobot)
-* `sci-fi`, `SciFi` and `science fiction` all kind of work, but seem surprisingly weak in initial testing - maybe too broad? (TravelingRobot)
+* `sci-fi`, `SciFi`, `science fiction`, `Science Fiction` seem to all work equally well, but seem relatively broad. You might be better off specifying a more specific sub-genre. Confirmed with recursive testing. (TravelingRobot)
 * `Hard SF` and `hard science fiction` both work, but unclear which keyword is stronger (Cass, TravelingRobot)
 * `military SF` (Cass, TravelingRobot)
 * `space opera` (Kalmarr, TravelingRobot)
