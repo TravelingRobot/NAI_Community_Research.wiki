@@ -12,6 +12,8 @@
 * `Terry Pratchett` whimsical, punchy style. Confirmed to work well in  actual play (Cass, Kalmarr)
 * `Nagaru Tanigawa` (Cass)
 * `William Wordsworth` (Cass)
+* `Roald Dahl` (Cass)
+* `Stephenie Meyer` (Cass)
 # Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
