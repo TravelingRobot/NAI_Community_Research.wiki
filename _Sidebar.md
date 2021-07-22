@@ -16,6 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Genre](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keyword Databases](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Keyword-Databases)\
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
+[Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
 # Other
 [Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)\
