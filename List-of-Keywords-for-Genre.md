@@ -9,8 +9,10 @@
 * `Drama` (Cass)
 * `Fable` and `Folklore`. Both might work better capitalized (Cass, TravelingRobot)
 * `Historical Fiction` seems to work better capitalized (Cass, TravelingRobot)
+* `Historical (Romance)` or `Historical Romance` (Cass)
 * `Mystery` (Cass)
 * `post-apocalyptic` (Kalmarr, TravelingRobot)
+* `Nautical Fiction` (Cass)
 # Fantasy
 * `Fantasy` seems to work better capitalized (various)
 * `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
