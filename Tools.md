@@ -1,5 +1,5 @@
 # Ermela Tokenizer Tool
-[This tool](https://ermela.net/gpt-3-encoder/) let's you see directly in the browser how things are tokenized. (Tokens are how the AI processes the text. Read more about tokens [on the NAI wiki](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens))
+[The Ermela  tool](https://ermela.net/gpt-3-encoder/) as well as the [OpenAI tokenizer tool](https://beta.openai.com/tokenizer?view=bpe) let's you see directly in the browser how things are tokenized. (Tokens are how the AI processes the text. Read more about tokens [on the NAI wiki](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens); thanks to ShinCore for bringing the OpenAI tool to my attention!)
 
 # Taleir regex helper
 * Taleir wrote a tool to help producing regex keys
