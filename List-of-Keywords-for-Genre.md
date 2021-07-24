@@ -12,7 +12,7 @@
 * `Historical (Romance)` or `Historical Romance` (Cass)
 * `Mystery` (Cass)
 * `post-apocalyptic` (Kalmarr, TravelingRobot)
-* `Nautical Fiction` (Cass)
+* `Nautical Fiction` can occasional generate stories with *space* ships, so you might want additional keywords for other attributes to counteract that. Works better capitalized. Confirmed with recursive testing. (Cass, TravelingRobot)
 # Fantasy
 * `Fantasy` seems to work better capitalized (various)
 * `dark urban fantasy` worked slightly better lowercase in initial testing. (various)
