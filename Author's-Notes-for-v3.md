@@ -88,6 +88,7 @@ Example:
 * `play, stage directions` Can give you output in the format of a play. Probably best to use these two in combination. In initial testing `play` alone was too weak and `stage directions` produces text with *only stage directions and nothing else*. (oliacym, TravelingRobot)
 * `playwriting` seems more focussed on writing *about* plays? Although this probably could work for plays it looks to be weaker than the keywords above (Cass, TravelingRobot)
 * `epic` seems to work slightly better in `style` than in `tone` (Basileus, TravelingRobot)
+* `explanatory` (Cass)
 
 ## `tone`
 * `gritty` seems good for harsh low-life stories (various)
