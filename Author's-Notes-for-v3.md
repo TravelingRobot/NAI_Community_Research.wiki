@@ -49,6 +49,7 @@ Note that it is unclear if all of the big three should be included empty or not 
 * `Clifford the Big Red Dog` (Cass)
 * `Jaws` (Cass)
 * `IT` (Cass)
+* `Artemis Fowl` works slightly better in `Title` than in `Setting`. Confirmed with recursive testing. (Cass, TravelingRobot)
 
 ## `Setting`
 Originally used to tag franchises, but seems to also work with movie titles or countries:
