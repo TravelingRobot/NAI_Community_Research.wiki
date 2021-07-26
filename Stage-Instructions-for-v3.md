@@ -30,7 +30,7 @@ In general, stage instructions for event seem to work more reliably in condensed
 ```
 [ scene: abandoned city ]
 ```
-`scene` allows you to specify the scenario in which the following part should take place. Very useful to set the location for a scene, less reliable for actions. Something like `[ scene: visceral combat ]` *can* work, but might not be as effective. `[ Settiing:` seems to work in a similar way, but further testing is needed, if one can be recommended over the other.
+`scene` allows you to specify the scenario in which the following part should take place. Very useful to set the location for a scene, less reliable for actions. Something like `[ scene: visceral combat ]` *can* work, but might not be as effective. `[ Setting:` seems to work in a similar way, but further testing is needed if one can be recommended over the other.
 
 # Explain this to me: `define`
 _(placebomancer, Cass)_
