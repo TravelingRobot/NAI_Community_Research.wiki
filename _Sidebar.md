@@ -9,7 +9,7 @@
 [Generation Settings](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Generator-Settings)
 # Findings for Sigurd v3
 [Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Symbols, Punctuation & Capitalization](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)\
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Author](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Author)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)\
