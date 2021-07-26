@@ -1,6 +1,6 @@
 _(pioneered by Monky, GruntBull, Cass in v2; refined by Cass for v3)_
 
-You can use `[]` in your input to give "instructions" to the AI. It might be most useful to think of these as stage instructions" like you would see them written out in a play just before a scene.
+You can use `[]` in your input to give "instructions" to the AI. It might be most useful to think of these as "stage instructions" like you would see them written out in a play just before a scene. If the instructions are ignored in the first two sentences, it's almost always worth it to retry (or reword the instructions) as the AI tends to snowball. You may need to retry a few times depending on the settings.
 
 # The Allrounder: `Describe`
 ```
