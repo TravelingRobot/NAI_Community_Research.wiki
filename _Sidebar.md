@@ -19,7 +19,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Keyword Databases](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Keyword-Databases)
 
 Methods for the Prompt\
-&nbsp;&nbsp;&nbsp;&nbsp;[Scene Separation](...)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Scene Separation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Separating-Scenes)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)
 
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
