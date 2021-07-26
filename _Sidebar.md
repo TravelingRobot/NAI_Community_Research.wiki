@@ -7,19 +7,25 @@
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Note)\
 [Director instructions to the AI](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Director-Instructions)\
 [Generation Settings](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Generator-Settings)
+
 # Findings for Sigurd v3
 [Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Symbols, Punctuation & Capitalization](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Symbols, Punctuation & Capitalization](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)
+
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Author](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Author)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Genre](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keyword Databases](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Keyword-Databases)\
+
 Methods for the Prompt\
 &nbsp;&nbsp;&nbsp;&nbsp;[Scene Separation](...)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)\
+
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)\
+
 [Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
+
 # Other
 [Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)\
