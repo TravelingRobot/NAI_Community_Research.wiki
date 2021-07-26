@@ -46,7 +46,7 @@ _(placebomancer, Cass)_
 Can be used to switch the perspective to a different character in the middle of a story.
 
 # Bonus: Stage Instructions for a CYOA style
-_(Rando, further experimentation by Cass)_\
+_(Rando)_\
 If you want an AID-like experience with inputs like `[ say: "Hello how are you doing"]` or `[ do: Smash in the door]` you can try the following ideas. However, usage of `say` and `do` is no longer generally recommended. In most cases, `describe` will be more powerful. So use the following only if you determined to get back some AID nostalgia...
 
 You can use stage instructions to mimic AID's CYOA style with `[say/do: <Your text>]` - no awful AID fine-tune necessary! It is recommended to reinforce this with the following in memory.
