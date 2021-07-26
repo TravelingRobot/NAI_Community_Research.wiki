@@ -2,14 +2,14 @@
 # Findings for Sigurd v2
 [Lorebook Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lorebook-Formats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Format Testing Results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results)\
-[Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)\
 [Regex Magic for Lorebook Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lorebook-Keys)\
 [Positioning Entries: The Scaffold](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Positioning-Entries:-The-Scaffold)\
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Note)\
 [Director instructions to the AI](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Director-Instructions)\
 [Generation Settings](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Generator-Settings)
 # Findings for Sigurd v3
+[Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Symbols & Punctuation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)\
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Author](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Author)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)\
