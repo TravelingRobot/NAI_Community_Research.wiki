@@ -11,7 +11,7 @@ You can use `[]` in your input to give "instructions" to the AI. It might be mos
 ```
 If in doubt, use `[ Describe...` for stage instructions. This has worked well for many different types of stage instructions, from letting the AI describe persons or objects to describing non-immediate, longer sequences of plot events (for sudden, immediate events see `[ event:`. For describing non-immediate events `Describe` seems to work better if written in concise prose.
 
-# For sudden, short events: `event:`
+# For sudden, short events: `event`
 ```
 [ event: sudden weather change storm ]
 ```
