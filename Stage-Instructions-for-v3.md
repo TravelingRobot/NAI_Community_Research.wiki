@@ -21,7 +21,7 @@ If in doubt, use `[ Describe...` for stage instructions. This has worked well fo
 ```
 `event:` seems useful to get specific _immediate_ things to happen. Use these for things that are more short interjections rather than long, drawn-out sequences of events.
 
-In general, stage instructions for event seem to work more reliably in condensed, caveman-like form. Write them similar to a Caveman or Featherlite entry: Topic word of the instruction first, details after. Keep it short. `event` will work more reliably if the event actually fits with the scene. The more of a stretch the event is, the more the AI is likely to ignore the instruction or to describe it as if it already happened. However, starting the description with a "sudden", like in the weather example above, can help in these cases. _(TravelingRobot)_
+In general, stage instructions for event seem to work more reliably in condensed, caveman-like form. Write them similar to a Caveman or Featherlite entry: Keep it short keep, ideally below 10 tokens per line. As for lore entries try to get the topic word(s) to the front, details to the back. Multi-line `event` *might* work, but try not to overdo it. `event` will work more reliably if the event actually fits with the scene. The more of a stretch the event is, the more the AI is likely to ignore the instruction or to describe it as if it already happened. However, starting the description with a "sudden", like in the weather example above, can help in these cases. _(TravelingRobot)_
 
 # Setting the Scene: `scene`
 ```
