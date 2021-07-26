@@ -15,7 +15,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Tags](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Tags)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keywords for Genre](https://github.com/TravellingRobot/NAI_Community_Research/wiki/List-of-Keywords-for-Genre)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keyword Databases](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Keyword-Databases)\
-[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)\
+Methods for the Prompt
+&nbsp;&nbsp;&nbsp;&nbsp;[Scene Separation](...)
+&nbsp;&nbsp;&nbsp;&nbsp;[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)\
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)\
 [Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
 # Other
