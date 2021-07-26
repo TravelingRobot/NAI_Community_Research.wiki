@@ -1,6 +1,6 @@
-In here I try my best to pull together the key findings from people's research efforts in #community-research in the NAI discord. People are moving very fast and are discovering cool new things every day. However, I think at this point we need to start to pull everything together and the later we start the more work might be wasted.
+In here [we](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Contributors) try our best to pull together the key findings from people's research efforts in #community-research in the NAI discord. People are moving very fast and are discovering cool new things every day. However, I think at this point we need to start to pull everything together and the later we start the more work might be wasted.
 
-I basically worked backwards through the chat log, skimming the messages until the date of open beata (14/06) and tryied to summarize what I think are key findings. Expect a ton of spelling mistakes and lots of stuff missing (there just is too much, I really had to skim through the chat logs). I cannot stress enough this is very very preliminary - use at your own risk!
+For the most part this was done by working through the chat log, skimming the messages from the date of open beata (14/06), trying to summarize what look like the key findings. Expect a ton of spelling mistakes and lots of stuff missing (there just is too much, this has to be done by skimming through the chat logs). Most things you'll find on this wiki will be *very* preliminary - use at your own risk!
 
 Hopefully this will assist people in their research efforts and provide something for people that like to use some experimental ideas until they are more definitely confirmed through testing.
 
