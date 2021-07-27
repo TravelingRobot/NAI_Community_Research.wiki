@@ -36,10 +36,11 @@ So full prose or a condensed format? My take on it is that currently it seems li
 [Simple prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F) seems to work quite well in NAI (simple prose in this context = very short simple sentences). It is also well suited for beginners. A good starting point is to start with the topic word and try to not let the sentence run longer than 10 tokens. Then begin the next sentence either with the topic word of the entry or a signifier pronoun (he/she/it/his/her/its). This way the AI hopefully does not "forget" what you are talking about. Put `[  ]` around your entry. Put a space after the opening `[` and beore the closing `]` (so: `[ Mark words words. ]`).
 If you want to experiment with more condensed formats: Transitioning to [NAI caveman](#caveman) is quite easy from concise prose.
 
-## _Monky's_ NAI Caveman<a name="caveman" />
+## Monky's NAI Caveman<a name="caveman" />
 ```
 [ Kizzy plant based extraterrestrial woman nicknamed 'Kiz' ]
 ```
+(all text by _Monky_)
 
 * Default settings for v3 except rep penalty of 4, rep range of 2048 (if applicable to your sub tier, if not use 1024), rep slope of 3.06 or approximate.
 * HIGHLY RECOMMENDED to set up a Cue Card entry to replace Author's note; 
@@ -75,3 +76,14 @@ For caveman entries themselves, the current technique I endorse is monolithic bl
 6. To avoid unprompted/unwanted furry, I recommend using hairstyle instead of hair (hair leads to fur and hairstyle tokenizes differently) and flesh instead of skin (leads to scales or fur depending on how the AI takes it). This is partly due to Sigurd v3's finetune so it must be worked around if you see it crop up in ways you don't want. Additionally, for this purpose use human-like, humanlike, Human-like, or Humanlike for non-human entities like say, an Asari from mass effect, or a Vulcan from Startrek, instead of humanoid or Humanoid, as those two also lead down furry/scaly lane.
 7. Addressing bleed between characters; One common problem currently is if one character has a trait, and another doesn't have that defined, sometimes it will bleed onto the character lacking that trait. One quick fix is simple defining that trait for that character, and with 2048 context you can withstand the bloat pretty easily.
 8. Testing VS. play. Testing leads to failure rate which can lead to thinking the entry doesn't work. If you're getting NO hits, this might be the case. Recommend testing that the AI can grasp the entry on a blank scenario with 1 rep penalty, no slope, and no range in a prompt like "You look at x, taking in their appearance" or similar, to see if the AI can put out a correct or mostly correct output you expect. If it works, it is probably suitable for play. Be wary of testing to failure - the AI is a probability machine, not an intelligence, it does sometimes decide on outputs we don't like just due to funky AI math on what should come next. It will fail sometimes - the key is does it get the entry the way we expect the majority of the time. If it does, it will likely play fine.
+
+## NAI Featherlite (Rinter)<a name="featherlite" />
+```
+[ Cheeps:♀avianPink feathers ]
+```
+* Rinter is already working on revising featherlite for NAI [here](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite); revision notes [here](https://github.com/RinterWaptor/NAI-research/wiki/Revisions); notes on experimental ideas [here](https://github.com/RinterWaptor/NAI-research/wiki/Feather-labs)
+> there's not much to say really. Replace bullet with [ ], and you don't need to worry about space removal between words and symbols. That's about it :smile:
+
+> one other change (mainly to prevent word mashing format leaking) would be to dial back the amount of wordmashing, since it's not really that important anymore.
+
+> the tl;dr of modern featherlite now-a-days is [ pointer topic filter: spectrumofattributes topic moreattributes ] with some wordmashing only between associated words....
