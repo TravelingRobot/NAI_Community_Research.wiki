@@ -36,7 +36,7 @@ So full prose or a condensed format? My take on it is that currently it seems li
 [Simple prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F) seems to work quite well in NAI (simple prose in this context = very short simple sentences). It is also well suited for beginners. A good starting point is to start with the topic word and try to not let the sentence run longer than 10 tokens. Then begin the next sentence either with the topic word of the entry or a signifier pronoun (he/she/it/his/her/its). This way the AI hopefully does not "forget" what you are talking about. Put `[  ]` around your entry. Put a space after the opening `[` and beore the closing `]` (so: `[ Mark words words. ]`).
 If you want to experiment with more condensed formats: Transitioning to [NAI caveman](#caveman) is quite easy from concise prose.
 
-## Monky's NAI Caveman<a name="caveman" />
+## NAI Caveman<a name="caveman" />
 ```
 [ Kizzy plant based extraterrestrial woman nicknamed 'Kiz' ]
 ```
@@ -77,7 +77,8 @@ For caveman entries themselves, the current technique I endorse is monolithic bl
 7. Addressing bleed between characters; One common problem currently is if one character has a trait, and another doesn't have that defined, sometimes it will bleed onto the character lacking that trait. One quick fix is simple defining that trait for that character, and with 2048 context you can withstand the bloat pretty easily.
 8. Testing VS. play. Testing leads to failure rate which can lead to thinking the entry doesn't work. If you're getting NO hits, this might be the case. Recommend testing that the AI can grasp the entry on a blank scenario with 1 rep penalty, no slope, and no range in a prompt like "You look at x, taking in their appearance" or similar, to see if the AI can put out a correct or mostly correct output you expect. If it works, it is probably suitable for play. Be wary of testing to failure - the AI is a probability machine, not an intelligence, it does sometimes decide on outputs we don't like just due to funky AI math on what should come next. It will fail sometimes - the key is does it get the entry the way we expect the majority of the time. If it does, it will likely play fine.
 
-## NAI Featherlite (Rinter)<a name="featherlite" />
+## NAI Featherlite <a name="featherlite" />
+(_Rinter_)
 ```
 [ Cheeps:♀avianPink feathers ]
 ```
@@ -89,3 +90,17 @@ For caveman entries themselves, the current technique I endorse is monolithic bl
 > the tl;dr of modern featherlite now-a-days is [ pointer topic filter: spectrumofattributes topic moreattributes ] with some wordmashing only between associated words....
 
 * Kalmarr also regularly uses and tests featherlite. His information and examples can be found [here](https://github.com/Kalmarr120/Kalmarr_NAI_Public/wiki/Format--and-Customization-Research#21-featherlite).
+
+# Tokensafe
+(_Pause_)
+
+> a format designed around minimal token use 
+```
+[Gordon James Devaux: male accountant/ brown hair/ stubble/ ponytail/ round glasses/ white shirt/ red tie/ black slacks/ black loafers/ civil shut-in/ Gordon's eyes glowing yellow color.]
+```
+```
+[ Clint: male/ late twenties/ dense/ butt of Nyuu's jokes/ loyal/ brave/ claims to be knight/ unofficial knight/ skilled/ favorite weapon is steel sword/ Clint's best friend and companion is Nyuu. ]
+```
+```
+[ Karen: character archetype/ typically blonde/ general inconvenience/ behavior example: sues council because stop sign blocks her view, refuses to wear face mask during pandemic, complains Karen's favorite parking space replaced with wheelchair ramp/ Karen is a character archetype. ]
+```
