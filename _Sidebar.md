@@ -11,7 +11,7 @@
 # Findings for Sigurd v3
 Lorebook\
 &nbsp;&nbsp;&nbsp;&nbsp;[Lorebook Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lorebook-Formats-for-v3)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Various Lorebook Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Various Tricks & Caveats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Various-Lorebook-tricks-&-Caveats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Symbols, Punctuation & Capitalization](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Symbols,-Punctuation-&-Capitalization)
 
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Notes-for-v3)\
