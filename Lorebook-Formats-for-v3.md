@@ -6,9 +6,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Full Prose](#full-prose)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Simple Prose](#simple-prose)\
 &nbsp;&nbsp;&nbsp;&nbsp;[NAI Caveman](#caveman)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
 &nbsp;&nbsp;&nbsp;&nbsp;[NAI Featherlite](#featherlite)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Revised "no more JSON format"](#Tokensafe)
+&nbsp;&nbsp;&nbsp;&nbsp;[Tokensafe](#Tokensafe)
+&nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
 
 # For new users (the tl;dr)<a name="the-tl-dr" />
 For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [concise prose](#concise-prose), or [full prose](#full-prose) depending on what feels more natural to you.
@@ -116,3 +116,17 @@ For caveman entries themselves, the current technique I endorse is monolithic bl
 ```
 [ Karen: character archetype/ typically blonde/ general inconvenience/ behavior example: sues council because stop sign blocks her view, refuses to wear face mask during pandemic, complains Karen's favorite parking space replaced with wheelchair ramp/ Karen is a character archetype. ]
 ```
+
+## Cat\<nip\> (tested by rando, Cass)<a name="catnip" />
+```
+[ Jurģis description: < full name≡ Jurģis Ozols>/< age≡ 40>/< male>.
+    Jurģis wearing: < blue citizen's jumpsuit& brown shoes>.
+    Jurģis appearance: < hair≡ short& straight& brown>/< eyes≡ green>/< skin≡ somewhat pale>.
+    Jurģis situation: < fought in French Foreign Legion during Seven Hour War>.
+    Jurģis traits: < skills≡ combat& field medicine>.
+    Jurģis mental: < frustrated& nervous>.]
+```
+Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip--SFW-guide-by-Covalent-and-Curious-Nekomimi), [NSFW Doc (AID)](https://docs.google.com/document/d/1SCi91qXdAKvHEEmFqTQnEpn1JX02fA6vRd7v2SCdmbs)
+* Still seems to still work fine in NAI
+* Writing the entry single line (seperate with ```.```) also seems to work okay
+* can get some rare leaks with & and <>, you might want to ban <>, just in case
