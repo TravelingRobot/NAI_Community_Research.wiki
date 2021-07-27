@@ -1,3 +1,15 @@
+# Table of Contents
+[For new users (the tl;dr)](#the-tl-dr)\
+[General Notes](#general-notes)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Which format is better?](#format-better)\
+[List of Lore Formats](#list-formats)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Full Prose](#full-prose)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Simple Prose](#simple-prose)\
+&nbsp;&nbsp;&nbsp;&nbsp;[NAI Caveman](#caveman)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
+&nbsp;&nbsp;&nbsp;&nbsp;[NAI Featherlite](#featherlite)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Revised "no more JSON format"](#Tokensafe)
+
 # For new users (the tl;dr)<a name="the-tl-dr" />
 For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [concise prose](#concise-prose), or [full prose](#full-prose) depending on what feels more natural to you.
 
