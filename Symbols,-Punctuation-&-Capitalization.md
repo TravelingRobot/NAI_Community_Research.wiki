@@ -1,3 +1,9 @@
+# Encapsulation signs<a name="encapsulation" />
+* Using `[]` seems to work best.
+    * Leave a space after the `[`, and after the `]` (So: `[ Mark words words ]`).
+* Be mindful about using {}, you *might* get unwanted associations with programming languages (Valahraban)
+    > the wiki people say {} is closer to the topic of programming/pure data and I'm inclined to agree
+
 # Symbols & Typography
 (also see [corresponding section on the NAI wiki](https://naidb.miraheze.org/wiki/Experts%27_AI_Tips#Typography_Symbols))
 * `''` for binding words together (Shincore): Use '...'. `Asian/'Pacific Islander'` for an Asian Pacific Islander, `'fully automated'`, `'first name last name'`, etc.
