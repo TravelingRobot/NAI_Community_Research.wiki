@@ -87,3 +87,5 @@ For caveman entries themselves, the current technique I endorse is monolithic bl
 > one other change (mainly to prevent word mashing format leaking) would be to dial back the amount of wordmashing, since it's not really that important anymore.
 
 > the tl;dr of modern featherlite now-a-days is [ pointer topic filter: spectrumofattributes topic moreattributes ] with some wordmashing only between associated words....
+
+* Kalmarr also regularly uses and tests featherlite. His information and examples can be found [here](https://github.com/Kalmarr120/Kalmarr_NAI_Public/wiki/Format--and-Customization-Research#21-featherlite).
