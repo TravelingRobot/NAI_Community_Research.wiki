@@ -35,3 +35,43 @@ So full prose or a condensed format? My take on it is that currently it seems li
 ```
 [Simple prose](https://github.com/RinterWaptor/AID-research/wiki/Which-WI-format-is-for-me%3F) seems to work quite well in NAI (simple prose in this context = very short simple sentences). It is also well suited for beginners. A good starting point is to start with the topic word and try to not let the sentence run longer than 10 tokens. Then begin the next sentence either with the topic word of the entry or a signifier pronoun (he/she/it/his/her/its). This way the AI hopefully does not "forget" what you are talking about. Put `[  ]` around your entry. Put a space after the opening `[` and beore the closing `]` (so: `[ Mark words words. ]`).
 If you want to experiment with more condensed formats: Transitioning to [NAI caveman](#caveman) is quite easy from concise prose.
+
+## _Monky's_ NAI Caveman<a name="caveman" />
+```
+[ Kizzy plant based extraterrestrial woman nicknamed 'Kiz' ]
+```
+
+* Default settings for v3 except rep penalty of 4, rep range of 2048 (if applicable to your sub tier, if not use 1024), rep slope of 3.06 or approximate.
+* HIGHLY RECOMMENDED to set up a Cue Card entry to replace Author's note; 
+```Cue Card entry contains the following (including newlines);
+
+***
+
+:[ Writing style: Descriptive and creative ];
+```
+* Open the advanced settings for this lorebook entry and set insertion order to -400 and insertion position at -3
+* Next, go to Options and block tokens *** and * * * (you can still insert these manually if you desire, they still function it just is less likely to occasionally try to generate them).
+* Notes: Initial run of the story may seem slightly spacey if you have a lot of LB's triggered, as rep pen will be strongest. Suggest a few paragraphs of story to start off with to give it something to build off of. Around 200 words/250 tokens seems fine in my testing.
+
+For caveman entries themselves, the current technique I endorse is monolithic blocks with lines set up similarly to oldschool Neanderthal in AID with some changes.
+1. Token length per line of 18 or less (INCLUDING the encapsulation in that count).
+2. Encapsulation of `[]` or `:[];` (both variants are single token, I feel `:[];` performs slightly better, but both are usable)
+3. Structure your blocks with the subject first, then the property of the subject being remarked upon, then details related to that property, ie:
+```
+[ Kizzy plant based extraterrestrial woman nicknamed 'Kiz' ]
+[ Kizzy species Zellan has orange eyes and blue skin ]
+[ Kizzy physiology human-like features attractive ]
+[ Kizzy hair Red style short Pixie-Cut ]
+[ Kizzy opaque flesh blue build slender short ]
+[ Kizzy eyes orange her face human-like ]
+[ Kizzy weight 100 pounds height 4'2" ]
+[ Kizzy roles qualified medic pilot engineer mechanic ]
+[ Kizzy behavior blunt and diction factual ]
+[ Kizzy wears V5 Sky Maidens jumpsuit ]
+[ Kizzy jumpsuit colored Silver and Grey with medic insignia ]
+```
+4. Use capitalized words for attributes that are not coming through clearly, like colors often need to be capitalized so the repetition penalty doesn't wholesale substitute another color in there. This frees up the non-capitalized form of the word to be repeated by the AI which will be what it wants to use most of the time anyways. One exception, don't put capitalized words next to the subject (ie; the name) or it may assume it is their last name. Similarly, hairstyles also seem to benefit from capitalization, among other things. If it isn't hitting - try capitalizing it and see if it works.
+5. Leave settings for your general LB entries as default unless you want to experiment or know what you're doing, with the above settings this appears to work fine in Sigurd v3. If you wish, increase the amount of context reserved to 1538 tokens (or half that for 1024 users).
+6. To avoid unprompted/unwanted furry, I recommend using hairstyle instead of hair (hair leads to fur and hairstyle tokenizes differently) and flesh instead of skin (leads to scales or fur depending on how the AI takes it). This is partly due to Sigurd v3's finetune so it must be worked around if you see it crop up in ways you don't want. Additionally, for this purpose use human-like, humanlike, Human-like, or Humanlike for non-human entities like say, an Asari from mass effect, or a Vulcan from Startrek, instead of humanoid or Humanoid, as those two also lead down furry/scaly lane.
+7. Addressing bleed between characters; One common problem currently is if one character has a trait, and another doesn't have that defined, sometimes it will bleed onto the character lacking that trait. One quick fix is simple defining that trait for that character, and with 2048 context you can withstand the bloat pretty easily.
+8. Testing VS. play. Testing leads to failure rate which can lead to thinking the entry doesn't work. If you're getting NO hits, this might be the case. Recommend testing that the AI can grasp the entry on a blank scenario with 1 rep penalty, no slope, and no range in a prompt like "You look at x, taking in their appearance" or similar, to see if the AI can put out a correct or mostly correct output you expect. If it works, it is probably suitable for play. Be wary of testing to failure - the AI is a probability machine, not an intelligence, it does sometimes decide on outputs we don't like just due to funky AI math on what should come next. It will fail sometimes - the key is does it get the entry the way we expect the majority of the time. If it does, it will likely play fine.
