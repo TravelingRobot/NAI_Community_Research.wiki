@@ -1,5 +1,20 @@
 //PLEASE NOTE: This document will have minimal organization. It is meant to be a place for me to literally dump and bunch of stuff for later editing and cleanup.
 
+[ Describe now: text ]
+
+[ Describe (conversation, scene, action) now: text ]
+
+periods helpful?
+
+Testing for accuracy of MC characteristics and description. [ My name: Shin Core; Male Human; My Hair: Short Length/ Combed Back Style/ Silver Color ]
+
+NSFW settings. Kalmarr or new topk hybrid. 2.5 rand, 3 reppen, 30 topk, reppenrange 512, reppenslope 3.06. Not as descriptive as I would like, but good coherency and consistency.
+
+Recap, summary, review, synopsis. how can we force a periodic summary of story to cut/past into memory?
+
+
+
+
 GENERAL SETTINGS:
 
 AUTHORS NOTE:
