@@ -14,6 +14,8 @@ NSFW settings. Kalmarr or new topk hybrid. 2.5 rand, 3 reppen, 30 topk, reppenra
 
 Recap, summary, review, synopsis. how can we force a periodic summary of story to cut/past into memory?
 
+The Story so far:, Generate recap?
+
 
 
 
