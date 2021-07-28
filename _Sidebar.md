@@ -27,7 +27,7 @@ Methods for the Prompt\
 [Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
 ### ShinCore Research (Sigurd V3)
 Current Research Topics
-[Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
+[Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SHINCORE-RAW-INFO-DUMP)
 # Other
 [Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)\
