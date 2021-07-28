@@ -1,4 +1,7 @@
 //PLEASE NOTE: This document will have minimal organization. It is meant to be a place for me to literally dump and bunch of stuff for later editing and cleanup.
+***
+
+new catagory? Plot element: similar to tags?
 
 [ Describe now: text ]
 
