@@ -24,10 +24,10 @@ Methods for the Prompt\
 &nbsp;&nbsp;&nbsp;&nbsp;[Scene Separation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Separating-Scenes)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)
 
-[Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
-
 [Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
-
+### ShinCore Research (Sigurd V3)
+Current Research Topics
+[Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SigurdV3%20findings)
 # Other
 [Tools](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Tools)\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)\
