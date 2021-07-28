@@ -4,6 +4,8 @@
 
 [ Describe (conversation, scene, action) now: text ]
 
+[ Describe now: text; Style ]
+
 periods helpful?
 
 Testing for accuracy of MC characteristics and description. [ My name: Shin Core; Male Human; My Hair: Short Length/ Combed Back Style/ Silver Color ]
