@@ -11,7 +11,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
 
 # For new users (the tl;dr)<a name="the-tl-dr" />
-For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [concise prose](#concise-prose), or [full prose](#full-prose) depending on what feels more natural to you.
+For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [simple prose](#simple-prose), or [full prose](#full-prose) depending on what feels more natural to you.
 
 ## Can I just import my old AID world info in zaltys/catnip/featherlite, etc.?
 In short: Yes, it just will not be the ideal for NAI.
