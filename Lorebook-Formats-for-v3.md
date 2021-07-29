@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[NAI Featherlite](#featherlite)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Tokensafe](#Tokensafe)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
-&nbsp;&nbsp;&nbsp;&nbsp;[JSON-Style & Dict-Style](#json-dict)\
+&nbsp;&nbsp;&nbsp;&nbsp;[JSON-Style & Dict-Style](#json-dict)
 
 # For new users (the tl;dr)<a name="the-tl-dr" />
 For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [simple prose](#simple-prose), or [full prose](#full-prose) depending on what feels more natural to you.
