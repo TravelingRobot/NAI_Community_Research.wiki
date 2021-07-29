@@ -84,7 +84,7 @@ Example:
 * `poetic` (OccultSage)
 * `mythological` seems to combine nicely with `Genre: mythological` if you want a text written like ancient mythology (djhato)
 * `mysterious` on its own this mostly seems to pull standard fantasy/magic themes, but in combination with other keywords this can lead to a more brooding tone. Combining this with `Genre: religious` can give you descriptions of ominous religious rituals for example. (djhato, TravelingRobot)
-* `detailed` what it says on the tin. Sigurd will come up with additional details about characters in the story (not sure if for things as well?) (various)
+* `high detail` what it says on the tin. Sigurd will give you more elaborate descriptions. (various)
 * `clinical` (Potato)
 * `dark` also works in `tone`, unclear which achieves better results. Tends towards demon story in initial testing, but this might be heavily influenced by the type of context (various)
 * `play, stage directions` Can give you output in the format of a play. Probably best to use these two in combination. In initial testing `play` alone was too weak and `stage directions` produces text with *only stage directions and nothing else*. (oliacym, TravelingRobot)
