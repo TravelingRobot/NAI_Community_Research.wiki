@@ -7,7 +7,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Simple Prose](#simple-prose)\
 &nbsp;&nbsp;&nbsp;&nbsp;[NAI Caveman](#caveman)\
 &nbsp;&nbsp;&nbsp;&nbsp;[NAI Featherlite](#featherlite)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Tokensafe](#Tokensafe)
+&nbsp;&nbsp;&nbsp;&nbsp;[Tokensafe](#Tokensafe)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Cat\<nip\>](#catnip)\
 
 # For new users (the tl;dr)<a name="the-tl-dr" />
@@ -130,3 +130,12 @@ Catnip [SFW-Doc (AID)](https://github.com/thaalesalves/aid-scripts/wiki/CAT-nip-
 * Still seems to still work fine in NAI
 * Writing the entry single line (seperate with ```.```) also seems to work okay
 * can get some rare leaks with & and <>, you might want to ban <>, just in case
+
+## Special Use Cases: JSON-Style and Python Dict-Style
+The following formats are no longer generally recommended, as they seem to have some weaknesses. However, these have been reported to work for specific use cases. So for certain things these might turn out to still be useful.
+
+### JSON-Style
+...
+
+### Python Dict-Style
+...
