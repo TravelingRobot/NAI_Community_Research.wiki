@@ -64,6 +64,7 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `My Little Pony` (Cass, TravelingRobot)
 * `South Park` (Cass, TravelingRobot)
 * `The Simpsons` (Cass, TravelingRobot)
+* `SCP Foundation` works especially well if you want to do SCP-style classified reports. Sigurd will even occasionally black out parts of the text... (TravelingRobot)
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot, Cass)
 
 ## `Location`
@@ -90,6 +91,7 @@ Example:
 * `playwriting` seems more focussed on writing *about* plays? Although this probably could work for plays it looks to be weaker than the keywords above (Cass, TravelingRobot)
 * `epic` seems to work slightly better in `style` than in `tone` (Basileus, TravelingRobot)
 * `explanatory` (Cass)
+* `classified report` for generating classified action reports, files from secret services etc. (TravelingRobot)
 
 ## `tone`
 * `gritty` seems good for harsh low-life stories (various)
