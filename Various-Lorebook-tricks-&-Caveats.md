@@ -21,4 +21,5 @@
     > after doing some more tests, the issue that i was having previously with NAI switching my last name for my first seems to be associated with having a japanese/asian name. [...] switching to a western name or a non asian name fixed the inconsistent output. interesting that the association of the ethnicity of a name will cause NAI to make assumptions and change accordingly.
 * Word substitution for accents (rando). See rando's [2nd JSON example of Lucy](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lore-Formats#lucy2) to see an example of word substitution
 * The AI has trouble with lists: It will often be unable to pull things randomly from lists and usually prefer the first entries (various)
-    * using `or` as a saperator (instead of `,`, `&` etc.) seems to get the best results so far. Example: `[ Names: Sophia or Anastasia or Wendy or Julia or Penny ]` _(OccultSage)_
+    * using `or` as a saperator (instead of `,`, `&` etc.) seems to get the best results so far. _(OccultSage)_
+        * Example: `[ Names: Sophia or Anastasia or Wendy or Julia or Penny ]`
