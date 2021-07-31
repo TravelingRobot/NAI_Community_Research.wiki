@@ -92,6 +92,7 @@ Example:
 * `epic` seems to work slightly better in `style` than in `tone` (Basileus, TravelingRobot)
 * `explanatory` (Cass)
 * `classified report` for generating classified action reports, files from secret services etc. (TravelingRobot)
+* `depressing` (Potato)
 
 ## `tone`
 * `gritty` seems good for harsh low-life stories (various)
