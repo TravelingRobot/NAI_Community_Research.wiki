@@ -14,9 +14,12 @@
 * `William Wordsworth` (Cass)
 * `Roald Dahl` (Cass)
 * `Stephenie Meyer` (Cass)
+
 # Children Book Authors
 * `Dr. Seuss` (Cass)
 * `A. A. Milne` (Cass)
+* `Frank L. Baum` (TravelingRobot)
+
 # Crime / Murder Mystery
 * `Agatha Christie` seems great for murder mysteries (Cass, TravellingRobot)
 * `Arthur Conan Doyle` quite strong in initial testing. Siggy knows the recurring support characters (like Lestrade) and clearly tries to imitate the writing style (TravelingRobot)
