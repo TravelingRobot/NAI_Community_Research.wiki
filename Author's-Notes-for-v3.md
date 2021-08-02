@@ -50,6 +50,7 @@ Note that it is unclear if all of the big three should be included empty or not 
 * `Jaws` (Cass)
 * `IT` (Cass)
 * `Artemis Fowl` works slightly better in `Title` than in `Setting`. Confirmed with recursive testing. (Cass, TravelingRobot)
+* `Wizard of Oz` works just as well in `Setting`. Confirmed with recursive testing. (Cass, TravelingRobot)
 
 ## `Setting`
 Originally used to tag franchises, but seems to also work with movie titles or countries:
@@ -66,6 +67,7 @@ Originally used to tag franchises, but seems to also work with movie titles or c
 * `The Simpsons` (Cass, TravelingRobot)
 * `SCP Foundation` works especially well if you want to do SCP-style classified reports. Sigurd will even occasionally black out parts of the text... (TravelingRobot)
 * various countries like `France`, `Japan` etc. Initial testing suggests `setting` might work slightly better than using the attribute `Location` for this, but needs more testing. (TravelingRobot, Cass)
+* `Wizard of Oz` works just as well in `Title`. Confirmed with recursive testing. (Cass, TravelingRobot)
 
 ## `Location`
 Many of the keywords listed here also seem to work fine in `Setting`. Right now it is unclear which one performs better for locatons or general environments. For now these keywords are listed here, until further testing can be conducted on 'Location' versus 'Setting' (Cass,  TravelingRobot)
