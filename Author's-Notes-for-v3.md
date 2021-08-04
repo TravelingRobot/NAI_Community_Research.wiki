@@ -95,6 +95,7 @@ Example:
 * `explanatory` (Cass)
 * `classified report` for generating classified action reports, files from secret services etc. (TravelingRobot)
 * `depressing` (Potato)
+* `jaded` seems like it can go into a depressing tone, but can also get you "seen it all" cynical characters - might depend on the context it is used in (Potatao, Cass, TravelingRobot)
 
 ## `tone`
 * `gritty` seems good for harsh low-life stories (various)
