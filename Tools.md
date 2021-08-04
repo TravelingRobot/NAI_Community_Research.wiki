@@ -9,8 +9,9 @@
 ## nrt JSON Builder & Launcher
 A companion tool to `nrt`. It features a GUI to more easily build your input JSONs and can take care of starting up `nrt` for you. More importantly, it enables you do use `nrt` for [mass recursive testing](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology#recursive-testing). Read more about the tool and download it [here](https://github.com/MWiechmann/nrt_json_builder).
 
-# FinetuneReFormatter
-A tool by *Gnurro*: This is the formatting tool that was used to clean training text data for the fine-tune. Very useful if you want to create your own modules. Read more about the tool and download it [here](https://github.com/Gnurro/FinetuneReFormatter).
+# Formatting txt files
+These tools can be used to clean text data for your own modules. In general it is recommended to make a backup before applying any automatic cleaning tool. Occasionally they can lead to unintended changes to your files.
+The UKB has an [excellent list](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules#Recommended_Dataset_Tools) of these as part of an excellent guide for custom module training.
 
 # NovelAPI
 An C# API for NovelAI by *Draco18s*. Based on work from `nrt`. Gives you an easy to use API that sends your string and generation setting to NAI and receives the output. Could be used to write your own NAI apps, testing tools, etc. Read more about the tool and download it [here](https://github.com/Draco18s/NovelAPI).
