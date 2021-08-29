@@ -17,9 +17,11 @@
 For now, it looks like you will not be doing much wrong no matter the format you use. For beginners I would recommend you write your entries in [concise prose](#concise-prose), or [full prose](#full-prose) depending on what feels more natural to you.
 
 ## Can I just import my old AID world info in zaltys/catnip/featherlite, etc.?
-In short: Yes, it just will not be the ideal for NAI.
+In short: Yes, it just will not be the ideal for NAI. The exception seems to be zaltys - you'll be better off converting it to something else.
 
 Slightly longer answer (careful - mostly just my own opinion): In general most formats seem to work okayish, but will not be ideal for NAI. NAI's model are likely to have their own strength and weaknesses, and formats that played to dragon's strength might not play to Calliope's/Sigurd's strength. (Dragon: much bigger base model so better at "understanding" implied semantic relations, tight token/character limit so formats should use as little characters as possible; versus NAI models: need things to be spelled out more explicity, but no need to be super stingy with your characters)
+
+Zaltys deserves a special note as we have seen heavy bleeding with zaltys, something that usually isn't a big problem with Sigurd. So it is strongly advised to not use zaltys. The same goes for abbreviated category words like APPE, MIND etc. These probably don't do help Sigurd much in "understanding" the entry, but lead to bleeding 
 
 # General notes on Lore Formats<a name="general-notes" />
 A word of caution by zaltys:
