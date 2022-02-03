@@ -1,9 +1,22 @@
-In here [we](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Contributors) try our best to pull together the key findings from people's research efforts in #community-research in the NAI discord.
+Welcome to TR's NAI Research Wiki!
 
-For the most part this was done by working through the chat log, skimming the messages from the date of open beata (14/06), trying to summarize what look like the key findings. Expect a ton of spelling mistakes and lots of stuff missing (there just is too much, this has to be done by skimming through the chat logs). Most things you'll find on this wiki will be *very* preliminary - use at your own risk!
+Here you will find mainly two things:
+- A record of my own findings and thoughts on research methodology from tinkering with Novel AI
+- An archive of community research findings from the #community-reserach channel in the NAI discord for the period of 14/06/2021 to 04/07/2021.
 
-Hopefully this will assist people in their research efforts and provide something for people that like to use some experimental ideas until they are more definitely confirmed through testing.
+# "I am new to Novel AI and just found this page"
+I do not have much to offer you at the moment, sorry. Most things in this wiki are outdated. This wiki will be mostly of use for community researcher.
 
-**To be clear: This is not meant to be a replacement for the [NAI Wiki](https://naidb.miraheze.org/wiki/Main_Page) (nor could it be)!** This is a supposed to be a log of the frenzy of early research activity on the NAI discord after NAI entered open beta. If you are looking for advice on using NAI with methods that are *known and confirmed* to work use the NAI wiki!
+If you are looking for advice on using NAI with methods that are *known and confirmed* to work use the [NAI Knowledge Base](https://naidb.miraheze.org/wiki/Main_Page)!
 
-**NOTE: Findings and observations for _Sigurd v2_ do not necessarily carry over to __Sigurd v3__.** Many of the findings from v2 *should* still hold true for Sigurd v3, but we do not know for sure. Use findings from v2 at your own risk in v3 (and if you do - let us know in #community-research how that worked out for you ;-).
+# Log of TR's research findings
+Nothing here yet for current models. I am still cleaning up this wiki, and then will see what kind of research I find interesting. I currently do have not a lot of time to commit to Novel AI experiments, so expect things to go _slow_ here.
+
+In the meantime, there are some old sections that should still be relevant for newer NAI models. Feel free to poke around my list of [Novel AI tools](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Tools), as well as have a look at my [notes on research methodology](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Research-Methodology).
+
+# Archive of NAI community research findings (14/06/2021 to 04/07/2021)
+During the early days of NovelAI, I tried to pull together the key findings from people's research efforts in #community-research in the NAI discord.
+
+For the most part this was done by working through the chat log, skimming the messages from the date of open beta (14/06), trying to summarize what look like the key findings. These findings concern mostly Sigurd v2 and Sigurd v3, so it is unclear how valid those are for newer NAI models. **Findings and observations for older NAI models do not necessarily carry over to newer ones.** Also, these observations are not to be taken as gospel - confirming other people's observations from using NAI is hard and time-consuming! So treat most things in the archives as *very* preliminary findings! In the few cases, where more extensive testing was done, and anecdotal observations held up, it is noted.
+
+I think the most useful use of this archive should be to serve as inspiration for your own experimentation with newer models. Some stuff in there might work for all models, some of it might not, some of it might have been in mistake and was never true for any model. Either way, hopefully by trying things out with the newer models, we can all learn a bit more.
