@@ -1,3 +1,7 @@
+**Some stuff in here is outdated.**
+
+I will update this page soon(tm). Until then, keep in mind that this page was last updated in July 2021! For many things better tooling is available now (like the probability viewer), which makes some things in here obsolete (or at least unnecessarily complicated).
+
 # Recommendation on Testing: Use `nrt`!
 For most testing methods described below you can *drastically* reduce the time required for producing the outputs by using [OccultSage's `nrt`](https://github.com/wbrown/novelai-research-tool). If you are not comfortable with manually editing JSON-files or using the command line you can use the [`nrt JSON Builder & Launcher`](https://github.com/MWiechmann/nrt_json_builder) to do these things for you.
 
