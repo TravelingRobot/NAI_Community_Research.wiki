@@ -15,7 +15,7 @@ Nothing here yet for current models. I am still cleaning up this wiki, and then 
 In the meantime, there are some old sections that should still be relevant for newer NAI models. Feel free to poke around my list of [Novel AI tools](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Tools), as well as have a look at my [notes on research methodology](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Research-Methodology).
 
 # Archive of NAI community research findings (14/06/2021 to 04/07/2021)
-During the early days of NovelAI, I tried to pull together the key findings from people's research efforts in #community-research in the NAI discord.
+During the early days of NovelAI, [me and others](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Contributors) tried to pull together the key findings from people's research efforts in #community-research in the NAI discord.
 
 For the most part this was done by working through the chat log, skimming the messages from the date of open beta (14/06), trying to summarize what look like the key findings. These findings concern mostly Sigurd v2 and Sigurd v3, so it is unclear how valid those are for newer NAI models. **Findings and observations for older NAI models do not necessarily carry over to newer ones.** Also, these observations are not to be taken as gospel - confirming other people's observations from using NAI is hard and time-consuming! So treat most things in the archives as *very* tentative findings! In the few cases, where more extensive testing was done, and anecdotal observations held up, it is noted.
 
