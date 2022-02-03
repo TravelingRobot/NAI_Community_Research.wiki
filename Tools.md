@@ -1,12 +1,14 @@
 # Tokenizer Tools
-[The Ermela  tool](https://ermela.net/gpt-3-encoder/) as well as the [OpenAI tokenizer tool](https://beta.openai.com/tokenizer?view=bpe) let's you see directly in the browser how things are tokenized.
+NovelAI's own [tokenizer tool](https://novelai.net/tokenizer)let's you see directly in the browser how things are tokenized. If you prefer, you could also use [The Ermela  tool](https://ermela.net/gpt-3-encoder/) or the [OpenAI tokenizer tool](https://beta.openai.com/tokenizer?view=bpe).
 
 (Tokens are how the AI processes the text. Read more about tokens [on the NAI wiki](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens); thanks to ShinCore for bringing the OpenAI tool to my attention!)
 
 # NovelAI Research Tool - `nrt`
 `nrt` was written by OccultSage and allows you to specify your testing parameters and then automatically generates a series of outputs for you. **Strongly** recommended for almost any type of sampling you want to do in NAI!. Read more about the tool and download it [here](https://github.com/wbrown/novelai-research-tool).
 
-## nrt JSON Builder & Launcher
+## nrt JSON Builder & Launcher (outdated)
+**Currently outdated - should still work, but does not support newer `nrt` features**
+
 A companion tool to `nrt`. It features a GUI to more easily build your input JSONs and can take care of starting up `nrt` for you. More importantly, it enables you do use `nrt` for [mass recursive testing](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology#recursive-testing). Read more about the tool and download it [here](https://github.com/MWiechmann/nrt_json_builder).
 
 # Formatting module training data
