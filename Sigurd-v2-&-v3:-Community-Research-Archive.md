@@ -34,3 +34,6 @@ Methods for the Prompt\
 [Current Research Topics](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SHINCORE-CURRENT-RESEARCH)
 
 [Raw info dump from Shincore](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SHINCORE-RAW-INFO-DUMP)
+
+# Contributors
+[Contributors](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Contributors)
