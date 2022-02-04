@@ -116,16 +116,6 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * All elements of the story were relevant to the plot.
 * There's nothing superfluous or unnecessary in this story.
 
-### Usage of Lore entries (Leave this for a separate study)
-* The description of the character in the first text matches with the character in the story.
-* The description of the character in the first text contradicts how the same character is later characterized in the story.
-* Traits of the character in the first text can be also be found when the character is described in the story.
-* The character described in the first text seems to have nothing in common with the character of the same name in the story.
-* The character described in the story seems to be based on the character in the first text.
-* The characters of the two texts are similar.
-* The personality and traits of the characters match in both texts.
-* The character described in the second text seems to be written without reading the first text. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
-
 ### Immersiveres (too high level - will probably not use)
 * While I was reading the narrative, I could easily picture the events in it taking place.
 * While reading the story I found myself thinking about other things.
@@ -139,6 +129,16 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * During the program, my mind was inside the world created by the story.
 * The story created a new world, and then that world suddenly disappeared when I finished reading the story.
 * At times during the story, the story world was closer to me than the real world.
+
+### Usage of Lore entries (Leave this for a separate study)
+* The description of the character in the first text matches with the character in the story.
+* The description of the character in the first text contradicts how the same character is later characterized in the story.
+* Traits of the character in the first text can be also be found when the character is described in the story.
+* The character described in the first text seems to have nothing in common with the character of the same name in the story.
+* The character described in the story seems to be based on the character in the first text.
+* The characters of the two texts are similar.
+* The personality and traits of the characters match in both texts.
+* The character described in the second text seems to be written without reading the first text. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 
 ### ~Emotionally Engaging (too high level and too specific - will not use)~
 * ~During the story, when a main character succeeded, I felt happy.~
