@@ -1,0 +1,35 @@
+# UKB
+[NAI Unofficial Knowledge Base (UKB)](https://naidb.miraheze.org/wiki/Main_Page)
+
+# Official Pages
+[Official Website](https://novelai.net/)\
+[Official Discord](https://discord.gg/novelai)\
+[Official Twitter](https://twitter.com/novelaiofficial)\
+[Official Reddit](https://www.reddit.com/r/NovelAi/)\
+[Official Twitch Channel](https://www.twitch.tv/novelai)\
+[Official Medium Blog](https://novelai.medium.com/)\
+[Official Patreon](https://patreon.com/novelai)\
+
+# FAQ & Guides
+[4Chan NAI FAQ](https://rentry.org/aids-FAQ#novelai)\
+[4Chan List of Writing Resources](https://rentry.org/Writing-Resources-and-Other-Things)\
+[4Chan: Story Parameters (Guide on A/N)](https://rentry.org/story-params)\
+[4Chan Modguide](https://rentry.org/modguide)
+
+# AI Content Sharing (Prompts, Modules, Generator Settings...)
+[AI Prompts](https://aiprompts.net/)
+## 4Chan collections
+Usually well maintained and very up-to-date, but very much NSFW. You have been warned.
+
+[The Rent-Free Module Repository](https://aidsrentfree.github.io/modules/)\
+[/aids/ Lorebook Repository](https://rentry.co/lorebooks)\
+[/aids/ Settings Repository](https://rentry.co/settings)\
+[/aids/ Phrase Bias Collection](https://rentry.org/biases)\
+[/aids/ Lorebook Repository](https://rentry.org/lorebooks)
+
+# Other Research Wikis 
+[Kalmarr's Wiki](https://github.com/Kalmarr120/Kalmarr_NAI_Public/wiki/Format--and-Customization-Research) (outdated - research up to Sigurd v3)\
+[Rinter's Featherlite Wiki](https://github.com/RinterWaptor/NAI-research/wiki/Featherlite) (outdated - last update 07 July 2021)
+
+# Tools
+See [Tools](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Tools)
