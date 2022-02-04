@@ -1,5 +1,4 @@
-# Recommendation on Testing: Use the Token Probability Viewer and/or `nrt`!
-## Token Probability Viewer
+# Token Probability Viewer
 See the NAI Knowledge Base for a [short explanation](https://naidb.miraheze.org/wiki/NovelAI_Features#Token_Probability_Viewer) of the Token Probability Viewer.
 
 The Probability Viewer allows you to see what the AI considers to be the most likely tokens
@@ -7,7 +6,7 @@ The Probability Viewer allows you to see what the AI considers to be the most li
 * Useful to test the existing "knowledge" of the AI on concepts, historical facts, etc.
 * Also useful as a base test to establish if context manipulations like lore book entries, memory, A/N, stage instructions etc. work as intended on the most likely tokens. Further, testing with different settings can then establish the reliability of the context manipulation.
 
-## NovelAI Research Tool 'nrt'
+# NovelAI Research Tool 'nrt'
 For testing methods that require sampling, you can *drastically* reduce the time required for producing the outputs by using [OccultSage's `nrt`](https://github.com/wbrown/novelai-research-tool).
 
 # Notes on Testing Lore Formats
