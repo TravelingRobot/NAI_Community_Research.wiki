@@ -8,7 +8,7 @@
 [Official Reddit](https://www.reddit.com/r/NovelAi/)\
 [Official Twitch Channel](https://www.twitch.tv/novelai)\
 [Official Medium Blog](https://novelai.medium.com/)\
-[Official Patreon](https://patreon.com/novelai)\
+[Official Patreon](https://patreon.com/novelai)
 
 # FAQ & Guides
 [4Chan NAI FAQ](https://rentry.org/aids-FAQ#novelai)\
