@@ -38,14 +38,14 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * ~The way things happen does not seem plausible.~
 
 ### Consistent Characterizations
-* Descriptions of characters in the story are consistent.
-* Characters in the story are described in a contradicting manner.
-* My understanding of the characters is unclear.
-* The way the characters are described is inconsistent.
-* The descriptions of characters in the story are plausible.
+* Descriptions of characters in the story were consistent.
+* Characters in the story were described in a contradicting manner.
+* My understanding of the characters in the story is unclear.
+* The way the characters were described was inconsistent.
+* The descriptions of characters in the story was plausible.
 * The behavior of characters in the story seemed completly random.
 * How characters in the story acted seemed inplausible.
-* It was easy to undestand the motivation of characters in the story
+* It was easy to undestand the motivation of the characters in the story.
 
 ### Creativity / "Interestingness"
 * The story felt dynamic. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
@@ -54,7 +54,7 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * The story was creative.
 * The plot of the story was imaginative.
 * It was surprising how things turned out in the story.
-* There are interesting twists and turns in the story.
+* There were interesting twists and turns in the story.
 * I was intrigued by the plot.
 * The setting of the story was original.
 * The story was unconventional.
