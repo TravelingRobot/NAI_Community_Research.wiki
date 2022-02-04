@@ -17,16 +17,16 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 ### Soundness / Story Cohesiveness
 * I had a hard time making sense of what was going on in the story. ([Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf))
 * I had a hard time recognizing the thread of the story. ([Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf))
-* The story appears to be a single plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
-* The plot of the story is plausible. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
-* This story’s events occur in a plausible order ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
+* The story appeared to be a single plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
+* The plot of the story was plausible. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
+* This story’s events occured in a plausible order ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 * The story felt like a coherent story. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 * The story felt like it contained a bunch of jumbled topics. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
-* The story stays on topic with a consistent plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
+* The story stayed on topic with a consistent plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 * The story felt like a series of disconnected sentences. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 * The story taken as a whole had a clearly indentifiable plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
-* The story has a clear theme.
-* The story lacks logic.
+* The story had a clear theme.
+* The story lacked logic.
 * ~The story had no identifiable plot. ([Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))~
 * ~This story’s sentences make sense given sentences before and after them. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))~
 * ~The events in the story made sense.~
