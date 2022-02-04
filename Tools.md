@@ -3,6 +3,11 @@ NovelAI's own [tokenizer tool](https://novelai.net/tokenizer)let's you see direc
 
 (Tokens are how the AI processes the text. Read more about tokens [on the NAI wiki](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens); thanks to ShinCore for bringing the OpenAI tool to my attention!)
 
+# Unofficial NovelAI APK For Android
+> This is a simple webview app to make it easier to use Novel AI on a Android phone.\
+> This should work for Android from version 4.4.4.
+[Link](https://github.com/AmazingGabriel16/novelai)
+
 # NovelAI Research Tool - `nrt`
 `nrt` was written by OccultSage and allows you to specify your testing parameters and then automatically generates a series of outputs for you. **Strongly** recommended for almost any type of sampling you want to do in NAI!. Read more about the tool and download it [here](https://github.com/wbrown/novelai-research-tool).
 
