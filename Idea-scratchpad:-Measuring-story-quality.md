@@ -48,32 +48,32 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * It was easy to undestand the motivation of characters in the story
 
 ### Creativity / "Interestingness"
-* The story was fun to read. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * The story felt dynamic. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
-* The story felt vivid. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * The story was boring. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
-* The story makes you want to keep reading. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * The plot development in the story was predictable.
-* What happens in the story doesn't match what I expected to happen.
-* The plot of the story was very creative.
+* The story was creative.
 * The plot of the story was imaginative.
-* The plot of the story was novel.
-* I was surprised by the plot of the story.
 * It was surprising how things turned out in the story.
 * There are interesting twists and turns in the story.
 * I was intrigued by the plot.
 * The setting of the story was original.
-* The plot of the story was unconventional.
-* The plot of the story was original.
+* The story was unconventional.
 * The plot was typical for this kind of story.
 * The story was innovative.
+* ~The plot of the story was novel.~
+* ~The plot of the story was original.~
+* ~What happens in the story doesn't match what I expected to happen.~
+* ~I was surprised by the plot of the story.~
 
 ### General Story quality
 (is likely to have too many cross-loadings, but are used often enough that is worth giving these a try)
 * This story is enjoyable. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * This story is of high quality. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* The story was fun to read. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
+* The story makes you want to keep reading. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * I liked this story.
 * I would like to read more stories like this one.
+* The story felt vivid. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 
 ### Repetitiveness / Plot getting stalled
 * The story was very repetitive.
