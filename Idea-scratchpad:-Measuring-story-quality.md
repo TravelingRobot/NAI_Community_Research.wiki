@@ -140,7 +140,7 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * The story created a new world, and then that world suddenly disappeared when I finished reading the story.
 * At times during the story, the story world was closer to me than the real world.
 
-### ~ Emotionally Engaging (too high level and too specific - will not use)~
+### ~Emotionally Engaging (too high level and too specific - will not use)~
 * ~During the story, when a main character succeeded, I felt happy.~
 * ~During the story, when a main character suffered in some way, I felt sad.~
 * ~I felt sorry for some of the characters in the story.~
