@@ -71,11 +71,14 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * This story is of high quality. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
 * The story was fun to read. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * The story makes you want to keep reading. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
+* The story felt vivid. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * I liked this story.
 * I would like to read more stories like this one.
-* The story felt vivid. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
+* The story was well-written.
 
 ### Repetitiveness / Plot getting stalled
+* This story avoids repetition. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* Many sentences in the story had frequently repeated words and phrases. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * The story was very repetitive.
 * In the story, the same things happened again and again.
 * The writing seemed to use the same words over and over.
@@ -86,23 +89,21 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * Characters repeated what other characters had said to them.
 * Particular words were used too often in the story.
 * There were similar events that occurred repeatedly in the story.
-* This story avoids repetition. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
-* Many sentences in the story had frequently repeated words and phrases. (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 
 ### Style
+* This story uses interesting language. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
+* The story had sentences that were unreadable (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
 * The text contains a broad vocabulary.
 * The story used complex vocabulary.
 * The wording of this text is very precise.
 * The text is easy to understand.
-* The language used to write the story was appropriate and effective.
 * The writing style is too complicated to be understood easily.
 * The story contained a great deal of detail.
 * The writing style of the story was very good.
 * The writing style was entertaining.
 * The author's choice of words was elegant
-* This story uses interesting language. ([Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf))
-* The story had no obvious grammatical mistakes (**Note to self:** Clean incomplete final sentences before deploying)
-* The story had sentences that were unreadable (inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf))
+* The story had no obvious grammatical mistakes.
+* ~The language used to write the story was appropriate and effective.~
 
 ### Tonal Pacing
 * The story moved at a fast pace.
@@ -115,7 +116,7 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * All elements of the story were relevant to the plot.
 * There's nothing superfluous or unnecessary in this story.
 
-### Usage of Lore entries (I would probably leave this for a separate study, but I need to look through the current test set first)
+### Usage of Lore entries (Leave this for a separate study)
 * The description of the character in the first text matches with the character in the story.
 * The description of the character in the first text contradicts how the same character is later characterized in the story.
 * Traits of the character in the first text can be also be found when the character is described in the story.
@@ -139,12 +140,12 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * The story created a new world, and then that world suddenly disappeared when I finished reading the story.
 * At times during the story, the story world was closer to me than the real world.
 
-### Emotionally Engaging (too high level - will probably not use)
-* During the story, when a main character succeeded, I felt happy.
-* During the story, when a main character suffered in some way, I felt sad.
-* I felt sorry for some of the characters in the story.
-* The story affected me emotionally.
-* The narrative affected me emotionally.
+### ~ Emotionally Engaging (too high level and too specific - will not use)~
+* ~During the story, when a main character succeeded, I felt happy.~
+* ~During the story, when a main character suffered in some way, I felt sad.~
+* ~I felt sorry for some of the characters in the story.~
+* ~The story affected me emotionally.~
+* ~The narrative affected me emotionally.~
 
 # Various established scales
 ## [Transport Narrative Questionnaire](https://www.midss.org/sites/default/files/transport_narrative_questionnaire.pdf)
