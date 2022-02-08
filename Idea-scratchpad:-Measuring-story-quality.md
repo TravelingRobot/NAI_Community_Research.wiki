@@ -116,7 +116,7 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * All elements of the story were relevant to the plot.
 * There's nothing superfluous or unnecessary in this story.
 
-### Immersiveres (too high level - will probably not use)
+### Immersiveres
 * While I was reading the narrative, I could easily picture the events in it taking place.
 * While reading the story I found myself thinking about other things.
 * While I was reading the narrative, activity going on in the room around me was on my mind.
