@@ -193,7 +193,7 @@ The tl;dr is AI researcher are extremply intelligent people and their papers mak
 
 Slightly longer version: Here is the thing - measuring a complex concept like "story fluency" or "coherence" with a single question is terrible. If you are _really_ interested in why see: https://link.springer.com/article/10.1007/s11747-011-0300-3
 
-But in a nutshell: The mesaures commonly used for rating stories by humans suck. They are garbage and we can do better.
+But in a nutshell: The mesaures commonly used for rating stories by humans are not great. Even if they happen to ask well-written questions (some are not though), results will still be unreliable and have low predictability. That is just the fate of using scales with only one item. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean is very questionable). The fact that none of the commonly used items did not go through any preliminary testing to see if they work well, probably makes the whole issue even worse. 
 Furtermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence and whatever, does _not_ mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise you think you are measuring one thing, but you are really just measuring a bunch of nonsense. I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
 
 **So what will you do with this data?**
