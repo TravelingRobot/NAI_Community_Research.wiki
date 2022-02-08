@@ -192,6 +192,7 @@ If we had a good, well-constructed measure for this thing we could run _actual s
 The tl;dr is AI researcher are extremply intelligent people and their papers make my head hurt for me being dumber than they are. However, they are not psychometricians and so their way of rating story quality sucks big time. These measures will not help us get better ~~smut~~ stories. Getting usable data from human raters require you to understand how they approach stories, and build your scale based on real data. 
 
 Slightly longer version: Here is the thing - measuring a complex concept like "story fluency" or "coherence" with a single question is terrible. If you are _really_ interested in why see: https://link.springer.com/article/10.1007/s11747-011-0300-3
+
 But in a nutshell: The mesaures commonly used for rating stories by humans suck. They are garbage and we can do better.
 Furtermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence and whatever, does _not_ mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise you think you are measuring one thing, but you are really just measuring a bunch of nonsense. I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
 
