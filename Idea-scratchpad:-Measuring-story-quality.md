@@ -189,7 +189,7 @@ If we had a good, well-constructed measure for this thing we could run _actual s
 
 **"But AI researchers already use human ratings for these things"**
 
-The tl;dr is AI researcher are extremply intelligent people and their papers make my head hurt for me being dumber than they are. However, they are not psychometricians and so their way of rating story quality sucks big time. These measures will not help us get better ~~smut~~ stories. Getting usable data from human raters require you to understand how they approach stories, and build your scale based on real data. 
+The tl;dr is AI researcher are extremply intelligent people and their papers make my head hurt for me being dumber than they are. However, they are not psychometricians and so their way of rating story quality sucks big time. These measures will not help us get better ~~smut~~ stories. Getting usable data from human raters require you to understand how they approach stories, and building your scale based on real data. 
 
 Slightly longer version: Here is the thing - measuring a complex concept like "story fluency" or "coherence" with a single question is terrible. If you are _really_ interested in why see: https://link.springer.com/article/10.1007/s11747-011-0300-3
 
