@@ -21,8 +21,20 @@ These tools can be used to clean text data for your own modules. In general it i
 
 The UKB has an [excellent list](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules#Recommended_Dataset_Tools) of these as part of an [excellent guide](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules) for custom module training.
 
-# NovelAPI
-An C# API for NovelAI by *Draco18s*. Based on work from `nrt`. Gives you an easy to use API that sends your string and generation setting to NAI and receives the output. Could be used to write your own NAI apps, testing tools, etc. Read more about the tool and download it [here](https://github.com/Draco18s/NovelAPI).
+# APIs
+## novelai-api
+> Python API for the NovelAI REST API
+>
+> The module is intended to be used by developers as a help for using NovelAI's REST API.
+
+[Link](https://github.com/arthus-leroy/novelai-api)
+
+## NovelAPI
+> An C# API for NovelAI. Based on work from wbrown's NovelAI Research Tool.
+>
+> Built against .Net Framework 4.6.1 Requires Konscious's Argon2 (v1.2.0 known good) and RestSharp (v106.12.0.0 known good) available via NuGet.
+
+[Link](https://github.com/Draco18s/NovelAPI).
 
 # Taleir regex helper
 * Taleir wrote a tool to help producing regex keys
