@@ -1,3 +1,8 @@
+Welcome to TR's NAI Research Wiki!
+
+Here you will find mainly two things:
+- A record of my own findings and thoughts on research methodology from tinkering with Novel AI
+- An archive of community research findings from the #community-reserach channel in the NAI discord for the period of 14/06/2021 to 04/07/2021.
 
 ***
 
@@ -10,12 +15,6 @@ And I need _your_ help!
 Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies-(YOU-can-help!)).
 
 ***
-
-Welcome to TR's NAI Research Wiki!
-
-Here you will find mainly two things:
-- A record of my own findings and thoughts on research methodology from tinkering with Novel AI
-- An archive of community research findings from the #community-reserach channel in the NAI discord for the period of 14/06/2021 to 04/07/2021.
 
 # "I am new to Novel AI and just found this page"
 I do not have much to offer you at the moment, sorry. Most things in this wiki are outdated. This wiki will be mostly of use for community researcher.
