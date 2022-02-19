@@ -1,4 +1,4 @@
-**Progress of [current study](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies-(YOU-can-help!)):** &nbsp; ![Current Study](https://progress-bar.dev/16/?&width=200)\
+**Progress of [current study](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies-(YOU-can-help!)):** &nbsp; ![Current Study](https://progress-bar.dev/18/?&width=200)\
 _(last update: 19-Feb-2022 10:42 GMT+1)_
 
 You can help by [participating here](https://qtrial2018q2az1.az1.qualtrics.com/jfe/form/SV_dnC1AaiC7k4DJl4)! (15 Minute Survey)
