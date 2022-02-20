@@ -16,8 +16,9 @@
 [4Chan: Story Parameters (Guide on A/N)](https://rentry.org/story-params)\
 [4Chan Modguide](https://rentry.org/modguide)
 
-# AI Content Sharing (Prompts, Modules, Generator Settings...)
-[AI Prompts](https://aiprompts.net/)
+# AI Content Sharing (Scenarios, Modules, Generator Settings...)
+[SGreens (Sharing and finding all things NAI!)](https://sgreens.net/)
+[AI Prompts (Scenarios)](https://aiprompts.net/)
 ## 4Chan collections
 Usually well maintained and very up-to-date, but very much NSFW. You have been warned.
 
