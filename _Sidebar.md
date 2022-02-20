@@ -1,7 +1,7 @@
 [Introduction](https://github.com/TravellingRobot/NAI_Community_Research/wiki)
 
 # NAI Research
-[Ongoing Research - YOU can help!](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies-(YOU-can-help!))\
+**[Ongoing Research - YOU can help!](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies-(YOU-can-help!))**\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)
 
 # The Archive
