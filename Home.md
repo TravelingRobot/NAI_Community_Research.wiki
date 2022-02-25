@@ -12,7 +12,7 @@ I am currently running a study about human ratings of NAI-generated stories.
 
 **And I need _your_ help!**
 
-Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies-(YOU-can-help!)).
+Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies---YOU-can-help!).
 
 ***
 
