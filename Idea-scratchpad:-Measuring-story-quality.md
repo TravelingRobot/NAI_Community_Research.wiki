@@ -117,6 +117,8 @@ Following guidelines by [Hinkin (1998)](https://journals.sagepub.com/doi/10.1177
 * There's nothing superfluous or unnecessary in this story.
 
 ## Potentially for later studies
+* Might want to explore soundness/plausability as opposed to cohesiveness
+* Might want to explore not keeping characters apart
 
 ### Immersiveres
 * While I was reading the narrative, I could easily picture the events in it taking place.
