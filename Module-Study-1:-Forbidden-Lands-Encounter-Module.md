@@ -1,7 +1,7 @@
 _...or how far you can take measly 51 steps of training material and how I found out Euterpe has a thing for trolls..._
 # Method
 ## Training material
-Material from [Forbidden Lands](https://freeleaguepublishing.com/en/games/forbidden-lands/), a Swedish open world dark fantasy TTRPG. Trained on the 42 random encounter from the gamemaster's guide. See [here](link) for the actual module and details.
+Material from [Forbidden Lands](https://freeleaguepublishing.com/en/games/forbidden-lands/), a Swedish open world dark fantasy TTRPG. Trained on the 42 random encounter from the gamemaster's guide. See [here](https://story-explorer.ai/index.php?view=article&id=132:forbidden-lands-random-encounters&catid=16) for the actual module and details.
 In general, the training material consisted of short snippets of encounters with a fairly similar structure.
 
 ### Excerpt from training data
