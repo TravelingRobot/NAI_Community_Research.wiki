@@ -72,10 +72,12 @@ The scores per step amount were distributed like this:
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/rating_per_steps.png)
 
-So 125 Steps (245%) produced garbage, basically. However, output improves pretty quickly after that; 375 steps is already quite alright. Higher step amount seem to do somewhat better still.
+So 125 Steps (245%) produced garbage, basically. However, output improves pretty quickly after that; 375 steps is already quite alright. Higher step amount seem to do somewhat better still. So, first lesson: **For generator modules with little training data you might have to go quite bit beyond 100% to get acceptable results.**
 
 ### Model That Shit!
 I ran two statistical models to see what output we should expect based on the data we have:
-* The first model predicted the chance for poor or worse output based on step amount
-* Another model predicted the chance for good or better output based on step amount
-...
+* The **first model** predicted the **chance for poor or worse output** based on step amount
+* The **second model** predicted the **chance for good or better output** based on step amount
+
+## The TL;DR
+* For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
