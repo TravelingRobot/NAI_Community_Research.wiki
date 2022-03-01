@@ -104,6 +104,60 @@ Well, not so fast young padawan...
 ## All This Training and (Almost) no Data Makes Euterpe go Trololololololololololo
 The problem is, Euterpe has a troll fetish. No really!
 
+Here are 6 random retries on empty prompt, generated with the 2k module:
+
+<details>
+<summary>Click here to be trolled...</summary>
+
+```
+[ Category: Characters, Trolls ]
+[ Biome: Mountains ]
+DESCRIPTION: A group of trolls are walking along the path. They carry heavy bags on their backs and have axes slung over their shoulders.
+```
+
+```
+[ Category: Characters, Trolls ]
+[ Biome: Mountains ]
+DESCRIPTION: The sound of heavy footsteps is followed by a deep rumbling. It sounds like an avalanche in the distance.
+```
+
+```
+[ Category: Characters, Trolls ]
+[ Biome: Mountains ]
+DESCRIPTION: You hear a strange sound and look up to see the head of a troll rolling down from above. In his hand he holds a large rock that he throws at you.
+```
+
+```
+[ Category: Characters, Humans ]
+[ Biome: Dark Forest ]
+DESCRIPTION: The sound of a flute is heard as you pass by. A young man with long hair and wearing rags sits on the ground.
+```
+
+```
+[ Category: Characters, Elves ]
+[ Biome: Mountains ]
+DESCRIPTION: You hear the sound of a flute. The melody is strangely sad and melancholy. And then you see them.
+```
+
+```
+[ Category: Characters, Trolls ]
+[ Biome: Mountains ]
+DESCRIPTION: You hear a strange and frightening sound. It is like the howling of wolves mixed with a child crying. Then you see them – two trolls on their way to your location.
+```
+</details>
+
+Noticed a pattern?
+* 4/6 outputs contain trolls. That actually worse than what you could on average, but the amount of trolls in the output is _very_ noticeable with the 2k module
+* _All_ modules start with you hearing some kind of sound.
+
+And no, these kind of obvious pattern do not occur on 1k steps or below. Seems like on 2k, Euterpe is obsessing on a few specific topics.
+
+### How Many Trolls are we Talking?
+The pattern with the sounds is a bit more tricky to quantify, so we will focus on the trolls from here on. Thanks to NAI's awesome _Token Probability Viewer_ the troll invasion is fairly easy to quantify:
+* Start the prompt with `[ Category: Characters,`
+* Do one generation
+* Then use the Token Probability Viewer to see the probabilities for the first generated tokens
+
 ## The TL;DR
 * For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
 * Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
