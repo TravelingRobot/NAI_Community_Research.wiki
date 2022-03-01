@@ -61,7 +61,7 @@ GM NOTES: This house is built on top of the remains of a village that once lived
 Data can be found [here](https://docs.google.com/spreadsheets/d/1cAMMzW1KnxfjL0ViRZfjwT1lpGFIS-iBcYCnau6cJ4o/edit?usp=sharing).
 
 ## Findings
-If you are interested in the full statistical analysis (_you nerd!_), have a look at [this Jupyter notebook](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/FB%20Encounters.ipynb)
+If you are interested in the full statistical analysis (_you nerd!_), have a look at [this Jupyter notebook](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/FB%20Encounters.ipynb)
 
 Otherwise, just read on for the summary down below.
 
@@ -70,7 +70,7 @@ Otherwise, just read on for the summary down below.
 ### First Look
 The scores per step amount were distributed like this:
 
-![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/rating_per_steps.png)
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/rating_per_steps.png)
 
 So 125 Steps (245%) produced garbage, basically. However, output improves pretty quickly after that; 375 steps is already quite alright. Higher step amount seem to do somewhat better still.
 
@@ -80,7 +80,7 @@ If you were wondering whether the loss graph could be used to see where output s
 
 The answer is no:
 
-<img src="https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/EUT_Loss_2k.png" alt="loss graph" width="800"/>
+<img src="https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/EUT_Loss_2k.png" alt="loss graph" width="800"/>
 
 _I don't see a clear cut-off point - do you?_
 
@@ -91,7 +91,7 @@ I ran two statistical models to see what output quality we should expect per tra
 
 Results can be seen in this graph:
 
-![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/logreg_results.png)
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/logreg_results.png)
 
 The **chance to get a bad output** starts pretty high at low step amounts, but **decreases quickly until about 750 steps**. After that, increasing training steps does not do much to your chance to get a poor output. (Don't read too much into the uptick after 1k steps. I have no data for step amounts between 1k to 2k so the curve won't be very precise in that area).
 
@@ -103,6 +103,8 @@ Well, not so fast young padawan...
 
 ## All This Training and (Almost) no Data Makes Euterpe go Trololololololololololo
 The problem is, Euterpe has a troll fetish. No really!
+
+While the outputs from the 2k steps module are alright on their own, once you have seen only a handful of them you begin to notice a lack of variety.
 
 Here are 6 random retries on empty prompt, generated with the 2k module:
 
@@ -139,15 +141,10 @@ DESCRIPTION: The sound of a flute is heard as you pass by. A young man with long
 DESCRIPTION: You hear the sound of a flute. The melody is strangely sad and melancholy. And then you see them.
 ```
 
-```
-[ Category: Characters, Trolls ]
-[ Biome: Mountains ]
-DESCRIPTION: You hear a strange and frightening sound. It is like the howling of wolves mixed with a child crying. Then you see them – two trolls on their way to your location.
-```
 </details>
 
 Noticed a pattern?
-* 4/6 outputs contain trolls. That actually worse than what you could on average, but the amount of trolls in the output is _very_ noticeable with the 2k module
+* 3/5 outputs contain trolls. That is actually somewhat worse than what you would get on average, but the amount of trolls in the output is still _very_ noticeable with the 2k module
 * _All_ modules start with you hearing some kind of sound.
 
 And no, these kind of obvious pattern do not occur on 1k steps or below. Seems like on 2k, Euterpe is obsessing on a few specific topics.
@@ -156,9 +153,43 @@ And no, these kind of obvious pattern do not occur on 1k steps or below. Seems l
 The pattern with the sounds is a bit more tricky to quantify, so we will focus on the trolls from here on. Thanks to NAI's awesome _Token Probability Viewer_ the troll invasion is fairly easy to quantify:
 * Start the prompt with `[ Category: Characters,`
 * Do one generation
-* Then use the Token Probability Viewer to see the probabilities for the first generated tokens
+* Then use the Token Probability Viewer to see the probabilities for the first generated tokens. (Using the "Before" probabilities - these are influenced by the module, but not by generation settings)
+
+<img src="https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/tokenprobs_screenshot.png" alt="loss graph" width="800"/>
+
+We can do the same for the other step sizes to see how this develops\
+_(Note: or smaller step sizes, ``Trolls` is sometimes not under the top 10 tokens. However, tokens are sorted based on the "After" column. So I just used a bias for 'Trolls' to ensure the probability for this token is always displayed.)_:
+
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_1.png)
+
+![](https://media.makeameme.org/created/trolls-trolls-everywhere-kyitse.jpg)\
+_Obilgatory meme insert_
+
+### Okay so why all the Trolls?
+"Well", I hear you say, "clearly you overtrained with 2k steps and now the module is just copying the patterns it sees in the training data. Probably your training data just had a lot of passages with the token `Trolls`."
+
+Thank you dear reader for that thoughtful comment I put into your mouth. That would indeed be a very good theory, except that it does not hold up.
+
+The training data had 41 meta-tagged encounters. Of those, 28 started with the meta-tag `[ Category: Characters,`.
+
+Of those 28 meta-tags, 3 actually continue with `[ Category: Characters, Trolls`. There are no more occurences of the token `Trolls` btw (only of `trolls`, which is a different token). So if Euterpe was just copying the patterns it saw in the training data, the expected probability of the token `Trolls` should be 3/28 = 10.71%.
+
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_2.png)
+
+You might have noticed that the 2k module overshoots that by quite a bit. So important lesson here: **Overtraining does at some point to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand and needs careful observation.**
+
+_(Anecdotally, I observed a similar pattern when I experimented with this data on Sigurd. Only that Sigurd kept generating kobolds for some reason. The training data has 0 kobolds...)_
+
+### The Other Denizens of the Realm
+We can use the method developed above to see how the token probabilities develop for other selected sets of tokens\
+_(Note: Here I again used a bias for the selected tokens to make sure that the token probabilty displays for all tokens)_
+
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_chars.png)
+
+Based on this data I finally settled for the 1k module. It seems to strike a good balance for getting the type of output I want from this module while staying far enough away from overtraining and Euterpe going mad with some weird troll fetish.
 
 ## The TL;DR
 * For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
 * Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
 * For lower step amounts, adding more training steps will rapidly help lower the chance to get garbage output. After a while the effect of more training steps isn't so strong anymore, but more training steps might still improve the quality of individual outputs. The effect of more steps might just be weaker compared to lower step amounts beginning.
+* Overtraining does at some point lead to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand and needs careful observation.
