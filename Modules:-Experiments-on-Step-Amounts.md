@@ -74,7 +74,7 @@ The scores per step amount were distributed like this:
 
 So 125 Steps (245%) produced garbage, basically. However, output improves pretty quickly after that; 375 steps is already quite alright. Higher step amount seem to do somewhat better still.
 
-### Model That Shit
+### Model That Shit!
 I ran two statistical models to see what output we should expect based on the data we have:
 * The first model predicted the chance for poor or worse output based on step amount
 * Another model predicted the chance for good or better output based on step amount
