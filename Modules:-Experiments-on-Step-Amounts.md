@@ -76,7 +76,9 @@ So 125 Steps (245%) produced garbage, basically. However, output improves pretty
 
 So, first lesson: **For generator modules with little training data you might have to go quite bit beyond 100% to get acceptable results.**
 
-If you were wondering whether the loss graph could be used to see where output starts to become usable...The answer is no:
+If you were wondering whether the loss graph could be used to see where output starts to become usable...
+
+The answer is no:
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/rating_per_steps.png)
 
