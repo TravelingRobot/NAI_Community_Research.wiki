@@ -68,4 +68,14 @@ Otherwise, just read on for the summary down below.
 **Note that findings are for a very specific _generator module_! Findings very likely don't apply to story modules. And until we have more similar studies, it is even unclear how much of this apply to other generator modules as well.**
 
 ### First Look
+The scores per step amount were distributed like this:
+
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/rating_per_steps.png)
+
+So 125 Steps (245%) produced garbage, basically. However, output improves pretty quickly after that; 375 steps is already quite alright. Higher step amount seem to do somewhat better still.
+
+### Model That Shit
+I ran two statistical models to see what output we should expect based on the data we have:
+* The first model predicted the chance for poor or worse output based on step amount
+* Another model predicted the chance for good or better output based on step amount
 ...
