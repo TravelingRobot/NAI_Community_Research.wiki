@@ -155,7 +155,7 @@ The pattern with the sounds is a bit more tricky to quantify, so we will focus o
 <img src="https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/tokenprobs_screenshot.png" alt="loss graph" width="800"/>
 
 We can do the same for the other step sizes to see how this develops\
-_(Note: or smaller step sizes, `Troll` is sometimes not under the top 10 tokens. However, tokens are sorted based on the "After" column. So I just used a bias for `Troll` to ensure the probability for this token is always displayed.)_:
+_(Note: For smaller step sizes, `Troll` is sometimes not under the top 10 tokens. However, tokens are sorted based on the "After" column. So I just used a bias for `Troll` to ensure the probability for this token is always displayed.)_:
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_1.png)
 
