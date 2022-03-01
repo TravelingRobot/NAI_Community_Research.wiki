@@ -1,14 +1,69 @@
 I will occasionally run experiments where I vary the step amounts for training a module on the same source material.
 
 # Study 1: Forbidden Lands Encounter Module
+_...or how far you can take measly 51 steps of training material and how I found out Euterpe has a thing for trolls..._
 ## Method
-**Source material**: Material from [Forbidden Lands](https://freeleaguepublishing.com/en/games/forbidden-lands/), a Swedish open world dark fantasy RPG. Trained on the 42 random encounter from the gamemaster's guide. See [here](https://github.com/TravelingRobot/NAI_modules#forbidden-lands-random-encounters) for details.
-In general, sort snippets of encounters with a fairly similar structure.\
-__Test cases__: 125, 250, 375, 500 steps\
-**Outputs**: Output of a single "encounter" or until page was filled.\
-**Measure**: Outputs were rated on a scale from 1 ("Garbage") to 5 ("Awesome! I want to use this in my campaign right now!").\
-**Sample Size**: 50 rated outputs per step-size (exception was 125 steps with outputs so obviously bad I only rated 25)
-## Results
-Data can be found [here](https://docs.google.com/spreadsheets/d/1cAMMzW1KnxfjL0ViRZfjwT1lpGFIS-iBcYCnau6cJ4o/edit?usp=sharing)
+### Training material
+Material from [Forbidden Lands](https://freeleaguepublishing.com/en/games/forbidden-lands/), a Swedish open world dark fantasy TTRPG. Trained on the 42 random encounter from the gamemaster's guide. See [here](link) for the actual module and details.
+In general, the training material consisted of short snippets of encounters with a fairly similar structure.
 
-The rating scale is on an ordinal scale, so...
+#### Excerpt from training data
+<details>
+<summary>POTENTIAL SPOILER WARNING: Don't click if you are playing in a Forbidden Lands campaign!</summary>
+
+```
+***
+[ Category: Characters, Humans, Ambush, Lure, Hostile ]
+[ Biome: Plains, Forest, Hills, Mountains, Quagmire ]
+DESCRIPTION: A terrible scene unfolds in front of you. A dozen humans are crawling around with their innards spilled out, some still alive, soaked in blood. A cart with merchandise is overturned. A few people are moaning, others screaming. A woman in chainmail is trying to lift a sword. When a comparatively healthy young man sees you, he screams hysterically.
+"Robbers! T hey took our horses. Do you have water? Is anyone a healer? No, brother, don't fall asleep!"
+GM NOTES: The scene is, in fact, completely staged and no one is hurt. A group of slavers have poured blood and intestines from animals on to and around themselves, hoping that the adventurers will approach without their weapons drawn. The leader, Harwa, has a bronze horn and when he blows on it, the entire group is meant to immediately leap up and attack their "saviors." Their goal is not to kill, but to put the adventurers out of action using cudgels, and then sell them as slaves, possibly at Grindbone village (see the Raven's Purge campaign book). If anyone manages to flee, the slavers will not pursue them, instead just proceed to secure those they have caught.
+***
+```
+
+</details>
+
+### Tested Training Steps & Sample Size:
+Steps | 125 | 250 | 375 | 500 | 625 | 1k | 2k
+-|-|-|-|-|-|-|-
+Percentage of total steps to train | 245% | 487% | 732% | 976% | 1,225% | 1.961% | 3,922%
+Sample Size (rated outputs)| 50 | 51 | 55 | 55 | 51 |50 |50
+
+### Measure
+On a fully empty prompt, a single "encounter" was generated or output was produced until the page was filled. The output was then rated on how useful it would as a GMing tool. It did not have to perfectly usable right away, just giving interesting ideas to use for an encounter would be fine.
+
+Rating| Meaning
+-|-
+1 | Garbage: Incoherent, not an actual encounter, etc.
+2 | Poor: Almost garbage, but maybe some hints at usable ideas and at least some encounter structure
+3 | Meh: Some base ideas could be reused from the output with some revision
+4 | Good: Has some good ideas, could be used in a campaign after some work on the encounter
+5 | Great: Has cool ideas that could be used in a campaign with just a little bit of tweaking
+
+For reference, I would consider this output garbage:
+```
+I had hoped that we'd never meet again. You should've let that goblin go. Goblins have been living under my ground for years now. Halflings, Orcs, Humans, Elves. Goblins only.
+I can provide more than enough food for Trolls who've been on a journey without food for days. Orcs, Halflings or Humans have all brought me something, and Elves tend to go to the Elf Village, so I can only provide food if I know they're coming. Halflings, Elves or Orcs who don't live in Trolls territory have to pay me, Dwarves. Humans, Goblins and Ogres are always free.
+It's like the Elves have said for years. Trolls kill Goblins. Humans, Halflings Elves Orcs Dwarves can go where they want. Ogres, Humans, Halflings or Humans are the one's who have to pay.
+You're Undead. Trolls don't eat Undead. Goblins don't eat Humans Orcs Dwarves Ogres Elves Halflings or Humans don't eat Undead.
+```
+
+...and this great:
+```
+[ Tags: Characters, Female Monsters ]
+[ Terrain: Quagmire, Forest, Marshlands, Mountains, Ruins ][ Category: Neutral Places, Quests, Encounters, Ruins ]
+DESCRIPTION: An immense house has been constructed out of the bones and flesh of a dozen people. The building is surrounded by two large lakes filled with blood. Occasionally, a small figure can be seen in one of the windows or through the window panes near to where the water boils violently.
+GM NOTES: This house is built on top of the remains of a village that once lived here. In the center stands an enormous skeleton covered with ragged clothing. It seems as though it is trying to reach something at its feet, but it cannot move because of its size. A few more skeletons lie scattered around the house and are wearing clothes. The house itself is not very stable and the bones of many people have broken off from it.
+```
+(Later on, there's a ghost of a girl that lived there that tells how they were all sacrificed. It's quite gruesome stuff, but pretty nice if you are looking for GMing ideas)
+
+## Data
+Data can be found [here](https://docs.google.com/spreadsheets/d/1cAMMzW1KnxfjL0ViRZfjwT1lpGFIS-iBcYCnau6cJ4o/edit?usp=sharing).
+
+## Findings
+If you are interested in the full statistical analysis (_you nerd!_), have a look at [this Jupyter notebook](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/FB%20Encounters.ipynb)
+
+Otherwise, just read on for the summary down below.
+
+### First Look
+...
