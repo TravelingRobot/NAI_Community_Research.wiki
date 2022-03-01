@@ -1,13 +1,10 @@
-I will occasionally run experiments where I vary the step amounts for training a module on the same source material.
-
-# Study 1: Forbidden Lands Encounter Module
 _...or how far you can take measly 51 steps of training material and how I found out Euterpe has a thing for trolls..._
-## Method
-### Training material
+# Method
+## Training material
 Material from [Forbidden Lands](https://freeleaguepublishing.com/en/games/forbidden-lands/), a Swedish open world dark fantasy TTRPG. Trained on the 42 random encounter from the gamemaster's guide. See [here](link) for the actual module and details.
 In general, the training material consisted of short snippets of encounters with a fairly similar structure.
 
-#### Excerpt from training data
+### Excerpt from training data
 <details>
 <summary>POTENTIAL SPOILER WARNING: Don't click if you are playing in a Forbidden Lands campaign!</summary>
 
@@ -23,13 +20,13 @@ GM NOTES: The scene is, in fact, completely staged and no one is hurt. A group o
 
 </details>
 
-### Tested Training Steps & Sample Size:
+## Tested Training Steps & Sample Size:
 Steps | 125 | 250 | 375 | 500 | 625 | 1k | 2k
 -|-|-|-|-|-|-|-
 Percentage of total steps to train | 245% | 487% | 732% | 976% | 1,225% | 1,961% | 3,922%
 Sample Size (rated outputs)| 50 | 51 | 55 | 55 | 51 |50 |50
 
-### Measure
+## Measure
 On a fully empty prompt, a single "encounter" was generated or output was produced until the page was filled. The output was then rated on how useful it would as a GMing tool. It did not have to perfectly usable right away, just giving interesting ideas to use for an encounter would be fine.
 
 Rating| Meaning
@@ -57,17 +54,17 @@ GM NOTES: This house is built on top of the remains of a village that once lived
 The home was created by a powerful undead sorceress named Rulorina, who used her magic to force the villagers into servitude. She forced them to build this house for her own use. Unfortunately, she also had a taste for human flesh and decided to feast upon the villagers' victims after they were dead, thus creating the lakes of blood. Once the bodies were drained of their blood, she used magic to bind the corpses together and create this house. When Rulorina died, the house collapsed and fell down on the village below, burying it under tons of rubble and bones.
 ```
 
-## Data
+# Data
 Data can be found [here](https://docs.google.com/spreadsheets/d/1cAMMzW1KnxfjL0ViRZfjwT1lpGFIS-iBcYCnau6cJ4o/edit?usp=sharing).
 
-## Findings
+# Findings
 If you are interested in the full statistical analysis (_you nerd!_), have a look at [this Jupyter notebook](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/FB%20Encounters.ipynb)
 
 Otherwise, just read on for the summary down below.
 
 **Note that findings are for a very specific _generator module_! Findings very likely don't apply to story modules. And until we have more similar studies, it is even unclear how much of this apply to other generator modules as well.**
 
-### First Look
+## First Look
 The scores per step amount were distributed like this:
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/rating_per_steps.png)
@@ -84,7 +81,7 @@ The answer is no:
 
 _I don't see a clear cut-off point - do you?_
 
-### Model That Shit!
+## Model That Shit!
 I ran two statistical models to see what output quality we should expect per training steps amount based on the data we have:
 * The **first model** predicted the **chance for poor or worse output** based on step amount
 * The **second model** predicted the **chance for good or better output** based on step amount
@@ -188,7 +185,7 @@ _(Note: Here I again used a bias for the selected tokens to make sure that the t
 
 Based on this data I finally settled for the 1k module. It seems to strike a good balance for getting the type of output I want from this module while staying far enough away from overtraining and Euterpe going mad with some weird troll fetish.
 
-## The TL;DR
+# The TL;DR
 * For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
 * Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
 * For lower step amounts, adding more training steps will rapidly help lower the chance to get garbage output. After a while the effect of more training steps isn't so strong anymore, but more training steps might still improve the quality of individual outputs. The effect of more steps might just be weaker compared to lower step amounts beginning.
