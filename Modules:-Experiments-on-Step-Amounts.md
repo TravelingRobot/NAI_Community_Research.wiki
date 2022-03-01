@@ -65,7 +65,7 @@ If you are interested in the full statistical analysis (_you nerd!_), have a loo
 
 Otherwise, just read on for the summary down below.
 
-**Note that findings are for a _generator module_! Findings very likely don't apply to story modules. And until we have more similar studies, it is even unclear how much of this apply to other generator modules as well.**
+**Note that findings are for a very specific _generator module_! Findings very likely don't apply to story modules. And until we have more similar studies, it is even unclear how much of this apply to other generator modules as well.**
 
 ### First Look
 ...
