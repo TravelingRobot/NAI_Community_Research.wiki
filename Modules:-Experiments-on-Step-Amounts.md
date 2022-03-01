@@ -85,9 +85,13 @@ The answer is no:
 _I don't see a clear cut-off point - do you?_
 
 ### Model That Shit!
-I ran two statistical models to see what output we should expect based on the data we have:
+I ran two statistical models to see what output quality we should expect per training steps amount based on the data we have:
 * The **first model** predicted the **chance for poor or worse output** based on step amount
 * The **second model** predicted the **chance for good or better output** based on step amount
+
+Results can be seen in this graph:
+
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/logreg_results.png)
 
 ## The TL;DR
 * For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
