@@ -53,9 +53,9 @@ You're Undead. Trolls don't eat Undead. Goblins don't eat Humans Orcs Dwarves Og
 [ Tags: Characters, Female Monsters ]
 [ Terrain: Quagmire, Forest, Marshlands, Mountains, Ruins ][ Category: Neutral Places, Quests, Encounters, Ruins ]
 DESCRIPTION: An immense house has been constructed out of the bones and flesh of a dozen people. The building is surrounded by two large lakes filled with blood. Occasionally, a small figure can be seen in one of the windows or through the window panes near to where the water boils violently.
-GM NOTES: This house is built on top of the remains of a village that once lived here. In the center stands an enormous skeleton covered with ragged clothing. It seems as though it is trying to reach something at its feet, but it cannot move because of its size. A few more skeletons lie scattered around the house and are wearing clothes. The house itself is not very stable and the bones of many people have broken off from it.
+GM NOTES: This house is built on top of the remains of a village that once lived here. In the center stands an enormous skeleton covered with ragged clothing. It seems as though it is trying to reach something at its feet, but it cannot move because of its size. A few more skeletons lie scattered around the house and are wearing clothes. The house itself is not very stable and the bones of many people have broken off from it. Sometimes the house shakes when someone walks across it and other times it falls apart completely.
+The home was created by a powerful undead sorceress named Rulorina, who used her magic to force the villagers into servitude. She forced them to build this house for her own use. Unfortunately, she also had a taste for human flesh and decided to feast upon the villagers' victims after they were dead, thus creating the lakes of blood. Once the bodies were drained of their blood, she used magic to bind the corpses together and create this house. When Rulorina died, the house collapsed and fell down on the village below, burying it under tons of rubble and bones.
 ```
-(Later on, there's a ghost of a girl that lived there that tells how they were all sacrificed. It's quite gruesome stuff, but pretty nice if you are looking for GMing ideas)
 
 ## Data
 Data can be found [here](https://docs.google.com/spreadsheets/d/1cAMMzW1KnxfjL0ViRZfjwT1lpGFIS-iBcYCnau6cJ4o/edit?usp=sharing).
