@@ -172,7 +172,7 @@ Thank you dear reader for that thoughtful comment I put into your mouth. That wo
 
 The training data had 41 meta-tagged encounters. Of those, 28 started with the meta-tag `[ Category: Characters,`.
 
-Of those 28 meta-tags, 3 actually continue with `[ Category: Characters, Trolls`. There are no more occurences of the token `Troll` btw (only of `trolls`, which is a different token). So if Euterpe was just copying the patterns it saw in the training data, the expected probability of the token `Trolls` should be 3/28 = 10.71%.
+Of those 28 meta-tags, 3 actually continue with `[ Category: Characters, Trolls`. There are no more occurences of the token `Troll` btw (only of `troll` and `trolls`, which are different token). So if Euterpe was just copying the patterns it saw in the training data, the expected probability of the token `Troll` should be 3/28 = 10.71%.
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_2.png)
 
