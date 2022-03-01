@@ -80,7 +80,9 @@ If you were wondering whether the loss graph could be used to see where output s
 
 The answer is no:
 
-![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/EUT_Loss_2k.png)
+<img src="https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/EUT_Loss_2k.png" alt="loss graph" width="800"/>
+
+_I don't see a clear cut-off point - do you?_
 
 ### Model That Shit!
 I ran two statistical models to see what output we should expect based on the data we have:
