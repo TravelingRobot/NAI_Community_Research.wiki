@@ -27,7 +27,7 @@ Percentage of total steps to train | 245% | 487% | 732% | 976% | 1,225% | 1,961%
 Sample Size (rated outputs)| 50 | 51 | 55 | 55 | 51 |50 |50
 
 ## Measure
-On a fully empty prompt, a single "encounter" was generated or output was produced until the page was filled. The output was then rated on how useful it would as a GMing tool. It did not have to perfectly usable right away, just giving interesting ideas to use for an encounter would be fine.
+On a fully empty prompt, a single "encounter" was generated or output was produced until the page was filled. The output was then rated on how useful it would be as a GMing tool. It did not have to be perfectly usable right away, just giving interesting ideas to use for an encounter would be fine.
 
 Rating| Meaning
 -|-
