@@ -80,7 +80,7 @@ If you were wondering whether the loss graph could be used to see where output s
 
 The answer is no:
 
-![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/rating_per_steps.png)
+![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/EUT_Loss_2k.png)
 
 ### Model That Shit!
 I ran two statistical models to see what output we should expect based on the data we have:
