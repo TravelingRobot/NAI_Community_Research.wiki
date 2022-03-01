@@ -103,7 +103,7 @@ The problem is, Euterpe has a troll fetish. No really!
 
 While the outputs from the 2k steps module are alright on their own, once you have seen only a handful of them you begin to notice a lack of variety.
 
-Here are 6 random retries on empty prompt, generated with the 2k module:
+Here are 5 random retries on empty prompt, generated with the 2k module:
 
 <details>
 <summary>Click here to be trolled...</summary>
