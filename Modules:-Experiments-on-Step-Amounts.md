@@ -34,11 +34,11 @@ On a fully empty prompt, a single "encounter" was generated or output was produc
 
 Rating| Meaning
 -|-
-1 | Garbage: Incoherent, not an actual encounter, etc.
-2 | Poor: Almost garbage, but maybe some hints at usable ideas and at least some encounter structure
-3 | Meh: Some base ideas could be reused from the output with some revision
-4 | Good: Has some good ideas, could be used in a campaign after some work on the encounter
-5 | Great: Has cool ideas that could be used in a campaign with just a little bit of tweaking
+1 | **Garbage**: Incoherent, not an actual encounter, etc.
+2 | **Poor**: Almost garbage, but maybe some hints at usable ideas and at least some encounter structure
+3 | **Meh**: Some base ideas could be reused from the output with some revision
+4 | **Good**: Has some good ideas, could be used in a campaign after some work on the encounter
+5 | **Great**: Has cool ideas that could be used in a campaign with just a little bit of tweaking
 
 For reference, I would consider this output garbage:
 ```
