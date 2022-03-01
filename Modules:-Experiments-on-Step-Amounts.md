@@ -158,7 +158,7 @@ The pattern with the sounds is a bit more tricky to quantify, so we will focus o
 <img src="https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/tokenprobs_screenshot.png" alt="loss graph" width="800"/>
 
 We can do the same for the other step sizes to see how this develops\
-_(Note: or smaller step sizes, `Trolls` is sometimes not under the top 10 tokens. However, tokens are sorted based on the "After" column. So I just used a bias for `Trolls` to ensure the probability for this token is always displayed.)_:
+_(Note: or smaller step sizes, `Troll` is sometimes not under the top 10 tokens. However, tokens are sorted based on the "After" column. So I just used a bias for `Troll` to ensure the probability for this token is always displayed.)_:
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_1.png)
 
@@ -166,13 +166,13 @@ _(Note: or smaller step sizes, `Trolls` is sometimes not under the top 10 tokens
 _Obilgatory meme insert_
 
 ### Okay so why all the Trolls?
-"Well", I hear you say, "clearly you overtrained with 2k steps and now the module is just copying the patterns it sees in the training data. Probably your training data just had a lot of passages with the token `Trolls`."
+"Well", I hear you say, "clearly you overtrained with 2k steps and now the module is just copying the patterns it sees in the training data. Probably your training data just had a lot of passages with the token `Troll`."
 
 Thank you dear reader for that thoughtful comment I put into your mouth. That would indeed be a very good theory, except that it does not hold up.
 
 The training data had 41 meta-tagged encounters. Of those, 28 started with the meta-tag `[ Category: Characters,`.
 
-Of those 28 meta-tags, 3 actually continue with `[ Category: Characters, Trolls`. There are no more occurences of the token `Trolls` btw (only of `trolls`, which is a different token). So if Euterpe was just copying the patterns it saw in the training data, the expected probability of the token `Trolls` should be 3/28 = 10.71%.
+Of those 28 meta-tags, 3 actually continue with `[ Category: Characters, Trolls`. There are no more occurences of the token `Troll` btw (only of `trolls`, which is a different token). So if Euterpe was just copying the patterns it saw in the training data, the expected probability of the token `Trolls` should be 3/28 = 10.71%.
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_2.png)
 
