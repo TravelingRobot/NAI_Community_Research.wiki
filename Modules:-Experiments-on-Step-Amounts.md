@@ -93,6 +93,18 @@ Results can be seen in this graph:
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/logreg_results.png)
 
+The **chance to get a bad output** starts pretty high at low step amounts, but **decreases quickly until about 750 steps**. After that, increasing training steps does not do much to your chance to get a poor output. (Don't read too much into the uptick after 1k steps. I have no data for step amounts between 1k to 2k so the curve won't be very precise in that area).
+
+The chance to get a good output simply increases slowly and steadily the more training steps you add. I suspect that this should actually level off after about 1k steps, but I don't have much data after 1k steps, so the model might not detect that. The main point, however, is that **at least until 2k steps (3,922%) adding more steps doesn't seem to hurt the quality of individual outputs and might even to continue to further improve output**.
+
+So if adding more steps did not seem to hurt and at best even continued to improve output... We might want to use 2k steps or even try and see if output still improves if we add more steps right?
+
+Well, not so fast young padawan...
+
+## All This Training and (Almost) no Data Makes Euterpe go Trololololololololololo
+The problem is, Euterpe has a troll fetish. No really!
+
 ## The TL;DR
 * For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
 * Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
+* For lower step amounts, adding more training steps will rapidly help lower the chance to get garbage output. After a while the effect of more training steps isn't so strong anymore, but more training steps might still improve the quality of individual outputs. The effect of more steps might just be weaker compared to lower step amounts beginning.
