@@ -26,7 +26,7 @@ GM NOTES: The scene is, in fact, completely staged and no one is hurt. A group o
 ### Tested Training Steps & Sample Size:
 Steps | 125 | 250 | 375 | 500 | 625 | 1k | 2k
 -|-|-|-|-|-|-|-
-Percentage of total steps to train | 245% | 487% | 732% | 976% | 1,225% | 1.961% | 3,922%
+Percentage of total steps to train | 245% | 487% | 732% | 976% | 1,225% | 1,961% | 3,922%
 Sample Size (rated outputs)| 50 | 51 | 55 | 55 | 51 |50 |50
 
 ### Measure
