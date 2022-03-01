@@ -173,7 +173,7 @@ Of those 28 meta-tags, 3 actually continue with `[ Category: Characters, Trolls`
 
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_trolls_2.png)
 
-You might have noticed that the 2k module overshoots that by quite a bit. So important lesson here: **Overtraining does at some point to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand and needs careful observation.**
+You might have noticed that the 2k module overshoots that by quite a bit. So important lesson here: **Overtraining does at some point to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand just from the training data alone and needs careful observation.**
 
 _(Anecdotally, I observed a similar pattern when I experimented with this data on Sigurd. Only that Sigurd kept generating kobolds for some reason. The training data has 0 kobolds...)_
 
@@ -189,4 +189,4 @@ Based on this data I finally settled for the 1k module. It seems to strike a goo
 * For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
 * Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
 * For lower step amounts, adding more training steps will rapidly help lower the chance to get garbage output. After a while the effect of more training steps isn't so strong anymore, but more training steps might still improve the quality of individual outputs. The effect of more steps might just be weaker compared to lower step amounts beginning.
-* Overtraining does at some point lead to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand and needs careful observation.
+* Overtraining does at some point lead to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand just from the training data alone and needs careful observation.
