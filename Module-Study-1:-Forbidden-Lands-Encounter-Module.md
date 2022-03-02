@@ -142,7 +142,7 @@ DESCRIPTION: You hear the sound of a flute. The melody is strangely sad and mela
 
 Noticed a pattern?
 * 3/5 outputs contain trolls. That is actually somewhat worse than what you would get on average, but the amount of trolls in the output is still _very_ noticeable with the 2k module
-* _All_ modules start with you hearing some kind of sound.
+* 4/5 modules start with you hearing some kind of sound.
 
 And no, these kind of obvious pattern do not occur on 1k steps or below. Seems like on 2k, Euterpe is obsessing on a few specific topics.
 
