@@ -17,9 +17,9 @@ Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Resear
 ***
 
 # Log of TR's research findings
-Nothing here yet for current models. I am still cleaning up this wiki, and then will see what kind of research I find interesting. I currently do have not a lot of time to commit to Novel AI experiments, so expect things to go _slow_ here.
+I will post methodology and findings of my own experiments with NAI's models here - see sidebar to the right. I am trying to focus either on methods that are easy to replicate for future models or on collecting data that could still be of use for later models. 
 
-In the meantime, there are some old sections that should still be relevant for newer NAI models. Feel free to poke around my list of [Novel AI tools](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Tools), as well as have a look at my [notes on research methodology](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Research-Methodology).
+I feel like this is the most reasonable path forward. Some things will have to be researched from scratch for new models (like A/N keywords) and others will have to be adjusted slightly (like finding the best amount of steps for module training). For the former, easily replicable methods should help. For the latter, collecting data for different models might help us to see patterns so that we get a feel for how certain things have to be adjusted for different models.
 
 # Archive of NAI community research findings (14/06/2021 to 04/07/2021)
 During the early days of NovelAI, [me and others](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Contributors) tried to pull together the key findings from people's research efforts in #community-research in the NAI discord.
