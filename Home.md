@@ -17,7 +17,7 @@ Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Resear
 ***
 
 # Log of TR's research findings
-I will post methodology and findings of my own experiments with NAI's models here - see sidebar to the right. I am trying to focus either on methods that are easy to replicate for future models or on collecting data that could still be of use for later models. 
+I will post methodology and findings of my own experiments with NAI's models here - see sidebar to the right. I am trying to focus either on methods that are easy to replicate or on collecting data that could still be of use for later models. 
 
 I feel like this is the most reasonable path forward. Some things will have to be researched from scratch for new models (like A/N keywords) and others will have to be adjusted slightly (like finding the best amount of steps for module training). For the former, easily replicable methods should help. For the latter, collecting data for different models might help us to see patterns so that we get a feel for how certain things have to be adjusted for different models.
 
