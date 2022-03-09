@@ -16,11 +16,6 @@ Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Resear
 
 ***
 
-# "I am new to Novel AI and just found this page"
-I do not have much to offer you at the moment, sorry. Most things in this wiki are outdated. This wiki will be mostly of use for community researcher.
-
-If you are looking for advice on using NAI with methods that are *known and confirmed* to work use the [NAI Knowledge Base](https://naidb.miraheze.org/wiki/Main_Page)!
-
 # Log of TR's research findings
 Nothing here yet for current models. I am still cleaning up this wiki, and then will see what kind of research I find interesting. I currently do have not a lot of time to commit to Novel AI experiments, so expect things to go _slow_ here.
 
