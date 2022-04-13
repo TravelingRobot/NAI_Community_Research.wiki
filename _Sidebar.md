@@ -2,9 +2,8 @@
 
 # NAI Research
 
-## Research Methodology\
+## Research Methodology
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)
-
 ### The AI Story Scale: Rating AI Studies
 [Study 1: Building the AI-SS](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Study-1:-Building-the-AI-Story-Scale)
 
