@@ -2,11 +2,11 @@
 
 # NAI Research
 
-## Research Methodology
+## Research Methodology\
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)
 
 ### The AI Story Scale: Rating AI Studies
-[Study 1: Building the AI-SS]https://github.com/TravelingRobot/NAI_Community_Research/wiki/Study-1:-Building-the-AI-Story-Scale
+[Study 1: Building the AI-SS](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Study-1:-Building-the-AI-Story-Scale)
 
 ## Modules
 [Study 1: Forbidden Lands and Euterpe's Troll Fetish](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Module-Study-1:-Forbidden-Lands-Encounter-Module)
