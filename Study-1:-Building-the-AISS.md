@@ -5,7 +5,7 @@ A summary of the findings will appear here soon...
 If you want to poke at the data yourself, you can access the data [here]()
 
 ***
-_Old explanation about study (to be updated soon)_
+**_Old explanation about study below (to be updated soon)_**
 
 I am currently running a study, for which I need the help of the community. The gist of it is, I want to develop a high-quality rating scale, so we have a better tool to rate story quality. To do that, I require about 300 people to fill out a 15-minute survey. All you need to do is read a random AI-generated story and rate it on a bunch of questions. 
 
