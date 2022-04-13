@@ -1,8 +1,13 @@
+The current study has finished data collection - big thanks to everyone who participated!
+
+If you want to poke at the data yourself, you can access the data [here]()
+
+A summary of the findings will appear here soon...
+
+***
+_Old explanation about study (to be updated soon)_
+
 I am currently running a study, for which I need the help of the community. The gist of it is, I want to develop a high-quality rating scale, so we have a better tool to rate story quality. To do that, I require about 300 people to fill out a 15-minute survey. All you need to do is read a random AI-generated story and rate it on a bunch of questions. 
-
-**I would really appreciate your help! You can be awesome and participate by using this link**
-
-[Study-Link](https://qtrial2018q2az1.az1.qualtrics.com/jfe/form/SV_dnC1AaiC7k4DJl4)
 
 Data & findings will of course be made publically available with an open license (CC BY-SA 4.0).
 
