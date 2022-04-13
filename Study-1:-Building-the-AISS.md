@@ -1,8 +1,8 @@
-The current study has finished data collection - big thanks to everyone who participated!
-
-If you want to poke at the data yourself, you can access the data [here]()
+**The current study has finished data collection - big thanks to everyone who participated!**
 
 A summary of the findings will appear here soon...
+
+If you want to poke at the data yourself, you can access the data [here]()
 
 ***
 _Old explanation about study (to be updated soon)_
