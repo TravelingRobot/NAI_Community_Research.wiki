@@ -24,7 +24,7 @@ But in a nutshell: The measures commonly used by AI researchers for rating stori
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg" alt="loss graph" width="400"/>
 
-Hey look, you already learned the basics of psychometrics!
+_Hey look, you already learned the basics of psychometrics!_
 
 I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
 
