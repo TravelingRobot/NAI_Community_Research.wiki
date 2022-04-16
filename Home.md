@@ -6,16 +6,6 @@ Here you will find mainly two things:
 
 ***
 
-Hey, while you are here:
-
-I am currently running a study about human ratings of NAI-generated stories.
-
-**And I need _your_ help!**
-
-Read more about it [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Ongoing-Studies---YOU-can-help!).
-
-***
-
 # Log of TR's research findings
 I will post methodology and findings of my own experiments with NAI's models here - see sidebar to the right. I am trying to focus either on methods that are easy to replicate or on collecting data that could still be of use for later models. 
 
