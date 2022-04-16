@@ -101,7 +101,7 @@ Using [`nrt`](https://github.com/wbrown/novelai-research-tool), stories were gen
 
 </details>
 
-The full set of stories can be downloaded [here](https://github.com/MWiechmann/transformer_story_scale/raw/main/study1_scale_construction/survey/NAI_story_data/NAI_story_data_for_qualtrics.csv).
+The full dataset of all stories can be downloaded [here](https://github.com/MWiechmann/transformer_story_scale/raw/main/study1_scale_construction/survey/NAI_story_data/NAI_story_data_for_qualtrics.csv).
 
 </details>
 
