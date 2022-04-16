@@ -4,8 +4,6 @@ Here you will find mainly two things:
 - A record of my own findings and thoughts on research methodology from tinkering with Novel AI
 - An archive of community research findings from the #community-reserach channel in the NAI discord for the period of 14/06/2021 to 04/07/2021.
 
-***
-
 # Log of TR's research findings
 I will post methodology and findings of my own experiments with NAI's models here - see sidebar to the right. I am trying to focus either on methods that are easy to replicate or on collecting data that could still be of use for later models. 
 
