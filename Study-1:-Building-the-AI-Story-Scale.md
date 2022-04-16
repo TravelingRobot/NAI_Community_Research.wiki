@@ -13,7 +13,7 @@ To build a solid scale for human ratings of AI-generated stories, according to [
 Because I am uncreative, I call the resulting questionnaire the AI Story Scale, **AISS** for short.
 
 <details>
-<summary>Click here for details on the motivation behind the study</summary>
+<summary>**Click here for details on the motivation behind the study**</summary>
 
 ## Why do we need this anyway?
 In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these parameters in reality do nothing at all, and we are just debating placebo effects? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
