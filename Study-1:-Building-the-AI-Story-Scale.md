@@ -46,11 +46,13 @@ Theorized Story Aspect | Number of Questions | Source(s) | Questions kept for AI
 -|-|-|-
 Cohesion | 12 | [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf) (2)<br />[Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf) (8)<br />Own (2) | 4<br />(All from [Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 Consistent Characterizations | 8 | Own | 4
-Creativity | 12 | Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (2)<br />Own (10) | 3 (all own)
-General Story quality | 8 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (2)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (3)<br />Own (3) | 2 (1 from [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf), 1 own)
-Repetitiveness | 12 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (1)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (1)<br />Own (10) | 4 (1 from [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf), 1 from [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf), 2 own)
-Style | 12 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (1)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (1)<br />Own (10) | 2 (both own)
+Creativity | 12 | Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (2)<br />Own (10) | 3<br />(all own)
+General Story quality | 8 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (2)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (3)<br />Own (3) | 2<br />(1 from [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf), 1 own)
+Repetitiveness | 12 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (1)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (1)<br />Own (10) | 4<br />(1 from [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf), 1 from [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf), 2 own)
+Style | 12 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (1)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (1)<br />Own (10) | 2<br />(both own)
 Pace | 9 | Own | 2
+
+_Note: The final story aspect of questions that were kept did not always agree with the theorized story aspect._
 
 </details>
 
