@@ -108,8 +108,8 @@ The full dataset of all stories can be downloaded [here](https://github.com/MWie
 # Results Summary
 ## Story Aspects & the AISS
 The ratings that were given can be best explained with 5 main story aspects. Those are:
-* Coherence: Does the story feel plausible, coherent and has a clear thread? (higher = more coherent)
-* Creativity: Does the story feel innovative, original and exciting? Also clusters together with the perceptions of quality and enjoyability as well as complexity of writing. (higher = more creative)
-* Avoiding Repetition: Does the story avoid repetitions of elements? (higher = less repetitive)
-* Pace: Does nothing ever happen, or do things happen with a fast pace? (higher = faster pace)
-* Consistent Characterization:  Are characters described in a consistent way with no descriptions? (higher = more consistency)
+* **Coherence**: Does the story feel plausible, coherent and has a clear thread? (higher = more coherent)
+* **Creativity**: Does the story feel innovative, original and exciting? Also clusters together with the perceptions of quality and enjoyability as well as complexity of writing. (higher = more creative)
+* **Avoiding Repetition**: Does the story avoid repetitions of elements? (higher = less repetitive)
+* **Pace**: Does nothing ever happen, or do things happen with a fast pace? (higher = faster pace)
+* **Consistent Characterization**:  Are characters described in a consistent way with no descriptions? (higher = more consistency)
