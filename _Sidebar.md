@@ -5,6 +5,7 @@
 ## Research Methodology
 [Research Methodology](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Research-Methodology)
 ### The AI Story Scale: Rating AI Studies
+[The AI Story Scale (Current Version)](https://github.com/TravelingRobot/NAI_Community_Research/wiki/The-AI-Story-Scale)
 [Study 1: Building the AISS](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Study-1:-Building-the-AI-Story-Scale)
 
 ## Modules
