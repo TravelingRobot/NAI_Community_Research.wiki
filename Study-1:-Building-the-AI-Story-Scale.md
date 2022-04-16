@@ -119,5 +119,11 @@ After establising the story aspects, I looked at what items would actually be us
 
 The AISS-v1 is currently the only questionnaire for rating AI stories based on empirical analysis. It should provide a robust instrument to understand how different models and settings influence how people experience the resulting story output. The current version of the AISS can be found [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/The-AI-Story-Scale).
 
-## Impact of Presets
+## Differences Between Presets
+...
+
+## Which Prompts are Easy or Hard for Euterpe?
+...
+
+## Are NAI Users "Different"?
 ...
