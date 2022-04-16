@@ -10,7 +10,7 @@ If you want to poke at the data yourself, you can access the data [here]()
 # Goal
 To build a solid scale for human ratings of AI-generated stories, according to [best psychometric practices](https://www.frontiersin.org/articles/10.3389/fpubh.2018.00149/full). Because AI research does not have one yet.
 
-Because I am uncreative, I call the resulting questionnaire the AI Story Scale, AISS for short.
+Because I am uncreative, I call the resulting questionnaire the AI Story Scale, **AISS** for short.
 
 ## Why do we need this anyway?
 In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these parameters in reality do nothing at all, and we are just debating placebo effects? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
@@ -20,7 +20,9 @@ The tl;dr is AI researcher are extremely intelligent people, and papers on langu
 
 Here is the thing - measuring a complex concept like "fluency" or "interestingness" with a single question is terrible. If you are really interested in a longer discussion of this topic, see [this article](https://link.springer.com/article/10.1007/s11747-011-0300-3), for example.
 
-But in a nutshell: The measures commonly used by AI researchers for rating stories frequently have serious weakness and would not probably not pass review in fields focussed on measuring human attitudes and opinions. Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of measuring complex concepts with a single question. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean or correlation is dubious). The fact that none of the commonly used questions did go through any preliminary testing to see if they work well, probably makes the whole issue even worse. Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise, you think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low validity). Or you are measuring the thing you want to measure, but you picked questions that are so unprecise to be basically worthless (called low reliability).\
+But in a nutshell: The measures commonly used by AI researchers for rating stories frequently have serious weakness and would not probably not pass review in fields focussed on measuring human attitudes and opinions. Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of measuring complex concepts with a single question. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean or correlation is dubious). The fact that none of the commonly used questions did go through any preliminary testing to see if they work well, probably makes the whole issue even worse.
+
+Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise, you think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low _validity_). Or you are measuring the thing you want to measure, but you picked questions that are so unprecise to be basically worthless (called low _reliability_).
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg" alt="loss graph" width="400"/>
 
@@ -31,6 +33,9 @@ I regularly consult people on scale construction in my job, and I have never see
 # Method
 For this study, 324 people rated one randomly selected story from a set of 320 stories on various questions.
 Everyone who took part in the story first read a story generated with Euterpe (30 generations - approx. 5 minute reading time) and then rated the stories on 73 questions.
+
+<details>
+<summary>Test</summary>
 
 ## Question Set
 I drafted a set of 73 _potential_ questions. These are way more questions than we need, but out of experience, I expected to throw away 50% of the questions or more because they turn out to not be useful for various reasons. That is part of the point of the study - to figure out which questions actually work by looking how people actually rate these questions.
@@ -92,6 +97,8 @@ Using [`nrt`](https://github.com/wbrown/novelai-research-tool), stories were gen
 </details>
 
 The full set of stories can be downloaded [here](https://github.com/MWiechmann/transformer_story_scale/raw/main/study1_scale_construction/survey/NAI_story_data/NAI_story_data_for_qualtrics.csv).
+
+</details>
 
 # Results Summary
 ...
