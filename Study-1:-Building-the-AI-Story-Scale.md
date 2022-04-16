@@ -12,6 +12,9 @@ To build a solid scale for human ratings of AI-generated stories, according to [
 
 Because I am uncreative, I call the resulting questionnaire the AI Story Scale, **AISS** for short.
 
+<details>
+<summary>Click here for details on the motivation behind the study</summary>
+
 ## Why do we need this anyway?
 In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these parameters in reality do nothing at all, and we are just debating placebo effects? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
 
@@ -30,12 +33,14 @@ _Hey look, you already learned the basics of psychometrics!_
 
 I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
 
+</details>
+
 # Method
 For this study, 324 people rated one randomly selected story from a set of 320 stories on various questions.
 Everyone who took part in the story first read a story generated with Euterpe (30 generations - approx. 5 minute reading time) and then rated the stories on 73 questions.
 
 <details>
-<summary>Test</summary>
+<summary>Click here for details on the methods</summary>
 
 ## Question Set
 I drafted a set of 73 _potential_ questions. These are way more questions than we need, but out of experience, I expected to throw away 50% of the questions or more because they turn out to not be useful for various reasons. That is part of the point of the study - to figure out which questions actually work by looking how people actually rate these questions.
