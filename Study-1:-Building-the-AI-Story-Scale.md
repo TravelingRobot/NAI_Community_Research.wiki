@@ -13,37 +13,36 @@ To build a solid scale for human ratings of AI-generated stories, according to [
 Because I am uncreative, I call the resulting questionnaire the AI Story Scale, AISS for short.
 
 ## Why do we need this anyway?
-In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these parameters in reality do nothing at all and we are just debating placebo effects? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
+In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these parameters in reality do nothing at all, and we are just debating placebo effects? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
 
 ## "But AI researchers already use human ratings for these things"
 The tl;dr is AI researcher are extremely intelligent people, and papers on language models are usually way over my head. However, they are not psychometricians, and so their way of rating story quality is... often not great. These measures will not help us get better ~~smut~~ stories. Getting usable data from human raters require you to understand how they approach stories, and building your scale based on real data.
 
 Here is the thing - measuring a complex concept like "fluency" or "interestingness" with a single question is terrible. If you are really interested in a longer discussion of this topic, see [this article](https://link.springer.com/article/10.1007/s11747-011-0300-3), for example.
 
-But in a nutshell: The measures commonly used by AI researchers for rating stories frequently have serious weakness and would not probably not pass review in fields focussed on measuring human attitudes and opinions.Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of measuring complex concepts with a sinle question. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean or correlation is dubious). The fact that none of the commonly used questions did go through any preliminary testing to see if they work well, probably makes the whole issue even worse. Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise, you think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low validity). Or you are measuring the thing you want to measure, but you picked questions that are extremly unprecise (called low reliability).
-
+But in a nutshell: The measures commonly used by AI researchers for rating stories frequently have serious weakness and would not probably not pass review in fields focussed on measuring human attitudes and opinions. Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of measuring complex concepts with a single question. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean or correlation is dubious). The fact that none of the commonly used questions did go through any preliminary testing to see if they work well, probably makes the whole issue even worse. Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise, you think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low validity). Or you are measuring the thing you want to measure, but you picked questions that are so unprecise to be basically worthless (called low reliability).\
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg" alt="loss graph" width="400"/>
 
-Hey look you already learned the basics of psychometrics!
+Hey look, you already learned the basics of psychometrics!
 
 I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
 
 # Method
-For this study 324 people rated one a randomly selected story from a set of 320 stories on various questions.
+For this study, 324 people rated one randomly selected story from a set of 320 stories on various questions.
 Everyone who took part in the story first read a story generated with Euterpe (30 generations - approx. 5 minute reading time) and then rated the stories on 73 questions.
 
 ## Question Set
-I drafted a set of 73 _potential_ questions. These are way more questions than we need, but out of experience I expected to throw away 50% of the questions or more because they turn out to not be useful for various reasons. That is part of the point of the study - to figure out which questions actually work by looking how people actually rate these questions.
+I drafted a set of 73 _potential_ questions. These are way more questions than we need, but out of experience, I expected to throw away 50% of the questions or more because they turn out to not be useful for various reasons. That is part of the point of the study - to figure out which questions actually work by looking how people actually rate these questions.
 
-Questions were taken from existing research, drafted by me or ...Sigurd. I categorzied them into 7 theoretical aspects: Cohesion, Consistent Characterizations, Creativity, General Story quality, Repetitiveness, Style, Pacing. 
+Questions were taken from existing research, drafted by me or ...Sigurd. I categorized them into 7 theoretical aspects: Cohesion, Consistent Characterizations, Creativity, General Story quality, Repetitiveness, Style, Pacing. 
 
 <details>
-<summary>For more details on the questions click here</summary>
+<summary>For more details on the questions, click here</summary>
 
 Theorized Story Aspect | Number of Questions | Source(s) | Questions kept for final version AISS
 - | - | - | -
-Cohesion | 12 | [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf) (2)\[Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf) (8)\Own (2) | 4
+Cohesion | 12 | [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf) (2) [Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf) (8) Own (2) | 4
 
 </details>
 
@@ -57,7 +56,7 @@ People rating the stories were recruited in two ways (roughly 50/50):
 Using [`nrt`](https://github.com/wbrown/novelai-research-tool), stories were generated by giving Euterpe a short prompt to establish the genre (High Fantasy, Hard Sci-Fi, Historical Romance or Horror). Euterpe ran through 30 generations with one of 8 default presets. This included every default preset except for ProWriter (was not a default preset when I sampled the stories) and Moonlit Chronicler (top-A sampling wasn't supported by `nrt` yet). The result were 320 stories (40 per preset) that would take about 5 minutes to read through.
 
 <details>
-<summary>For more details on the stories click here</summary>
+<summary>For more details on the stories, click here</summary>
 
 ### Memory/Prompt Pairs Used to Generate the Data
 
