@@ -5,28 +5,82 @@ A summary of the findings will appear here soon...
 If you want to poke at the data yourself, you can access the data [here]()
 
 ***
-**_Old explanation about study below (to be updated soon)_**
+# Draft of Study Summary (unfinished)
 
-I am currently running a study, for which I need the help of the community. The gist of it is, I want to develop a high-quality rating scale, so we have a better tool to rate story quality. To do that, I require about 300 people to fill out a 15-minute survey. All you need to do is read a random AI-generated story and rate it on a bunch of questions. 
+# Goal
+To build a solid scale for human ratings of AI-generated stories, according to [best psychometric practices](https://www.frontiersin.org/articles/10.3389/fpubh.2018.00149/full). Because AI research does not have one yet.
 
-Data & findings will of course be made publically available with an open license (CC BY-SA 4.0).
+Because I am uncreative, I call the resulting questionnaire the AI Story Scale, AISS for short.
 
-You can find out more about my motivation for this below.
+## Why do we need this anyway?
+In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these parameters in reality do nothing at all and we are just debating placebo effects? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
 
-***
+## "But AI researchers already use human ratings for these things"
+The tl;dr is AI researcher are extremely intelligent people, and papers on language models are usually way over my head. However, they are not psychometricians, and so their way of rating story quality is... often not great. These measures will not help us get better ~~smut~~ stories. Getting usable data from human raters require you to understand how they approach stories, and building your scale based on real data.
 
-# Why do we need this anyway?
+Here is the thing - measuring a complex concept like "fluency" or "interestingness" with a single question is terrible. If you are really interested in a longer discussion of this topic, see [this article](https://link.springer.com/article/10.1007/s11747-011-0300-3), for example.
 
-In the end, what we all truly care about when using NAI is getting coherent, well-written, creative stories. This is the reason we tinker with generator settings, Author's Note, Biases, etc... But without a good measure of story quality it is hard to judge when these things really affect the output the way you want to or if you are just kidding yourself. How does increasing Top K sampling by .05 impact coherence or creativity? Does it depend on the randomness setting? Or do all these sliders in reality do nothing at all and the devs are just playing an elaborate prank on us? If we had a good, well-constructed measure for this thing, we could run actual studies on these things and piece by piece put together how all these settings influence the story on a grand scale.
+But in a nutshell: The measures commonly used by AI researchers for rating stories frequently have serious weakness and would not probably not pass review in fields focussed on measuring human attitudes and opinions.Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of measuring complex concepts with a sinle question. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean or correlation is dubious). The fact that none of the commonly used questions did go through any preliminary testing to see if they work well, probably makes the whole issue even worse. Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise, you think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low validity). Or you are measuring the thing you want to measure, but you picked questions that are extremly unprecise (called low reliability).
 
-# "But AI researchers already use human ratings for these things"
+![](https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg)
+Hey look you already learned the basics of psychometrics!
 
-The tl;dr is AI researcher are extremely intelligent people, and their papers make my head hurt for me being dumber than they are. However, they are not psychometricians, and so their way of rating story quality sucks big time. These measures will not help us get better smut stories. Getting usable data from human raters require you to understand how they approach stories, and building your scale based on real data.
+I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
 
-Here is the thing - measuring a complex concept like "story fluency" or "coherence" with a single question is terrible. If you are _really_ interested in why, [this article](https://link.springer.com/article/10.1007/s11747-011-0300-3), for example.
+# Method
+For this study 324 people rated one a randomly selected story from a set of 320 stories on various questions.
+Everyone who took part in the story first read a story generated with Euterpe (30 generations - approx. 5 minute reading time) and then rated the stories on 73 questions.
 
-But in a nutshell: The measures commonly used by AI researchers for rating stories by humans are not great. Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of using scales with only one item. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean is very questionable). The fact that none of the commonly used items did go through any preliminary testing to see if they work well, probably makes the whole issue even worse. Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence and whatever, does not mean that the average human actually thinks or perceives these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale. Otherwise, you think you are measuring one thing, but you are really just measuring a bunch of nonsense. I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated...go figure.
+## Question Set
+I drafted a set of 73 _potential_ questions. These are way more questions than we need, but out of experience I expected to throw away 50% of the questions or more because they turn out to not be useful for various reasons. That is part of the point of the study - to figure out which questions actually work by looking how people actually rate these questions.
 
-# So what will you do with this data?
+Questions were taken from existing research, drafted by me or ...Sigurd. I categorzied them into 7 theoretical aspects: Cohesion, Consistent Characterizations, Creativity, General Story quality, Repetitiveness, Style, Pacing. 
 
-Once we hit 300 responses, I will close the survey and post the data on GitHub and post the link in here (data will be under a CC BY-SA 4.0 license). So everyone that wants to have a go at poking at the data can do so. Once I get around to it, I will try to analyze which items belong together and if I can make sense of that structure (doing an exploratory factor analysis). Expect that to take a bit of time. Based on that, I will propose a scale based on psychometric best practices for rating properties of stories. The results and the scale will also be posted on GitHub (again under CC BY-SA 4.0 license). I might at some other point try to confirm that scale with extra data for some fine-tuning (running a confirmatory factor analysis), but the scale should already be fine to use at that point. So if anyone wants to go ahead and do an actual study on the effect of Top-A-Sampling/Randomness-Settings/Token-Biases/Filling-the-lorebook-with-goose-memes on story quality will have a high-quality instrument to do so.
+<details>
+<summary>For more details on the questions click here</summary>
+
+Theorized Story Aspect | Number of Questions | Source(s) | Questions kept for final version AISS
+- | - | - | -
+Cohesion | 12 | [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf) (2)\[Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf) (8)\Own (2) | 4
+
+</details>
+
+
+## Raters
+People rating the stories were recruited in two ways (roughly 50/50):
+* Asking people on the NAI and AIM discord as well as the NAI Reddit to participate _(if you helped make this happen by taking part - big hug and thank you!)_
+* Recruiting participants from panels for academic research (SurveySwap.io and SurveyCircle.com)
+
+## Story Set
+Using [`nrt`](https://github.com/wbrown/novelai-research-tool), stories were generated by giving Euterpe a short prompt to establish the genre (High Fantasy, Hard Sci-Fi, Historical Romance or Horror). Euterpe ran through 30 generations with one of 8 default presets. This included every default preset except for ProWriter (was not a default preset when I sampled the stories) and Moonlit Chronicler (top-A sampling wasn't supported by `nrt` yet). The result were 320 stories (40 per preset) that would take about 5 minutes to read through.
+
+<details>
+<summary>For more details on the stories click here</summary>
+
+### Memory/Prompt Pairs Used to Generate the Data
+
+| Label | Memory | Prompt |
+|---|---|---|
+| **Hard Sci-Fi** | \[ Author: ; Tags: ; Genre: Hard Sci-fi \] | "I have a message for you from the president,\" said Dr. Sato, handing over an envelope to me. "He's asking that we meet with him at his office this afternoon." I took it and thanked her before walking out of my apartment building into the bright sun. It was already noon on Mars—the longest day in the year here on the planet. |
+| **High Fantasy** | \[ Author: ; Tags: ; Genre: High Fantasy \] | The sun was high in the sky when they arrived at their destination. The valley of the River Tethys flowed into a wide, shallow lake surrounded by mountains on all sides. A small village sat along its shores with two towers standing guard over it from either side like sentinels. It looked to be deserted but for some smoke rising up out of chimneys and the occasional bird flying overhead or flitting through trees. |
+| **Historical Romance** | \[ Author: ; Tags: ; Genre: Historical Romance \] | The first time he saw her, the sight of her was like a slap across his face. She'd come into the tavern where he worked and sat at one of the tables in front of him. |
+| **Horror** | \[ Author: ; Tags: ; Genre: Horror \] | I woke up to hear knocking on glass. At first, I thought it was the window until I heard it come from the mirror again. I got out of bed and walked over to the mirror. When I looked into it, there was a face looking back at me. |
+
+### Specifications of the Generation Settings
+| label | Temperature | max_length | min_length | top_k | top_p | top_a | tail_free_sampling | repetition_penalty | repetition_penalty_range | repetition_penalty_slope | repetition_penalty_frequency | repetition_penalty_presence | order |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Ace of Spade (14/02/2022) | 1.15 | 40 | 1 | 0 | 0.95 | 1 | 0.8 | 2.75 | 2048 | 7.02 | 0 | 0 | TFS, Top-p, Top-k, Temperature |
+| All-Nighter (14/02/2022) | 1.33 | 40 | 1 | 13 | 1 | 1 | 0.836 | 2.366 | 400 | 0.33 | 0.01 | 0 | TFS, Top-p, Top-k, Temperature |
+| Basic Coherence (14/02/2022) | 0.585 | 40 | 1 | 0 | 1 | 1 | 0.87 | 3.05 | 2048 | 0.33 | 0 | 0 | Temperature, Top-k, Top-p, TFS |
+| Fandango (14/02/2022) | 0.86 | 40 | 1 | 20 | 0.95 | 1 | 1 | 2.25 | 2048 | 0.09 | 0 | 0 | Top-p, Top-k, TFS, Temperature |
+| Genesis (14/02/2022) |  0.63 | 40 | 1 | 0 | 0.975 | 1 | 0.975 | 2.975 | 2048 | 0.09 | 0 | 0 | Top-p, Top-k, TFS, Temperature |
+| Low Rider (14/02/2022) |  0.94 | 40 | 1 | 12 | 1 | 1 | 0.94 | 2.66 | 2048 | 0.18 | 0.013 | 0 | Top-p, Top-k, TFS, Temperature |
+| Morpho (14/02/2022) | 0.6889 | 40 | 1 | 0 | 1 | 1 | 1 | 1 | 2048 | 0 | 0.1 | 0 | Temperature, Top-k, Top-p, TFS |
+| Ouroboros (14/02/2022) | 1.07 | 40 | 1 | 264 | 1 | 1 | 0.925 | 2.165 | 404 | 0.84 | 0 | 0 | Top-k, Temperature, TFS, Top-p |
+
+</details>
+
+The full set of stories can be downloaded [here](https://github.com/MWiechmann/transformer_story_scale/raw/main/study1_scale_construction/survey/NAI_story_data/NAI_story_data_for_qualtrics.csv).
+
+# Results Summary
+...
