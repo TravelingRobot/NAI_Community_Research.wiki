@@ -2,7 +2,7 @@
 
 A summary of the findings will appear here soon...
 
-If you want to poke at the data yourself, you can access the data [here]()
+If you want to poke at the data yourself, you can access the data [here](https://github.com/MWiechmann/transformer_story_scale/tree/main/study1_scale_construction/data)
 
 ***
 # Draft of Study Summary (unfinished)
