@@ -8,7 +8,7 @@ If you want to poke at the data yourself, you can access the data [here](https:/
 # Draft of Study Summary (unfinished)
 
 # Goal
-To build a solid scale for human ratings of AI-generated stories, according to [best psychometric practices](https://www.frontiersin.org/articles/10.3389/fpubh.2018.00149/full). Because AI research does not have one yet.
+To build a solid scale for human ratings of AI-generated stories, according to [best psychometric practices](https://www.frontiersin.org/articles/10.3389/fpubh.2018.00149/full). Why? Because AI research does not have one yet.
 
 Because I am uncreative, I call the resulting questionnaire the AI Story Scale, **AISS** for short.
 
