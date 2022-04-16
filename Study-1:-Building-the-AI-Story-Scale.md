@@ -60,7 +60,7 @@ Creativity | 12 | Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pd
 General Story quality | 8 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (2)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (3)<br />Own (3) | 2<br />(1 from [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf), 1 own)
 Repetitiveness | 12 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (1)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (1)<br />Own (10) | 4<br />(1 from [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf), 1 from [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf), 2 own)
 Style | 12 | [Purdy et al., 2018](https://www.cc.gatech.edu/~riedl/pubs/purdy-aiide18.pdf) (1)<br />Inspired by [DeLucia, Mueller & Li, 2021](https://arxiv.org/pdf/2010.07375.pdf) (1)<br />Own (10) | 2<br />(both own)
-Pace | 9 | Own | 2
+Pace | 9 | Own | 3
 
 _Note: The final story aspect of questions that were kept did not always agree with the theorized story aspect._
 
