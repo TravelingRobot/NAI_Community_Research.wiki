@@ -118,3 +118,6 @@ Using statistical analysis, I extraced what factors are sufficient to explain th
 After establising the story aspects, I looked at what items would actually be useful to measure each story aspect. I only kept questions that measured one story aspect _well_, and _only_ one story aspect. This resulted in a questionnaire that is optimized to measure the aspects listed above: The AISS-v1.
 
 The AISS-v1 is currently the only questionnaire for rating AI stories based on empirical analysis. It should provide a robust instrument to understand how different models and settings influence how people experience the resulting story output. The current version of the AISS can be found [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/The-AI-Story-Scale).
+
+## Impact of Presets
+...
