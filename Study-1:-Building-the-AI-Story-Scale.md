@@ -44,7 +44,7 @@ Questions were taken from existing research, drafted by me or ...Sigurd. I categ
 
 Theorized Story Aspect | Number of Questions | Source(s) | Questions kept for final version AISS
 -|-|-|-
-Cohesion | 12 | [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf) (2)<br />[Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf) (8)<br />Own (2) | 4
+Cohesion | 12 | [Narrative Engagement Scale](http://hypermedia468.pbworks.com/w/file/fetch/80687372/measuring%20narrative%20engagement.pdf) (2)<br />[Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf) (8)<br />Own (2) | 4<br />(All from [Tambwekar et al., 2019](https://arxiv.org/pdf/1809.10736.pdf))
 
 </details>
 
