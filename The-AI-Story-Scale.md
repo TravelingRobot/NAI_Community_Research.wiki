@@ -8,10 +8,10 @@ The AISS measures the following story aspects:
 * **Creativity**: Does the story feel innovative, original and exciting? Also clusters together with the perceptions of quality and enjoyability as well as complexity of writing. (higher = more creative)
 * **Avoiding Repetition**: Does the story avoid repetitions of elements? (higher = less repetitive)
 * **Pace**: Does nothing ever happen, or do things happen with a fast pace? (higher = faster pace)
-* **Consistent Characterization**:  Are characters described in a consistent way with no descriptions? (higher = more consistency)
+* **Consistent Characterization**:  Are characters described consistently, with no contradictions? (higher = more consistency)
 
 _Note: The questions are sorted by the story aspect that they measure. For an actual study, however, it is recommended to shuffle the order of the questions randomly.\
-Some questions are marked with (reverse). These questions measure the opposite of the story aspect and answers need to be reverse-coded for analysis (a score of 1 gets coded to 5, 2 gets coded to 4, etc.)_
+Some questions are marked with (reverse). These questions measure the opposite of the story aspect and answers need to be reverse-coded for analysis (a score of 1 gets coded as 5, 2 gets coded as 4, etc.)_
 
 ## Rating Points
 All questions below should be rated on the following scale:
