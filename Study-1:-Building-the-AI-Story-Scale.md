@@ -117,10 +117,17 @@ Using statistical analysis, I extraced what factors are sufficient to explain th
 ### AISS-v1
 After establising the story aspects, I looked at what items would actually be useful to measure each story aspect. I only kept questions that measured one story aspect _well_, and _only_ one story aspect. This resulted in a questionnaire that is optimized to measure the aspects listed above: The AISS-v1.
 
-The AISS-v1 is currently the only questionnaire for rating AI stories based on empirical analysis. It should provide a robust instrument to understand how different models and settings influence how people experience the resulting story output. The current version of the AISS can be found [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/The-AI-Story-Scale).
+The AISS-v1 is currently the only questionnaire for rating AI stories based on empirical analysis. It should provide a robust instrument to understand how different models and settings influence how people experience the resulting story output. The current version of the AISS can be found [here](https://github.com/MWiechmann/transformer_story_scale/tree/main/AISS).
 
 ## Differences Between Presets
-...
+I saved the scores for each story aspect from the analysis above. Then I used these scores to see if there are differences between the tested presets.
+
+The results of all analyses are summarized in the table below
+
+Preset | Performance during continuous story generation<br>(Without user intervention)
+:-|-:
+Genesis | Less coherent than the average<br>Less creative than the average
+... | ...
 
 ## Which Prompts are Easy or Hard for Euterpe?
 ...
