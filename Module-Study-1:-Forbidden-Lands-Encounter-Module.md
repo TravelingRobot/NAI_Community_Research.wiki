@@ -1,4 +1,11 @@
 _...or how far you can take measly 51 steps of training material and how I found out Euterpe has a thing for trolls..._
+
+# The TL;DR
+* For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
+* Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
+* For lower step amounts, adding more training steps will rapidly help lower the chance to get garbage output. After a while the effect of more training steps isn't so strong anymore, but more training steps might still improve the quality of individual outputs. The effect of more steps might just be weaker compared to lower step amounts.
+* Overtraining does at some point lead to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand just from the training data alone and needs careful observation.
+
 # Method
 ## Training material
 Material from [Forbidden Lands](https://freeleaguepublishing.com/en/games/forbidden-lands/), a Swedish open world dark fantasy TTRPG. Trained on the 42 random encounter from the gamemaster's guide. See [here](https://story-explorer.ai/index.php?view=article&id=132:forbidden-lands-random-encounters&catid=16) for the actual module and details.
@@ -184,9 +191,3 @@ _(Note: Here I again used a bias for the selected tokens to make sure that the t
 ![](https://github.com/TravelingRobot/NAI_Community_Research/blob/main/module_studies/fb_encounters/chance_chars.png)
 
 Based on this data I finally settled for the 1k module. It seems to strike a good balance for getting the type of output I want from this module while staying far enough away from overtraining and Euterpe going mad with some weird troll fetish.
-
-# The TL;DR
-* For generator modules with little training data, you might have to go quite a bit beyond 100% to get acceptable results.
-* Don't rely on the loss graph or loss value to decide on whether you used the right amount of steps
-* For lower step amounts, adding more training steps will rapidly help lower the chance to get garbage output. After a while the effect of more training steps isn't so strong anymore, but more training steps might still improve the quality of individual outputs. The effect of more steps might just be weaker compared to lower step amounts.
-* Overtraining does at some point lead to the model "obsessing" on certain topic areas. However, the aspects the model ends up fixating on seems to be an interaction of the module and the information already in the model (base training & fine-tune). The fetish you'll end up with can therefore not be predicted beforehand just from the training data alone and needs careful observation.
