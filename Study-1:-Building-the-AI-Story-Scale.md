@@ -122,6 +122,7 @@ The AISS-v1 is currently the only questionnaire for rating AI stories based on e
 ## Differences Between Presets
 I saved the scores for each story aspect from the analysis above. Then I used these scores to see if there are differences between the tested presets.
 
+### Overview of all Results for the Presets
 The results of all analyses are summarized in the table below
 
 Preset | Performance during continuous story generation<br>(Without user intervention)
@@ -133,8 +134,13 @@ All-Nighter | Wide range of possible outputs in terms of Coherence.<br>You'll ge
 Low Rider | Wide range of possible outputs in terms of Pace.<br />You'll get more stories with slow pace, but also more fast-paced ones.<br />(= High Variance)
 Morpho | Major issues with repetitions<br />Low pace (possibly due to repetitions)
 
-The following graph shows the performance of the presets for continous story generation on the 5 story aspects. A value of 0 represents the expected average over all presets.
+### Differences in Average Performance
+The following graph shows the performance of the presets for continous story generation on the 5 story aspects. A value of 0 represents the expected average over all presets. So bars that point downwards indicate performance below the average, bars that point far upwards indicate performance the averaage. Note that small deviations from average are probably just due to randomness. Differences that were significant are noted in the table above (only Genesis, Ace of Spade and Morpho showed significant differences).
+
 ![Graph of performance of the tested presets](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/graphs/gen_presets_preview.png?raw=true)
+
+### Differences in Consistency of Performance
+...
 
 ## Which Prompts are Easy or Hard for Euterpe?
 ...
