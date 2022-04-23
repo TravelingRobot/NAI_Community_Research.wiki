@@ -47,7 +47,7 @@ I regularly consult people on scale construction in my job, and I have never see
         * If you are looking for fast-paced stories, ride the retry button with **Low Rider**: You will get more outputs with low pace, but in exchange you also will see more fast-paced ones
 * An inspection of the settings of the presets gives some first insights to the impact of some settings
     * The overperformance of Ace of Spade on avoiding repetition suggests that high values on repetition penalty range seem more effective at controlling repetition. It might be worth experimenting more with a strong repetition penalty range.
-    * The behavior of All-Nighter suggests that high randomness does affect _average_ Coherence, but its _variance_. High randomness might lead to less consistency in the sense that more output will have weak coherence, in exchange for more outputs with strong coherence.  
+    * The behavior of All-Nighter suggests that high randomness does not affect _average_ Coherence, but its _variance_. High randomness might lead to less consistency in the sense that more output will have weak coherence, in exchange for more outputs with strong coherence.  
 
 # Method
 For this study, 324 people rated one randomly selected story from a set of 320 stories on various questions.
