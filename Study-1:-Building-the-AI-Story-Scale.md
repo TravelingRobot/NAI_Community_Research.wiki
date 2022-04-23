@@ -41,12 +41,12 @@ I regularly consult people on scale construction in my job, and I have never see
 * Data on those story aspects was also used to compare 8 of the 10 available presets for Euterpe (Moonlit and ProWriter could not be included for this study). Based on this analysis I would make the following recommendations:
     * Note that these recommendations are for long uninterrupted chains of story output with little user input. It is currently unclear if this advice also applies to users that steer the AI more heavily.
     * **Avoid Genesis** - it is less coherent than other choices with no known upside
-    * **Use Ace of Spade as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
+    * **Use Ace of Spades as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
     * _If you are willing to spam retry_, presets with low consistency can give you two more potential options:
         * If you want superior Coherence, stay up retrying with **All-Nighter**: You will have to sort out more incoherent outputs than usual, but will also get more strongly coherent ones as usual
         * If you are looking for fast-paced stories, ride the retry button with **Low Rider**: You will get more outputs with low pace, but in exchange you also will see more fast-paced ones
 * An inspection of the settings of the presets gives some first insights to the impact of some settings
-    * The overperformance of Ace of Spade on avoiding repetition suggests that high values on repetition penalty range seem more effective at controlling repetition. It might be worth experimenting more with a strong repetition penalty range.
+    * The overperformance of Ace of Spades on avoiding repetition suggests that high values on repetition penalty range seem more effective at controlling repetition. It might be worth experimenting more with a strong repetition penalty range.
     * The behavior of All-Nighter suggests that high randomness does not affect _average_ Coherence, but its _variance_. High randomness might lead to less consistency in the sense that more output will have weak coherence, in exchange for more outputs with strong coherence.  
 
 # Method
@@ -104,7 +104,7 @@ Using [`nrt`](https://github.com/wbrown/novelai-research-tool), stories were gen
 ### Specifications of the Generation Settings
 | label | Temperature | max_length | min_length | top_k | top_p | top_a | tail_free_sampling | repetition_penalty | repetition_penalty_range | repetition_penalty_slope | repetition_penalty_frequency | repetition_penalty_presence | order |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Ace of Spade (14/02/2022) | 1.15 | 40 | 1 | 0 | 0.95 | 1 | 0.8 | 2.75 | 2048 | 7.02 | 0 | 0 | TFS, Top-p, Top-k, Temperature |
+| Ace of Spades (14/02/2022) | 1.15 | 40 | 1 | 0 | 0.95 | 1 | 0.8 | 2.75 | 2048 | 7.02 | 0 | 0 | TFS, Top-p, Top-k, Temperature |
 | All-Nighter (14/02/2022) | 1.33 | 40 | 1 | 13 | 1 | 1 | 0.836 | 2.366 | 400 | 0.33 | 0.01 | 0 | TFS, Top-p, Top-k, Temperature |
 | Basic Coherence (14/02/2022) | 0.585 | 40 | 1 | 0 | 1 | 1 | 0.87 | 3.05 | 2048 | 0.33 | 0 | 0 | Temperature, Top-k, Top-p, TFS |
 | Fandango (14/02/2022) | 0.86 | 40 | 1 | 20 | 0.95 | 1 | 1 | 2.25 | 2048 | 0.09 | 0 | 0 | Top-p, Top-k, TFS, Temperature |
@@ -143,7 +143,7 @@ Preset | Performance during continuous story generation<br>(Without user interve
 :-|-:
 Genesis | Less coherent than the average 
 Basic Coherence<br>Ouroboros<br>Fandango | Solid - average on all story aspects
-Ace of Spade | Avoids repetitions better than the average
+Ace of Spades | Avoids repetitions better than the average
 All-Nighter | Wide range of possible outputs in terms of Coherence.<br>You'll get more incoherent outputs, but also more strongly coherent ones.<br>(= High variance)
 Low Rider | Wide range of possible outputs in terms of Pace.<br />You'll get more stories with slow pace, but also more fast-paced ones.<br />(= High variance)
 Morpho | Major issues with repetitions<br />Low pace (possibly due to repetitions), with a high consistency<br>Morpho will consistently generate stories with a low pace (= low variance)
@@ -161,14 +161,14 @@ A value of 0 represents the expected average over all presets. So bars that poin
 Note that small deviations from average are probably just due to randomness. The following differences were strong enough that we have statistical proof to assume that that these differences represent something real _(testing with alpha = .1)_:
 * **Genesis**: Less coherent than the average\
 _(stats with sum (deviation) contrast coding are b = -.31, adjusted p = .04))_
-* **Ace of Spade**: Less repetition than the average\
+* **Ace of Spades**: Less repetition than the average\
 _(b = .37, adjusted p = .01))_
 * **Morpho**: More repetitions than the average\
 _(b = .72, adjusted p < .001))_
 
 At least for continous story generation, I would therefore that you _do not use **Genesis**_. It seems to underperform on Coherence with no benefit. It is of course possible, that Genesis does well on some other aspect that was not measured, but it this point there is no proof for this.
 
-Based on these results, my recommendation for continous story generation would be to _use **Ace of Spade** as the default preset for continous story generation_. It does better at avoiding repetition than the rest. A possible caveat would be that it is unclear if Ace of Spade hurts memory or lorebook usage. However, Ace of Spades repetition penalty is not especially high (Genesis and Basic Coherence have higher rep pen). Instead it seems to benefit from its extremly high repetition penalty slope. So early parts of the context should not be affected much from rep pen, while later parts will be strongly affected. Since memory and lorebook is usually at the beginning of the story, Ace of Spade should actually penalize these _less_ than many other presets.
+Based on these results, my recommendation for continous story generation would be to _use **Ace of Spades** as the default preset for continous story generation_. It does better at avoiding repetition than the rest. A possible caveat would be that it is unclear if Ace of Spades hurts memory or lorebook usage. However, Ace of Spadess repetition penalty is not especially high (Genesis and Basic Coherence have higher rep pen). Instead it seems to benefit from its extremly high repetition penalty slope. So early parts of the context should not be affected much from rep pen, while later parts will be strongly affected. Since memory and lorebook is usually at the beginning of the story, Ace of Spades should actually penalize these _less_ than many other presets.
 
 **Morpho**'s lack of rep-pen really hurts its performance without user intervention. The story visible degrades the longer it continues with this preset. (Example outputs [here](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/excerpts/morpho.md). Arguably it was never intended to be used without user intervention. So _Morpho is not recommended_ for continous story generation. It might have its use to spice up single outputs, but there currently is no data on this.
 
@@ -229,7 +229,7 @@ First I should note some caveats though. This study compared output from contino
 
 With that out of the way, this is what I would take away as key recommendations from these findings:
 * **Avoid Genesis** - it is less coherent than other choices with no known upside
-* **Use Ace of Spade as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
+* **Use Ace of Spades as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
 * _If you are willing to spam retry_, presets with low consistency can give you two more potential options:
     * If you want superior Coherence, stay up retrying with **All-Nighter**: You will have to sort out more incoherent outputs than usual, but will also get more strongly coherent ones as usual
     * If you are looking for fast-paced stories, ride the retry button with **Low Rider**: You will get more outputs with low pace, but in exchange you also will see more fast-paced ones
@@ -237,7 +237,7 @@ With that out of the way, this is what I would take away as key recommendations 
 #### What settings seems to matter for the presets?
 Most presets combine many sampling methods in different order. There is very limited understanding of how these setting actually interact, so understanding why we see some differences between presets is a bit difficult. But let's make a stab at it anyway. We will start with stating some of the more obvious observations.
 
-First, a large part of how well a preset does, seems to be determined by how well it avoids repetition. Morpho unsurprisingly doesn't do well here, since it applies no rep pen at all. Arguably, keeping repetition at bay isn't even the goal of Morpho. But for continuous story generation, the amount of repetition just tanks Morpho's performance. Other presets apply a rep pen between 2.165 (Ouroboros) and 3.05 (Basic Coherence). In general, within this range there does not seem to be large differences when it comes to repetitions - these presets perform about the same on avoiding repetition, except for Ace of Spade. This one positive exception is noteworthy, however. Ace of Spade applies a relative extreme repetition penalty slope 7.02, while other presets stay well below 1.0. The fact that Ace of Spade seems more successful than other presets at avoiding repetitions with seemingly no downside suggests that it might be worth experimenting more with high values of rep pen slope.
+First, a large part of how well a preset does, seems to be determined by how well it avoids repetition. Morpho unsurprisingly doesn't do well here, since it applies no rep pen at all. Arguably, keeping repetition at bay isn't even the goal of Morpho. But for continuous story generation, the amount of repetition just tanks Morpho's performance. Other presets apply a rep pen between 2.165 (Ouroboros) and 3.05 (Basic Coherence). In general, within this range there does not seem to be large differences when it comes to repetitions - these presets perform about the same on avoiding repetition, except for Ace of Spades. This one positive exception is noteworthy, however. Ace of Spades applies a relative extreme repetition penalty slope 7.02, while other presets stay well below 1.0. The fact that Ace of Spades seems more successful than other presets at avoiding repetitions with seemingly no downside suggests that it might be worth experimenting more with high values of rep pen slope.
 
 Another preset that should be looked at more closely is Genesis. The default preset for Euterpe underperformed on Coherence, and it is not immediately obvious why it should. Genesis could be characterized as very light sampling with Nucleus and TFS (0.975 for both) combined with low randomness (0.63). _Something_ in that combo does not seem to work as intended, but it is unclear what exactly. Morpho comes somewhat close as a preset with no sampling and low randomness (0.6889), but surprisingly it does not show the same issues as Genesis. Morpho of course does not have any rep pen, while Genesis is relatively heavy on rep pen (2.975). So maybe low randomness combined with strong rep pen is somehow problematic? I have no clue why that should be the case, though...
 
