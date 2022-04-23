@@ -218,7 +218,7 @@ Morpho has a lower pace than average (see above), and seems to be very consisten
 #### Conclusion from Analysis of Consistency
 _None_ of the presets produce more coherent or more fast-paced stories on average than the rest. However, All-Nighter shows less consistency when it comes to Coherence, while Low Rider is less consistent about Pace. As long as you do not mind spamming retry, these properties of the presets could be utilized if you want more coherent or fast-paced output:
 * If you want strongly coherent outputs and are willing to retry a bunch, try All-Nighter. You'll have to deal with more nonsense outputs, but you'll also get more good ones in exchange.
-* If you want fast-paced stories and don't mind retrying slow outputs, try Low Rider. You will get more slow-paced output than usual, but in exchange you will also get more fast-paced ones.
+* If you want fast-paced stories and don't mind retrying slow-paced outputs, try Low Rider. You will get more slow-paced output than usual, but in exchange you will also get more fast-paced ones.
 
 </details>
 
