@@ -234,7 +234,9 @@ With that out of the way, this is what I would take away as key recommendations 
 #### What settings seems to matter for the presets?
 Most presets combine many different sampling methods in different order. There is very limited understanding of how these setting actually interact, so understanding why we see some of the differences between presets is a bit difficult. But let's make a stab at it anyway. We will start with stating some of the more obvious observations.
 
-First, a large part of how well a preset does seems to be how well it avoids repetition. Morpho unsuprisingly doesn't do well here, since it applies no rep pen at all. Arguably, keeping repetition at bay isn't even the goal of Morpho. But for continous story generation, the amount of repetition just tanks Morpho's performance.
+First, a large part of how well a preset does seems to be how well it avoids repetition. Morpho unsuprisingly doesn't do well here, since it applies no rep pen at all. Arguably, keeping repetition at bay isn't even the goal of Morpho. But for continous story generation, the amount of repetition just tanks Morpho's performance. Other presets apply a rep pen between 2.165 (Ouroboros) and 3.05 (Basic Coherence). In general within this range there does not seem to be large differences when it comes to repetitions - these presets perform about the same on avoiding repetition, except for Ace of Spade. This one positive excpetion is noteworthy, however. Ace of Spade applies a relative extreme repetition penealty slope 7.02, while other presets stay well below 1.0. The fact that Ace of Spade seems more sucessful than other presets at avoiding repetitions with seemingly no downside suggests that it might be worth experimenting more with high values of rep pen slope.
+
+Another preset that should be looked at more closely...
 
 ## Which Prompts are Easy or Hard for Euterpe?
 ...
