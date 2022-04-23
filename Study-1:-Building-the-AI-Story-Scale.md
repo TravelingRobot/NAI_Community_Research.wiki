@@ -134,6 +134,12 @@ All-Nighter | Wide range of possible outputs in terms of Coherence.<br>You'll ge
 Low Rider | Wide range of possible outputs in terms of Pace.<br />You'll get more stories with slow pace, but also more fast-paced ones.<br />(= High variance)
 Morpho | Major issues with repetitions<br />Low pace (possibly due to repetitions), with a high consistency<br>Morpho will consistently generate stories with a low pace (= low variance)
 
+### Recommendations
+This study compared output from continous story generation with no user input. So my recommendations are for users that want to use the AI in a similar way - long uninterrupted chains of story output with little user input. It _might_ apply to users that steer the AI more heavily, but it also might not. We do not have the data yet to see if those cases differ (I suspect they do not, but do not have the data to back that up).
+* Avoid Genesis - it is less coherent than other choices with no known upside
+* Use All-Nighter as your default preset. It avoids repetition very well and has no known downside.
+...
+
 ### Differences in Average Performance
 The following graph shows the performance of the presets for continous story generation on the 5 story aspects.
 
@@ -184,14 +190,24 @@ The result of this analysis was:
 So visualizing variance in a way that is easy to grasp is a bit tricky, but we will try a boxplot.
 _(Strictly speaking, boxplots don't visualize variance, but rather distance between percentiles. However, they are the easier to process than other visualizations and should get the point across best.)_
 
-For our purposes, the important thing to understand about the two graphs below is that the "box" in these graph represents the middle 50% of the data. So a narrow box means that most data is restricted to a narrow range. A long box means that values have a wider spread.
+Below are two graphs that compare the consistency of the relevant presets to the rest. For our purposes, the important thing to understand about the two graphs below is that the "box" in these graph represents the middle 50% of the data. So a narrow box means that most data is restricted to a narrow range. A long box means that values have a wider spread.
 
-#### Consistency of Coherence: All-Nighter Versus the Rest 
+#### Consistency of Coherence
 ![Boxplot for Coherence - All-Nighter vs Rest](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/graphs/box_coh.png?raw=true)
 
-As you can see, Basic Coherence produces output that is consistently about average Coherence. All-Nighter has about the same average, but outputs are much more varied. All-Nighter will give you more outputs that are incoherent nonsense, but you should also have a higher chance for the occasional stroke of genius and get something that is more coherent than usual.
+As you can see, All-Nighter has about the same average as the rest, but outputs are much more varied. All-Nighter will give you more outputs that are incoherent nonsense, but you should also have a higher chance for the occasional stroke of genius and get something that is more coherent than usual.
 
-So if you don't like retries, Basic Coherence might be the preset for you. However, if you don't mind spamming retry, All-Nighter might be interesting for you - you'll have to deal with more nonsense outputs, but you'll also get more good ones in exchange.
+#### Consistency of Pace
+![Boxplot for Pace- All-Nighter vs Rest](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/graphs/box_coh.png?raw=true)
+
+Low Rider has about average pace over all its stories, but the stories are much more varied in pace than usual. Low Rider will generate more stories with low pace, but also more fast-paced stories.
+
+Morpho has a lower pace than average (see above), and seems to be very consistent about generating stories with low pace.
+
+#### Conclusion from Analysis of Consistency
+_None_ of the presets produce more coherent or more fast-paced stories on average than the rest. However, All-Nighter shows less consistency when it comes to Coherence, while Low Rider is less consistent about Pace. As long as you do not mind spamming retry, these properties of the presets could be utilized if you want more coherent or fast-paced output:
+* If you want strongly coherent outputs and are willing to retry a bunch, try All-Nighter. You'll have to deal with more nonsense outputs, but you'll also get more good ones in exchange.
+* If you want fast-paced stories and don't mind retrying boring outputs, try Low Rider. You will get more slow-paced output than usual, but in exchange you will also get more fast-paced ones.
 
 ## Which Prompts are Easy or Hard for Euterpe?
 ...
