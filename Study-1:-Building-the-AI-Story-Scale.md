@@ -41,7 +41,7 @@ I regularly consult people on scale construction in my job, and I have never see
 * Data on those story aspects was also used to compare 8 of the 10 available presets for Euterpe (Moonlit and ProWriter could not be included for this study). Based on this analysis I would make the following recommendations:
     * Note that these recommendations are for long uninterrupted chains of story output with little user input. It is currently unclear if this advice also applies to users that steer the AI more heavily.
     * **Avoid Genesis** - it is less coherent than other choices with no known upside
-    * **Use All-Nighter as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
+    * **Use Ace of Spade as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
     * _If you are willing to spam retry_, presets with low consistency can give you two more potential options:
         * If you want superior Coherence, stay up retrying with **All-Nighter**: You will have to sort out more incoherent outputs than usual, but will also get more strongly coherent ones as usual
         * If you are looking for fast-paced stories, ride the retry button with **Low Rider**: You will get more outputs with low pace, but in exchange you also will see more fast-paced ones
@@ -168,7 +168,7 @@ _(b = .72, adjusted p < .001))_
 
 At least for continous story generation, I would therefore that you _do not use **Genesis**_. It seems to underperform on Coherence with no benefit. It is of course possible, that Genesis does well on some other aspect that was not measured, but it this point there is no proof for this.
 
-Based on these results, my recommendation for continous story generation would be to _use **All-Nighter** as the default preset for continous story generation_. It does better at avoiding repetition than the rest. A possible caveat would be that it is unclear if Ace of Spade hurts memory or lorebook usage. However, Ace of Spades repetition penalty is not especially high (Genesis and Basic Coherence have higher rep pen). Instead it seems to benefit from its extremly high repetition penalty slope. So early parts of the context should not be affected much from rep pen, while later parts will be strongly affected. Since memory and lorebook is usually at the beginning of the story, Ace of Spade should actually penalize these _less_ than many other presets.
+Based on these results, my recommendation for continous story generation would be to _use **Ace of Spade** as the default preset for continous story generation_. It does better at avoiding repetition than the rest. A possible caveat would be that it is unclear if Ace of Spade hurts memory or lorebook usage. However, Ace of Spades repetition penalty is not especially high (Genesis and Basic Coherence have higher rep pen). Instead it seems to benefit from its extremly high repetition penalty slope. So early parts of the context should not be affected much from rep pen, while later parts will be strongly affected. Since memory and lorebook is usually at the beginning of the story, Ace of Spade should actually penalize these _less_ than many other presets.
 
 **Morpho**'s lack of rep-pen really hurts its performance without user intervention. The story visible degrades the longer it continues with this preset. (Example outputs [here](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/excerpts/morpho.md). Arguably it was never intended to be used without user intervention. So _Morpho is not recommended_ for continous story generation. It might have its use to spice up single outputs, but there currently is no data on this.
 
@@ -229,7 +229,7 @@ First I should note some caveats though. This study compared output from contino
 
 With that out of the way, this is what I would take away as key recommendations from these findings:
 * **Avoid Genesis** - it is less coherent than other choices with no known upside
-* **Use All-Nighter as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
+* **Use Ace of Spade as your default preset**. It avoids repetition better than the the other tested presets and has no known downside.
 * _If you are willing to spam retry_, presets with low consistency can give you two more potential options:
     * If you want superior Coherence, stay up retrying with **All-Nighter**: You will have to sort out more incoherent outputs than usual, but will also get more strongly coherent ones as usual
     * If you are looking for fast-paced stories, ride the retry button with **Low Rider**: You will get more outputs with low pace, but in exchange you also will see more fast-paced ones
