@@ -137,8 +137,10 @@ Morpho | Major issues with repetitions<br />Low pace (possibly due to repetition
 ### Recommendations
 This study compared output from continous story generation with no user input. So my recommendations are for users that want to use the AI in a similar way - long uninterrupted chains of story output with little user input. It _might_ apply to users that steer the AI more heavily, but it also might not. We do not have the data yet to see if those cases differ (I suspect they do not, but do not have the data to back that up).
 * Avoid Genesis - it is less coherent than other choices with no known upside
-* Use All-Nighter as your default preset. It avoids repetition very well and has no known downside.
-...
+* Use All-Nighter as your default preset. It avoids repetition better than the the other tested presets and has no known downside.
+* If you are willing to spam retry, presets with low consistency can give you two more potential options:
+    * If you want superior Coherence, stay up retrying with All-Nighter: You will have to sort out more incoherent outputs than usual, but will also get more strongly coherent ones as usual
+    * If you are looking for fast-paced stories, ride the retry button with Low Rider: You will get more outputs with low pace, but in exchange you also will see more fast-paced ones
 
 ### Differences in Average Performance
 The following graph shows the performance of the presets for continous story generation on the 5 story aspects.
