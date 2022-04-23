@@ -35,6 +35,10 @@ I regularly consult people on scale construction in my job, and I have never see
 
 </details>
 
+# The TL; DR
+* This story revealed that ratings of AI-generated stories people can be summarized with 5 story aspects: Coherence, Creativity, Avoiding Repetition, Pace and Consistent Characterization
+* ...
+
 # Method
 For this study, 324 people rated one randomly selected story from a set of 320 stories on various questions.
 Everyone who took part in the story first read a story generated with Euterpe (30 generations - approx. 5 minute reading time) and then rated the stories on 73 questions.
