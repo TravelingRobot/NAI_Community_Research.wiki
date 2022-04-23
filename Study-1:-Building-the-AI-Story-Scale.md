@@ -126,8 +126,15 @@ The results of all analyses are summarized in the table below
 
 Preset | Performance during continuous story generation<br>(Without user intervention)
 :-|-:
-Genesis | Less coherent than the average<br>Less creative than the average
-... | ...
+Genesis | Less coherent than the average<br>Slightly less creative than the average
+Basic Coherence<br>Ouroboros<br>Fandango | Solid - average on all story aspects
+Ace of Spade | Avoids repetitions better than the average
+All-Nighter | Wide range of possible outputs in terms of Coherence.<br>You'll get more incoherent outputs, but also more strongly coherent ones.<br>(= High Variance)
+Low Rider | Wide range of possible outputs in terms of Pace.<br />You'll get more stories with slow pace, but also more fast-paced ones.<br />(= High Variance)
+Morpho | Major issues with repetitions<br />Low pace (possibly due to repetitions)
+
+The following graph shows the performance of the presets for continous story generation on the 5 story aspects. A value of 0 represents the expected average over all presets.
+![Graph of performance of the tested presets](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/graphs/gen_presets_preview.png?raw=true)
 
 ## Which Prompts are Easy or Hard for Euterpe?
 ...
