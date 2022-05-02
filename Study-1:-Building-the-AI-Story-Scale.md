@@ -25,13 +25,13 @@ Here is the thing – measuring a complex concept like "fluency" or "interesting
 
 But in a nutshell: The measures commonly used by AI researchers for rating stories frequently have serious weakness and would not probably not pass review in fields focussed on measuring human attitudes and opinions. Even if you happen to ask well-written questions (some are not, though), results will still be unreliable and have low predictability. That is just the fate of measuring complex, multi-faceted concepts with a single question. Single-Item measures are also terrible for many types of statistical analyses (even just reporting things like the mean or correlation is dubious). The fact that none of the commonly used questions did go through any preliminary testing to see if they work well, probably makes the whole issue even worse.
 
-Furthermore, just because your theory says that the deciding aspects of AI generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually considers these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale! Otherwise, you might happen to think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low _validity_). Or you are measuring the thing you want to measure, but you picked questions that are so unprecise to be basically worthless (called low _reliability_).
+Furthermore, just because your theory says that the deciding aspects of AI-generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually considers these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale! Otherwise, you might happen to think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low _validity_). Or you are measuring the thing you want to measure, but you picked questions that are so imprecise to be basically worthless (called low _reliability_).
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg" alt="loss graph" width="400"/>
 
-_Hey look, you already learned the basics of psychometrics!_
+_Hey, look, you already learned the basics of psychometrics!_
 
-I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated and so are their answers on questionnaires...go figure.
+I regularly consult people on scale construction in my job, and I have never seen a purely theoretical scale survive real-world data. Humans are complicated…go figure.
 
 </details>
 
