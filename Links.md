@@ -11,6 +11,7 @@
 [Official Patreon](https://patreon.com/novelai)
 
 # FAQ & Guides
+[Lorebook Guide by pume_](https://rentry.org/lorebook-guide)\
 [4Chan NAI FAQ](https://rentry.org/aids-FAQ#novelai)\
 [4Chan List of Writing Resources](https://rentry.org/Writing-Resources-and-Other-Things)\
 [4Chan: Story Parameters (Guide on A/N)](https://rentry.org/story-params)\
