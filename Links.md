@@ -16,7 +16,7 @@
 [4Chan: List of Writing Resources](https://rentry.org/Writing-Resources-and-Other-Things)\
 [4Chan: Story Parameters (Guide on A/N)](https://rentry.org/story-params)\
 [4Chan: Modguide](https://rentry.org/modguide)\
-[4chan: SoloRPG with NAI](https://rentry.org/SoloAI)
+[4chan: SoloRPG with NAI](https://rentry.org/SoloAI)\
 [SGreen's guide on SoloRPG with Fate rules as a lorebook (just import the png in NAI)](https://cdn.discordapp.com/attachments/907704880456663110/910915483602124840/FATE.png)
 
 # AI Content Sharing (Scenarios, Modules, Generator Settings...)
