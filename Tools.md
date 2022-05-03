@@ -3,6 +3,10 @@ NovelAI's own [tokenizer tool](https://novelai.net/tokenizer) let's you see dire
 
 (Tokens are how the AI processes the text. Read more about tokens [on the NAI wiki](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens); thanks to ShinCore for bringing the OpenAI tool to my attention!)
 
+# Bran's aid-cross-compat-tool
+> allows converting of ai dungeon content to novelai .scenario and vice versa. also known as AIDCCT/AID-CCT/it's not AIDCAT please don't get them mixed up
+Find it [here](https://github.com/Branleaf/aid-cross-compat-tool)
+
 # Unofficial NovelAI APK For Android
 > This is a simple webview app to make it easier to use Novel AI on a Android phone.\
 > This should work for Android from version 4.4.4.
