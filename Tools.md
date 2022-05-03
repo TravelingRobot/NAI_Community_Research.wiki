@@ -21,6 +21,10 @@ These tools can be used to clean text data for your own modules. In general it i
 
 The UKB has an [excellent list](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules#Recommended_Dataset_Tools) of these as part of an [excellent guide](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules) for custom module training.
 
+## Datesetting Tool for ao3 Stories
+> Convert any ao3 story to a module with a single click of a button
+Find it [here](https://pume-p.github.io/ao3-datasetting/).
+
 # APIs
 ## novelai-api
 > Python API for the NovelAI REST API
