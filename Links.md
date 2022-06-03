@@ -12,7 +12,8 @@
 
 # FAQ & Guides
 [Lorebook Guide by pume_](https://rentry.org/lorebook-guide)\
-[Memory Guide pume_](https://rentry.org/memory-guide)\
+[Memory Guide by pume_](https://rentry.org/memory-guide)\
+[Co-Writing Guide by pume_](https://rentry.org/co-writing-guide)\
 [4Chan: NAI FAQ](https://rentry.org/aids-FAQ#novelai)\
 [4Chan: List of Writing Resources](https://rentry.org/Writing-Resources-and-Other-Things)\
 [4Chan: Modguide](https://rentry.org/modguide)\
