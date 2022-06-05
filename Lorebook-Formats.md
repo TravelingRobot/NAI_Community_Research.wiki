@@ -1,3 +1,8 @@
+# This page ist outdated!
+**The research notes in here concern the Sigurd model. Do not apply anything in here to newer models (e.g. Euterpe or Krake).**
+
+For Euterpe and Krake there is a [guide by pume_](https://rentry.org/lorebook-guide) that describes current best practices (which is either write in full prose or use the Attribute Method).
+
 # Table of Contents
 [For new users (the tl;dr)](#the-tl-dr)\
 [General Notes](#general-notes)\
