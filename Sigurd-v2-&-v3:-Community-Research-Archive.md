@@ -27,7 +27,6 @@ Lorebook\
 Methods for the Prompt\
 &nbsp;&nbsp;&nbsp;&nbsp;[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)
 
-[Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
 ### ShinCore Research (Sigurd V3)
 [Current Research Topics](https://github.com/TravellingRobot/NAI_Community_Research/wiki/SHINCORE-CURRENT-RESEARCH)
 
