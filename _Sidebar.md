@@ -11,6 +11,9 @@
 ## Modules
 [Study 1: Forbidden Lands and Euterpe's Troll Fetish](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Module-Study-1:-Forbidden-Lands-Encounter-Module)
 
+## Lorebook
+[Regex Magic for Lorebook Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lorebook-Keys)\
+
 # The Archive
 [Sigurd v2 & v3: Community Research Archive](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Sigurd-v2-&-v3:-Community-Research-Archive)
 
