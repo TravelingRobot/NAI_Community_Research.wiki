@@ -1,3 +1,8 @@
+# This page is outdated!
+**The research notes in here concern the Sigurd model. You are welcome to experiment with the ideas here, but it is unclear if this applies to newer models (e.g. Euterpe or Krake).**
+
+The current (May 2022) consensus is that positioning matters far less for Euterpe and Krake because both models are good at pulling information from the beginning of the context. That being said, a logical order of your information in context (say for example concepts first, then places, then characters) might help. But this is just speculation - not much research has been done on positioning entries.
+
 # Table of Contents
 [The Scaffold: Foundations](#foundations)\
 [Explanation of the 2 Author's Notes](#authors-note)\
