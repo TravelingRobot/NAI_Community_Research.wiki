@@ -25,7 +25,6 @@ Lorebook\
 &nbsp;&nbsp;&nbsp;&nbsp;[Keyword Databases](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Keyword-Databases)
 
 Methods for the Prompt\
-&nbsp;&nbsp;&nbsp;&nbsp;[Scene Separation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Separating-Scenes)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Stage Instructions](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Stage-Instructions-for-v3)
 
 [Testing Results/Data](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Testing-Results)
