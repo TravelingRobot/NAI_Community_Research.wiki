@@ -1,3 +1,8 @@
+# This page is outdated!
+**The research notes in here concern the Sigurd model. Do not apply anything in here to newer models (e.g. Euterpe or Krake).**
+
+For Euterpe and Krake there is a [guide by pume_](https://rentry.org/memory-guide) that describes current best practices for memory (an important note is that you want to use the ideas discovered here in Memory, *not* in Author's Note).
+
 # Introduction
 Think of `Tags` as the theme(s) of the story. Initial testing suggests that the `Tags` attribute is mostly useful to tell Sigurd "these topics/character types/things should come up in the story". `Tags` seems to be *very* flexible and can work with a wide array of __noun__ keywords. (TravelingRobot)
 # Uncategorized
