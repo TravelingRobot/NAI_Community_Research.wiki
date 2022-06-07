@@ -7,7 +7,6 @@ I think the most useful use of this archive should be to serve as inspiration fo
 # Findings for Sigurd v2
 [Lorebook Formats](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Lorebook-Formats)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Format Testing Results](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Format-testing-results)\
-[Regex Magic for Lorebook Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lorebook-Keys)\
 [Positioning Entries: The Scaffold](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Positioning-Entries:-The-Scaffold)\
 [Author's Note](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Author's-Note)\
 [Director instructions to the AI](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Director-Instructions)\
