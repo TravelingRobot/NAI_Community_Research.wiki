@@ -14,6 +14,10 @@
 ## Lorebook
 [Regex Magic for Lorebook Keys](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Regex-Magic-for-Lorebook-Keys)
 
+# Steering the Prompt
+(not much here yet)\
+[Scene Separation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Separating-Scenes)
+
 # The Archive
 [Sigurd v2 & v3: Community Research Archive](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Sigurd-v2-&-v3:-Community-Research-Archive)
 
