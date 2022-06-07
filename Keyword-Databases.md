@@ -1,3 +1,9 @@
+# This page is outdated!
+**The research notes in here concern the Sigurd model. Do not apply anything in here to newer models (e.g. Euterpe or Krake).**
+
+For Euterpe and Krake there is a [guide by pume_](https://rentry.org/memory-guide) that describes current best practices for memory (an important note is that you want to use the ideas discovered here in Memory, *not* in Author's Note).
+
+# Introduction
 These lists contains a collection  of *potential* keywords. They have been collected by Cass using the [Tag Discovery Method](https://naidb.miraheze.org/wiki/Directing_AI_Generation#Tag_Discovery). Note that most keywords in this list have **not** been confirmed with further testing. So there might be a good chance that these keywords work as intended (since Sigurd came up with those), but they have not been tested yet. If you tried out a keyword from the list and can confirm that a keyword works, feel free to ping me (TravelingRobot) or in the community-research channel on  discord to let me know.
 
 # Regular Keyword Database - Unverified WIP
