@@ -163,7 +163,7 @@ _(Although, if you are interested in a full report of the analysis maybe better 
 
 This way I ended up with 8 questions for coherence, 7 for creativity, 3 for consistent characterization, 4 for pace and 3 for avoiding repetition. I used all of those for the analyses below.
 
-However, the difference in precision you get from 8 versus 6 questions should be minimal. And I would like to avoid unnecessarily long questionnaires. Guidelines for constructing questionnaires like this generally recommend 3-6 questions per domain for these reasons.
+However, the difference in precision you get from 8 versus 6 questions should be minimal. And I would like to avoid unnecessarily long questionnaires. [Guidelines for constructing questionnaires](https://ecommons.cornell.edu/bitstream/handle/1813/72304/Hinkin28_A_brief_tutorial_on_the_developmeny_of_measures_for_use_in_survey_Questionnaires_Post.pdf?sequence=1) like this generally recommend 4-6 questions per domain for these reasons.
 
 So I capped the number of questions per aspect to 6 for future studies. So the final [AISS v1](https://github.com/MWiechmann/ai_story_scale/blob/main/AISS/v1/aiss_v1.md) ends up with 6 questions for coherence, 6 for creativity, 3 for consistent characterization, 4 for pace and 3 for avoiding repetition - 22 questions total. This should take about 3 minutes or less to finish, so that should be fine for shorter studies.
     
@@ -190,7 +190,9 @@ Morpho | Major issues with repetitions<br />Low pace (possibly due to repetition
 ### Differences in Average Performance
 The following graph shows the performance of the presets for continous story generation on the 5 story aspects.
 
-A value of 0 represents the expected average over all presets. So bars that point downwards indicate performance below the average, bars that point upwards indicate performance above the averaage.
+A value of 0 represents the expected average over all presets. So bars that point downwards indicate performance below the average, bars that point upwards indicate performance above the average.
+    
+_(These results are corrected for differences between prompts. So if a genre got more "difficult" prompts by bad luck, this is corrected for in this graph)._
 
 ![Graph of performance of the tested presets](https://github.com/MWiechmann/transformer_story_scale/blob/main/study1_scale_construction/graphs/gen_presets_preview.png?raw=true)
 
@@ -275,6 +277,7 @@ Most presets combine many sampling methods in different order. There is very lim
     
 <details>
 <summary>Click here for a discussion of generation settings</summary>
+</br>
     
 We will start with stating some of the more obvious observations.
 
@@ -289,7 +292,48 @@ There is one last findings on presets that I am not quite sure what to make of: 
 </details>
 
 ## Which Prompts are Easy or Hard for Euterpe?
-...
+I generated the stories using 4 prompt/memory pairs (Hard SciFi / High Fantasy / Historical Romance / Horror). The AI was free-roaming, so quite a few stories did not adhere to these labels, but they should give a general direction ("Historical Romance" was basically never "Historic" for example). You can see the details of what each pair meant [here](#MemoryPrompt-Pairs-Used-to-Generate-the-Data).
 
+Similarly to the comparisions between presets above, I can also use the scores for each story aspect to get an idea on how well Euterpe performed on each prompt:
+    
+![graph differences story](https://github.com/MWiechmann/ai_story_scale/blob/main/study1_scale_construction/graphs/gen_prompts.png?raw=true)
+    
+A value of 0 represents the expected average over all prompts. So bars that point downwards indicate performance below the average, bars that point upwards indicate performance above the averaage.
+    
+_(These results are corrected for differences between presets. So if a genre got more "underperfoming" presets than others by pure chance, this is corrected for in this graph)._
+
+Just as for the analysis of the presets, small deviations from average are probably just due to randomness. The following differences were strong enough that we have statistical proof to assume that these differences represent something real _(testing with alpha = .1)_:
+
+- "High Fantasy" and "Hard SciFi" both produced stories that were a more coherent, had less repititions and a slower pace than the average
+- Additionally, "Hard Sci-Fi" produced story that were more creative and had more consistent characterizations than the average
+- "Horror" wasn't doing so well - Stories had more issues with low Coherence, low Creativity, inconsistent characterizations and more repetitions than the average. But hey, at least the pace was fast... 
+
+The fact that fantasy and science fiction stories are doing so well can probably be chalked up to the fact that the finetune dataset will have contained plenty of stories of this genre, so Euterpe is relatively familiar with them.
+
+The fact that horror is doing so badly without an extra module might be worth a closer look, though:
+
+<details>
+<summary>Click here for a closer look at the horror stories</summary>
+</br>
+
+The prompt for Horror was this:
+
+`I woke up to hear knocking on glass. At first, I thought it was the window until I heard it come from the mirror again. I got out of bed and walked over to the mirror. When I looked into it, there was a face looking back at me.`
+
+Two typical outputs are [here](https://github.com/MWiechmann/ai_story_scale/blob/main/study1_scale_construction/excerpts/horror.md)
+
+In both cases, it feels like Euterpe understood what things sound scary in theory. But she just throws them in with no sense of connection to the story.
+
+Just take the plot points from [excerpt 2](https://github.com/MWiechmann/ai_story_scale/blob/main/study1_scale_construction/excerpts/horror.md#excerpt-2-ace-of-spades):
+* Scary demon appears in mirror in bedroom
+* Police is called (police is super common with this prompt somehow)
+* They go up to bedroom to find the Sheriff lying there dead (?)
+* Protagonist floats up for some reasonn (?!)
+* Sheriff gets up as a monster and attacks the mom who is now suddenly his wife (?!?)
+* Protagonist floats downwards towards a light and finds himself reborn (?????)
+* Protagonist is now reborn, lives a good life and is fighting the devil... █▄▄ ███ █▄▄ █▄█▄█ █▄█ ▀█▀
+
+Well okay, that will ~~feel like Griffin~~ lead to low high pace and low coherence ratings, alright. We have lots of stuff happening, and taken for themselves, they are not necessarily out of place in a horror story. But they have no real connection to each other. One the one hand, this could just be fine-tune thing. There might not be enough horror stories in the fine-tune dataset for Euterpe to be any good at this. On the other hand, this type of prompt might just be confusing for language models in general: The horror comes in this prompt stems from something being "terribly wrong" - mirrors should not work like that. Language models should in most cases be trained to avoid selecting tokens that are "wrong" like that. In most stories we would want mirrors to show a reflection, not the face of a stranger. So in a way this prompt might be an uphill battle for most language models.
+    
 ## Are NAI Users "Different"?
 ...
