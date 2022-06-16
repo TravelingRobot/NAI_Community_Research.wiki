@@ -43,8 +43,8 @@ I regularly consult people on scale construction in my job, and I have never see
 
 # The TL; DR
 ## The AI Story Scale
-* This story revealed that ratings of AI-generated stories on the included questions can be summarized with 5 story aspects: Coherence, creativity, avoiding repetition, pace and consistent characterization
-* Based on the data gathered in this study, I distilled the most 22 useful questions about measure these story aspects with precision and efficiency. The result is [the AI Story Scale (AISS)](https://github.com/MWiechmann/transformer_story_scale/tree/main/AISS)
+* This story revealed that ratings of AI-generated stories on the 73 included questions can be summarized with 5 story aspects: Coherence, creativity, avoiding repetition, pace and consistent characterization
+* Based on the data gathered in this study, I distilled the most 22 useful questions to measure these story aspects with precision and efficiency. The result is [the AI Story Scale (AISS)](https://github.com/MWiechmann/transformer_story_scale/tree/main/AISS)
 ## Impact of Presets
 * I used the data on those story aspects to compare 8 of the 10 available presets for Euterpe (Moonlit and ProWriter could not be included for this study). Based on this analysis, I would make the following recommendations:
     * Note that _these recommendations are for long, uninterrupted chains of story output with little user input_. It is currently unclear if this advice also applies to users that steer the AI more heavily!
