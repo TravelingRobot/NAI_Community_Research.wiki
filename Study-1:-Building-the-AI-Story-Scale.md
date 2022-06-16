@@ -141,7 +141,7 @@ Using statistical analysis, I extracted what factors are sufficient to explain t
 * **Consistent Characterization**:  Are characters described consistently with no contradicting descriptions? (higher = more consistency)
 
 ### AISS-v1
-After establishing the story aspects, I looked at what items would actually be useful to measure each story aspect. I only kept questions that measured one story aspect _well_, and _only_ one story aspect. Many questions measured several things at once, and that is particularly useful for us. So, I sorted these questions out. This resulted in a questionnaire that is optimized to measure the aspects listed above: The [AISS-v1]((https://github.com/MWiechmann/transformer_story_scale/tree/main/AISS).
+After establishing the story aspects, I looked at what items would actually be useful to measure each story aspect. I only kept questions that measured one story aspect _well_, and _only_ one story aspect. Many questions measured several things at once, and that is particularly useful for us. So, I sorted these questions out. This resulted in a questionnaire that is optimized to measure the aspects listed above: The [AISS-v1](https://github.com/MWiechmann/transformer_story_scale/tree/main/AISS).
 
 The AISS-v1 is currently the only questionnaire for rating AI stories based on empirical analysis _(more precisely, based on exploratory factor analysis)_. It should provide a robust instrument to understand how different models and settings influence how people experience the resulting story output. The current version of the AISS can be found [here](https://github.com/MWiechmann/transformer_story_scale/tree/main/AISS).
 
