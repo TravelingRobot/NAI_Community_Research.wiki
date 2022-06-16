@@ -179,7 +179,7 @@ So, I capped the number of questions per aspect to 6 for future studies. So, the
 </details>
 
 ## Differences Between Presets
-I saved the scores for each story aspect from the analysis above _(component scores)_. I varied the presets to generate the stories (all Euterpe presets except for Moonlit and Pro-Writer). That means I can use this data to look at what kind of output each preset tends to generate.
+I saved the scores for each story aspect from the analysis above _(factor scores)_. I varied the presets to generate the stories (all Euterpe presets except for Moonlit and Pro-Writer). That means I can use this data to look at what kind of output each preset tends to generate.
 
 ### Overview of all Results for the Presets
 I summarized the results of all analyses on the presets in the table below
