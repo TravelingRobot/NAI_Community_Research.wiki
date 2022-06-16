@@ -132,6 +132,8 @@ The full dataset of all stories can be downloaded [here](https://github.com/MWie
 </details>
 
 # Results Summary
+Note: In some places, I added comments on the stats or statistical procedure in cursive parentheses _(like this)_. They are there for people with stats education, but you can feel free to just ignore those!
+
 ## Story Aspects
 Using statistical analysis, I extracted what factors are sufficient to explain the answers to the questions. The results were 5 story aspects. So, the ratings that were given can be best explained with 5 main story aspects. Those were:
 * **Coherence**: Does the story feel plausible, coherent and has a clear thread? (higher = more coherent)
