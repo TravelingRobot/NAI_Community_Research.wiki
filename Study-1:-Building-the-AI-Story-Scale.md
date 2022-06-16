@@ -1,22 +1,17 @@
 # Table of contents
 
-- [Goal](#goal)
-  - [Why do we need this anyway?](#why-do-we-need-this-anyway)
-  - [“But AI researchers already use human ratings for these things”](#but-ai-researchers-already-use-human-ratings-for-these-things)
-- [The TL; DR](#the-tl-dr)
-  - [The AI Story Scale](#the-ai-story-scale)
-  - [Impact of Presets](#impact-of-presets)
-  - [Speculations on Generation Settings](#speculations-on-generation-settings)
-- [Method](#method)
-  - [Question Set](#question-set)
-  - [Raters](#raters)
-  - [Story Set](#story-set)
-- [Results Summary](#results-summary)
-  - [Story Aspects](#story-aspects)
-  - [Differences Between Presets](#differences-between-presets)
-  - [Which Prompts are Easy or Hard for Euterpe?](#which-prompts-are-easy-or-hard-for-euterpe)
-  - [Are NAI Users “Different”?](#are-nai-users-different)
-- [That's all, folks (for now)!](#thats-all-folks-for-now)
+[Goal](#goal)\
+[The TL; DR](#the-tl-dr)\
+&nbsp;&nbsp;&nbsp;&nbsp;[The AI Story Scale](#the-ai-story-scale)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Impact of Presets](#impact-of-presets)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Speculations on Generation Settings](#speculations-on-generation-settings)\
+[Method](#method)\
+[Results Summary](#results-summary)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Story Aspects](#story-aspects)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Differences Between Presets](#differences-between-presets)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Which Prompts are Easy or Hard for Euterpe?](#which-prompts-are-easy-or-hard-for-euterpe)\
+&nbsp;&nbsp;&nbsp;&nbsp;[Are NAI Users “Different”?](#are-nai-users-different)\
+[That's all, folks (for now)!](#thats-all-folks-for-now)
 
 # Goal
 To build a solid scale for human ratings of AI-generated stories, according to [best psychometric practices](https://www.frontiersin.org/articles/10.3389/fpubh.2018.00149/full). Why? Because AI research does not have one yet.
