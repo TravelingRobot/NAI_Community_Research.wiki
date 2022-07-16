@@ -11,6 +11,7 @@ Find it [here](https://github.com/Branleaf/aid-cross-compat-tool)
 # Unofficial NovelAI APK For Android
 > This is a simple webview app to make it easier to use Novel AI on a Android phone.\
 > This should work for Android from version 4.4.4.
+
 [Link](https://github.com/AmazingGabriel16/novelai)
 
 # NovelAI Research Tool - `nrt`
