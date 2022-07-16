@@ -22,7 +22,7 @@
 
 # AI Content Sharing (Scenarios, Modules, Generator Settings...)
 [SGreens (Sharing and finding all things NAI!)](https://sgreens.net/)\
-[AI Prompts (Scenarios)](https://aiprompts.net/)
+
 ## 4Chan collections
 Usually well maintained and very up-to-date, but very much NSFW. You have been warned.
 
