@@ -15,7 +15,7 @@ Find it [here](https://github.com/Branleaf/aid-cross-compat-tool)
 [Link](https://github.com/AmazingGabriel16/novelai)
 
 # NovelAI Research Tool - `nrt`
-`nrt` was written by OccultSage and allows you to specify your testing parameters and then automatically generates a series of outputs for you. **Strongly** recommended for almost any type of sampling you want to do in NAI!. Read more about the tool and download it [here](https://github.com/wbrown/novelai-research-tool).
+`nrt` was written by OccultSage and allows you to specify your testing parameters and then automatically generates a series of outputs for you. **Strongly** recommended for almost any type of sampling you want to do in NAI! Read more about the tool and download it [here](https://github.com/wbrown/novelai-research-tool).
 
 ## nrt JSON Builder & Launcher (outdated)
 **Currently outdated - should still work, but does not support newer `nrt` features**
