@@ -1,7 +1,7 @@
 # Tokenizer Tools
 NovelAI's own [tokenizer tool](https://novelai.net/tokenizer) let's you see directly in the browser how things are tokenized. If you prefer, you could also use [The Ermela  tool](https://ermela.net/gpt-3-encoder/) or the [OpenAI tokenizer tool](https://beta.openai.com/tokenizer?view=bpe).
 
-(Tokens are how the AI processes the text. Read more about tokens [on the NAI wiki](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens); thanks to ShinCore for bringing the OpenAI tool to my attention!)
+(Tokens are how the AI processes the text. Read more about tokens [on the UKB](https://naidb.miraheze.org/wiki/Detailed_Concepts#Tokens); thanks to ShinCore for bringing the OpenAI tool to my attention!)
 
 # Bran's aid-cross-compat-tool
 > allows converting of ai dungeon content to novelai .scenario and vice versa. also known as AIDCCT/AID-CCT/it's not AIDCAT please don't get them mixed up
