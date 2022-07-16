@@ -24,7 +24,7 @@
 [SGreens (Sharing and finding all things NAI!)](https://sgreens.net/)
 
 ## 4Chan collections
-Usually well maintained and very up-to-date, but very much NSFW. You have been warned.
+Usually well maintained and very up-to-date, but also very much NSFW. You have been warned.
 
 [The Rent-Free Module Repository](https://aidsrentfree.github.io/modules/)\
 [/aids/ Lorebook Repository](https://rentry.co/lorebooks)\
