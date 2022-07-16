@@ -21,7 +21,7 @@
 [SGreen's guide on SoloRPG with Fate rules as a lorebook (just import the png in NAI)](https://cdn.discordapp.com/attachments/907704880456663110/910915483602124840/FATE.png)
 
 # AI Content Sharing (Scenarios, Modules, Generator Settings...)
-[SGreens (Sharing and finding all things NAI!)](https://sgreens.net/)\
+[SGreens (Sharing and finding all things NAI!)](https://sgreens.net/)
 
 ## 4Chan collections
 Usually well maintained and very up-to-date, but very much NSFW. You have been warned.
