@@ -11,6 +11,7 @@
 [Official Patreon](https://patreon.com/novelai)
 
 # FAQ & Guides
+[UKB: Steering the Narrative by placebomancer](https://naidb.miraheze.org/wiki/Directing_the_Narrative)\
 [Lorebook Guide by pume_](https://rentry.org/lorebook-guide)\
 [Memory Guide by pume_](https://rentry.org/memory-guide)\
 [Co-Writing Guide by pume_](https://rentry.org/co-writing-guide)\
