@@ -12,6 +12,7 @@
 
 # FAQ & Guides
 [UKB: Steering the Narrative by placebomancer](https://naidb.miraheze.org/wiki/Directing_the_Narrative)\
+_(All of the UKB is worth a read, but I keep directing people to this link specifically, so it gets its own separate shout-out here)_\
 [Lorebook Guide by pume_](https://rentry.org/lorebook-guide)\
 [Memory Guide by pume_](https://rentry.org/memory-guide)\
 [Co-Writing Guide by pume_](https://rentry.org/co-writing-guide)\
