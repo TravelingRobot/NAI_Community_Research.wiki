@@ -33,7 +33,7 @@ But in a nutshell: The measures commonly used by AI researchers for rating stori
 
 Furthermore, just because your theory says that the deciding aspects of AI-generated stories are fluency, relevancy, coherence or whatever, does not mean that the average human actually considers these categories when rating stories. The constructs used by human to assess stories might have a very different structure than your theory. Which is why you need to check your scale before you wreck your scale! Otherwise, you might happen to think you are measuring one thing, but you are really just measuring a bunch of nonsense (called low _validity_). Or you are measuring the thing you want to measure, but you picked questions that are so imprecise to be basically worthless (called low _reliability_).
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg" alt="loss graph" width="400"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Reliability_and_validity.svg" alt="loss graph" width="400"/></br>
 
 [© Nevit Dilmen](https://commons.wikimedia.org/wiki/File:Reliability_and_validity.svg)\
 _Hey, look, you already learned the basics of psychometrics!_
