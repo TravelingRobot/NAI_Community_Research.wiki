@@ -1,3 +1,8 @@
+# This page is outdated!
+**The research notes in here concern the Sigurd model. Do not apply anything in here to newer models (e.g. Euterpe or Krake).**
+
+For Euterpe and Krake there is a [guide by pume_](https://rentry.org/memory-guide) that describes current best practices for memory (an important note is that you want to use the ideas discovered here in Memory, *not* in Author's Note).
+
 # Introduction
 First of all, also take a look at [this page on the NAI knowledge base](https://naidb.miraheze.org/wiki/Directing_AI_Generation) about A/N categories.
 * Note on the list of keywords (TravellingRobot): Just because some keywords (like keywords for Authors, Genres, etc.) have good looking associations when using discovery methods, that does not necessarily mean that they do influence the *output* in the expected way. From some outputs I have seen it seems like Siggy gets genres, authors, tags or similar from Amazon reviews etc. So keywords discovered this way might not automatically translate into having an impact on Sigurd's writing style. Therefore I urge all researchers to not only explore if the AI has good looking associations for a specific keyword, but to **also test if this keyword actually influences output in the desired way**. If we ever want to produce useful lists of keywords for A/N instructions we **must** make sure these keywords actually *do* something meaningful with the output.
