@@ -17,6 +17,8 @@ _Be aware that we are playing around with truly cutting-edge tech here. Even aca
 
 _That said, regardless of whether they are 100% accurate or not, guides can be very helpful for learning the ropes or to learn about techniques the community or single users believe work. Usually, you shouldn't go drastically wrong by following their advice. Just don't blindly accept everything you're told, no matter how "official" something may sound. Keep an open mind, see what works for you and what doesn't, and please don't hesitate to experiment for yourself if that is something you enjoy (and tell us about your findings on the discord)!_
 
+[Write All The Things – How to use NovelAI: the basics](https://www.writeallthethings.com/how-to-use-novelai/)
+
 ## UKB
 _(Everything from the UKB is worth a read, but I keep directing people to these link specifically, so they get their own separate shout-out here)_\
 [UKB: Steering the Narrative by placebomancer](https://naidb.miraheze.org/wiki/Directing_the_Narrative)\
