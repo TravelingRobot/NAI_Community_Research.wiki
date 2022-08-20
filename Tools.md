@@ -62,3 +62,8 @@ Check out the tool [here](https://github.com/TaleirOfDeynai/NAI-Lore-Helper)
 > Here's another tool I just whipped up to help someone else extract data from Fallout wikia articles. I hope you can see how to make tools for your own extractions.
 
 Find it [here](https://rentry.co/qw3rx)
+
+# NAI-Chatbot by rosemash
+> This is a web server written in Lua that serves a web chatbot interface for use with NovelAI. It lets you talk to multiple concurrent AI chat partners at once, saving persistent chat memory to disk so you can resume your conversations on any device on your network.
+
+Find it [here](https://github.com/rosemash/nai-chatbot)
