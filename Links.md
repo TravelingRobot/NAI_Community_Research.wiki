@@ -20,6 +20,7 @@ _That said, regardless of whether they are 100% accurate or not, guides can be v
 ## UKB
 _(Everything from the UKB is worth a read, but I keep directing people to these link specifically, so they get their own separate shout-out here)_\
 [UKB: Steering the Narrative by placebomancer](https://naidb.miraheze.org/wiki/Directing_the_Narrative)\
+[UKB: Narrative Example Tutrial (technique for lorebook entries)](https://naidb.miraheze.org/wiki/Narrative_Example_Tutorial)\
 [UKB: Datasetting for AI Modules (how to clean your text files for custom modules)](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules)
 
 ## Pume_'s Guides
