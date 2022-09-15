@@ -40,7 +40,7 @@ _(Everything from the UKB is worth a read, but I keep directing people to these 
 [Write All The Things – How to use NovelAI: the basics](https://www.writeallthethings.com/how-to-use-novelai/)
 
 # AI Content Sharing (Scenarios, Modules, Generator Settings...)
-[SGreens (Sharing and finding all things NAI!)](https://sgreens.net/)
+[Story Explorer (Sharing and finding all things NAI!)](https://story-explorer.ai)
 
 ## 4Chan collections
 Usually well maintained and very up-to-date, but also very much NSFW. You have been warned.
