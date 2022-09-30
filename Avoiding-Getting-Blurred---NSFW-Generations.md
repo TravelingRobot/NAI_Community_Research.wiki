@@ -8,3 +8,6 @@ Now, it can very well happen that you realize that your seemingly innocuous prom
 _Disclaimer: This is based on personal observation and opinion. The following does not necessarily reflect the opinion of the NAI mod team._
 
 # Why Do My Generations Keep Getting Blurred / Generate NSFW?
+Think of Stable Diffusion / the image bot as a very talented artist… that is also a horny teenager. Any mention of terms that are even remotely related to nudity, and it might think of nothing else (especially if you keep adding up such keywords). Don't blame the poor AI, blame us humans for our training data…
+
+There are some specific keywords I see frequently used that can lead to problems:
