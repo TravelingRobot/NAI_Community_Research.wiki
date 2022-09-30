@@ -18,3 +18,6 @@ There are some specific keywords I see frequently used that can lead to problems
 ## Don't Make It think Of Naked Skin
 * `<color> skin` (`dark skin`, `pale skin`, etc): `skin` is associated with NSFW. `<color>-skinned` seems less of a problem (`fair-skinned`, `dark-skinned`, etc).
 * Some colors often used to describe skin colors are heavily associated with NSFW as well: `pale` and `ebony` for example. Use `fair` or instead of `pale` and `dark` or `black` instead of `ebony`.
+* Similar effects can happen with terms like `stockings`, `underwear`, `bikini`, `swimwear`, etc.
+
+## 
