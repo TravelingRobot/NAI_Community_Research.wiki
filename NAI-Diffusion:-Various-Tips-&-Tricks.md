@@ -1,4 +1,4 @@
-A few collected tips & tricks from myself and that I have seen floating around the NAI discord so far.
+A few collected tips & tricks from either myself or that I have seen floating around the NAI discord so far
 
 # Read The Docs!
 Really, [this](https://docs.novelai.net/) should be the first thing you look at if you haven't already. There are some gems in there.
