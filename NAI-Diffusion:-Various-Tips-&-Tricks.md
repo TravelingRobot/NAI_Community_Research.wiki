@@ -1,0 +1,49 @@
+A few collected tips & tricks from myself and that I have seen floating around the NAI discord so far.
+
+# Read The Docs!
+Really, [this](https://docs.novelai.net/) should be the first thing you look at if you haven't already. There are some gems in there.
+    
+# Use Tags!
+Danbooru is part of the training data for NAI diffusion. Which means you can use its _extensive_ tagging system to steer your generation. Proper usage of the tag system can give you _amazing_ abilities to get the image just the way you want it!
+
+I recommend browsing images on [safebooru (SFW version of danbooru)](https://safebooru.donmai.us/posts) to get a feel for how things are usually tagged. If you are interested in NSFW gens, browse [danbooru (NSFW, obviously)](https://safebooru.donmai.us/posts).
+
+The number of tags in the data can be a bit overwhelming, but [this overview](https://safebooru.donmai.us/wiki_pages/tag_groups) should help to give you an overview (link has no NSFW images, but still lists NSFW tags!). If you want to see image examples for NSFW tags as well [here](https://danbooru.donmai.us/wiki_pages/tag_groups) is the danbooru version.
+
+Not all tags will work. The more images there are for a tag, the better the chance the AI "gets it". Sometimes strengthening a tag with a few `{}` can help.
+
+Some obscure tags might work better on the full model, more common tags might work better on the curated one.
+
+Many of the tags are somewhat counter-intuitive. Make sure to read the wiki entry for a tag if there is one!
+        
+## Some Especially Useful Tags
+### Specify Number Of Characters
+* Specify the number of characters with [_\<n\>boy(s)_](https://safebooru.donmai.us/wiki_pages/1boy.html), [_\<n\>girl(s)_](https://safebooru.donmai.us/wiki_pages/1girl.html) and [_\<n\>other(s)_](https://safebooru.donmai.us/wiki_pages/1other.html). So for example `2boys, 1girl` (but more than 1 char in a scene remains tricky).
+* [`solo`](https://safebooru.donmai.us/wiki_pages/solo.html) combined with the tag `1boy`, `1girl` or `1other` if you want to make sure there is only one character in the image.
+* [`solo focus`](https://safebooru.donmai.us/wiki_pages/solo_focus.html) for putting one character in focus and the rest in the background (maybe `character focus` as well?)
+
+### Direct The Gaze
+* [`looking at viewer`](https://safebooru.donmai.us/wiki_pages/looking_at_viewer.html) to direct the character's gaze towards the viewer. More useful tags to direct the gaze [here](https://safebooru.donmai.us/wiki_pages/tag_group%3Aeyes_tags) (scroll down to "gaze").
+    
+### Specify General Composition
+* Plenty of useful tags for directing image composition [here](https://danbooru.donmai.us/wiki_pages/tag_group%3Aimage_composition) 
+* [`portrait`](https://safebooru.donmai.us/wiki_pages/portrait.html) to have an image focused on the face of a character (you might want [`cropped`](https://safebooru.donmai.us/wiki_pages/cropped.html) in _Unwanted Content_, too)
+    
+### Getting Non-Awful Anatomy
+* You can find good tags for your _Unwanted Content_ for avoiding weird anatomy if you clicking through a little bit on the wiki, starting with the tag [`bad anatomy`](https://safebooru.donmai.us/wiki_pages/bad_anatomy)
+* For example, these tags in _Unwanted Content_ should give you better hands: `bad hands, missing fingers, extra digit, fewer digits`
+    
+# Prompt Emojis For Giggles!
+As discovered by Zaltys you can prompt emojis!
+Example from Zaltys from the NAI discord:
+
+Prompt: `🌇🎆🎆🎆💑`
+
+<img src="https://cdn.discordapp.com/attachments/1026353970739941396/1026828346681741322/s-1312392669.png" width="200"/>
+
+_I have no idea why this should work!_ But apperently it does :shrug:.
+
+# SAVE (Yourself From Losing Your Gens)!
+Make sure to save, save, save! Your prompts and images are **lost** when you close the tab.
+
+I recommend installing a browser extension that caches your entries to text fields (I use [Typio Form Recovery](https://typiorecovery.github.io/)). That way, you at least should never lose a prompt.
