@@ -6,7 +6,7 @@ Really, [this](https://docs.novelai.net/) should be the first thing you look at 
 # Use Tags!
 Danbooru is part of the training data for NAI diffusion. Which means you can use its _extensive_ tagging system to steer your generation. Proper usage of the tag system can give you _amazing_ abilities to get the image just the way you want it!
 
-I recommend browsing images on [safebooru (SFW version of danbooru)](https://safebooru.donmai.us/posts) to get a feel for how things are usually tagged. If you are interested in NSFW gens, browse [danbooru (NSFW, obviously)](https://safebooru.donmai.us/posts).
+I recommend browsing images on [safebooru (SFW version of danbooru)](https://safebooru.donmai.us/posts) to get a feel for how things are usually tagged. If you are interested in NSFW gens, browse [danbooru (NSFW, obviously)](https://danbooru.donmai.us/posts).
 
 The number of tags in the data can be a bit overwhelming, but [this overview](https://safebooru.donmai.us/wiki_pages/tag_groups) should help to give you an overview (link has no NSFW images, but still lists NSFW tags!). If you want to see image examples for NSFW tags as well [here](https://danbooru.donmai.us/wiki_pages/tag_groups) is the danbooru version.
 
