@@ -21,7 +21,7 @@
 [Scene Separation](https://github.com/TravellingRobot/NAI_Community_Research/wiki/Separating-Scenes)
 
 ## Image Gen
-Coming soon...
+[Various Tips & Tricks](https://github.com/TravelingRobot/NAI_Community_Research/wiki/NAI-Diffusion:-Various-Tips-&-Tricks)
 
 # Other
 [Links](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Links)\
