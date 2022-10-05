@@ -20,7 +20,7 @@ _That said, regardless of whether they are 100% accurate or not, guides can be v
 ## UKB
 _(Everything from the UKB is worth a read, but I keep directing people to these link specifically, so they get their own separate shout-out here)_\
 [UKB: Steering the Narrative by placebomancer](https://naidb.miraheze.org/wiki/Directing_the_Narrative)\
-[UKB: Narrative Example Tutrial (technique for lorebook entries)](https://naidb.miraheze.org/wiki/Narrative_Example_Tutorial)\
+[UKB: Narrative Example Tutrial by Alexei P (technique for lorebook entries)](https://naidb.miraheze.org/wiki/Narrative_Example_Tutorial)\
 [UKB: Datasetting for AI Modules (how to clean your text files for custom modules)](https://naidb.miraheze.org/wiki/Datasetting_for_AI_Modules)
 
 ## Pume_'s Guides
@@ -33,16 +33,14 @@ _(Everything from the UKB is worth a read, but I keep directing people to these 
 [4Chan: Modguide](https://rentry.org/modguide)
 
 ## SoloRPG Guides
+[Jessa's tutorial video on SoloRPG with NAI + actual play](https://youtu.be/gDmoWoAWB30)\
 [SGreen's guide on SoloRPG with Fate rules as a lorebook (just import the png in NAI)](https://cdn.discordapp.com/attachments/907704880456663110/910915483602124840/FATE.png)\
 [4chan: SoloRPG with NAI](https://rentry.org/SoloAI)
 
 ## Other
 [Write All The Things – How to use NovelAI: the basics](https://www.writeallthethings.com/how-to-use-novelai/)
 
-# AI Content Sharing (Scenarios, Modules, Generator Settings...)
-[Story Explorer (Sharing and finding all things NAI!)](https://story-explorer.ai)
-
-## 4Chan collections
+# 4Chan Content Collections
 Usually well maintained and very up-to-date, but also very much NSFW. You have been warned.
 
 [The Rent-Free Module Repository](https://aidsrentfree.github.io/modules/)\
