@@ -35,7 +35,7 @@ The [_Undesired Content_ field](https://docs.novelai.net/image/undesiredcontent.
 ## Unwanted Content Presets
 The presets already contain a selection of tags to subtract from your image.
 * _Low Quality_ contains: `lowres, text, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry, blush`
-* _Low Quality + Bad Anatomy_ containts: Same as _Low Quality_ + `bad anatomy, bad hands, error, missing fingers, extra digit, fewer digits`
+* _Low Quality + Bad Anatomy_ contains: Same as _Low Quality_ + `bad anatomy, bad hands, error, missing fingers, extra digit, fewer digits`
 
 # Prompt Emojis For Giggles!
 As discovered by Zaltys you can prompt emojis!
