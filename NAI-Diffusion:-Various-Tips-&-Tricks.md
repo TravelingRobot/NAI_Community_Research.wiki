@@ -29,7 +29,7 @@ Many of the tags are somewhat counter-intuitive. Make sure to read the wiki entr
 * Plenty of useful tags for directing image composition [here](https://safebooru.donmai.us/wiki_pages/tag_group%3Aimage_composition) 
 * [`portrait`](https://safebooru.donmai.us/wiki_pages/portrait.html) to have an image focused on the face of a character (you might want [`cropped`](https://safebooru.donmai.us/wiki_pages/cropped.html) in _Undesired Content_, too)
     
-# Use The Undesired Content Field!
+# Use The _Undesired Content_ Field!
 The [_Undesired Content_ field](https://docs.novelai.net/image/undesiredcontent.html) is really useful to get rid of aspects of the image you do not want. Use it just like you would the prompt field, but in reverse – put in stuff you want _less_ off. The same rules as for the prompt apply here. So browsing potential tags can be useful here as well.
 
 ## Unwanted Content Presets
