@@ -2,7 +2,9 @@ A few collected tips & tricks from either myself or that I have seen floating ar
 
 # Read The Docs!
 Really, [this](https://docs.novelai.net/) should be the first thing you look at if you haven't already. There are some gems in there.
-    
+
+In addition, as with everything NAI, you want to read the [corresponding guide on the UKB](https://naidb.miraheze.org/wiki/Image_Generation).
+ 
 # Use Tags!
 Danbooru is part of the training data for NAI diffusion. Which means you can use its _extensive_ tagging system to steer your generation. Proper usage of the tag system can give you _amazing_ abilities to get the image just the way you want it!
 
@@ -28,14 +30,22 @@ Many of the tags are somewhat counter-intuitive. Make sure to read the wiki entr
 ### Specify General Composition
 * Plenty of useful tags for directing image composition [here](https://safebooru.donmai.us/wiki_pages/tag_group%3Aimage_composition) 
 * [`portrait`](https://safebooru.donmai.us/wiki_pages/portrait.html) to have an image focused on the face of a character (you might want [`cropped`](https://safebooru.donmai.us/wiki_pages/cropped.html) in _Undesired Content_, too)
-    
+
+### Paint Her Black
+* In an attempt to get more diverse gens, _Alexei P_ discovered that `African-American` will generate characters with a "light mocha [skin] tone"
+* For darker skin, combine with `dark black skin`. Strengthen that term as needed (e.g., `African-American, {dark black skin}`) 
+
 # Use The _Undesired Content_ Field!
 The [_Undesired Content_ field](https://docs.novelai.net/image/undesiredcontent.html) is really useful to get rid of aspects of the image you do not want. Use it just like you would the prompt field, but in reverse – put in stuff you want _less_ off. The same rules as for the prompt apply here. So browsing potential tags can be useful here as well.
 
 ## Unwanted Content Presets
-The presets already contain a selection of tags to subtract from your image.
+The presets already contain a selection of tags to subtract from your image. If you end up using one of those tags in your prompt, it no longer has an effect in _Unwanted Content_.
+
+### Anime Models
 * _Low Quality_ contains: `nsfw, lowres, text, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry`
 * _Low Quality + Bad Anatomy_ contains: Same as _Low Quality_ + `bad anatomy, bad hands, error, missing fingers, extra digit, fewer digits`
+### Furry Model
+* _Low Quality_ contains: `nsfw, {worst quality}, {bad quality}, text, signature, watermark`
 
 # Prompt Emojis For Giggles!
 As discovered by Zaltys you can prompt emojis!
