@@ -50,8 +50,8 @@ The presets already contain a selection of tags to subtract from your image. If 
 * _Low Quality_ contains: `nsfw, {worst quality}, {bad quality}, text, signature, watermark`
 
 # Prompt Emojis For Giggles!
-As discovered by Zaltys, you can prompt emojis!
-Example from Zaltys from the NAI discord:
+As discovered by _Zaltys_, you can prompt emojis!
+Example from _Zaltys_ from the NAI discord:
 
 Prompt: `🌇🎆🎆🎆💑`
 
