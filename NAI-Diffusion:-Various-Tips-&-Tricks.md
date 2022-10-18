@@ -10,7 +10,7 @@ Danbooru is part of the training data for NAI diffusion. Which means you can use
 
 I recommend browsing images on [Safebooru (SFW version of Danbooru)](https://safebooru.donmai.us/posts) to get a feel for how things are usually tagged. If you are interested in NSFW gens, browse [Danbooru (NSFW, obviously)](https://danbooru.donmai.us/posts).
 
-The number of tags in the data can be a bit overwhelming, but [this overview](https://safebooru.donmai.us/wiki_pages/tag_groups) should help to give you an overview (link has no NSFW images, but still lists NSFW tags!). If you want to see image examples for NSFW tags as well, [here](https://danbooru.donmai.us/wiki_pages/tag_groups) is the Danbooru version.
+The number of tags in the data can be a bit overwhelming, but [this overview](https://safebooru.donmai.us/wiki_pages/tag_groups) should help to give you an idea of how they are organized (link has no NSFW images, but still lists NSFW tags!). If you want to see image examples for NSFW tags as well, [here](https://danbooru.donmai.us/wiki_pages/tag_groups) is the Danbooru version.
 
 Additionally, if you have an image similar to what you are trying to generate, there is a fantastic tool called [deepdanbooru](https://deepdanbooru.donmai.us). It will try to estimate the most likely tags for any given image. You can also run it locally by downloading it from [its repo](https://github.com/KichangKim/DeepDanbooru).
 
