@@ -30,7 +30,8 @@ Many of the tags are somewhat counter-intuitive. Make sure to read the wiki entr
 * [`looking at viewer`](https://safebooru.donmai.us/wiki_pages/looking_at_viewer.html) to direct the character's gaze towards the viewer. More useful tags to direct the gaze [here](https://safebooru.donmai.us/wiki_pages/tag_group%3Aeyes_tags) (scroll down to “gaze”).
     
 ### Specify General Composition
-* Plenty of useful tags for directing image composition [here](https://safebooru.donmai.us/wiki_pages/tag_group%3Aimage_composition) 
+* Plenty of useful tags for directing image composition [here](https://safebooru.donmai.us/wiki_pages/tag_group%3Aimage_composition)
+* [`portrait`](https://safebooru.donmai.us/wiki_pages/portrait.html) to have an image focused on the face of a character
 
 ### Paint Her Black
 * In an attempt to get more diverse gens, _Alexei P_ discovered that `African-American` will generate characters with a “light mocha [skin] tone”
