@@ -62,7 +62,7 @@ Prompt: `🌇🎆🎆🎆💑`
 
 _I have no idea why this should work!_ But apparently it does :shrug:.
 
-Discord user _A Mystery_ is working on an overview which emojis work well [here](https://docs.google.com/spreadsheets/d/1aTYr4723NSPZul6AVYOX56CVA0YP3qPos8rg4RwVIzA/edit#gid=0).
+Discord user _A Mystery_ is working on an overview for which emojis work well [here](https://docs.google.com/spreadsheets/d/1aTYr4723NSPZul6AVYOX56CVA0YP3qPos8rg4RwVIzA/edit#gid=0).
 
 # SAVE (Yourself From Losing Your Gens)!
 Make sure to save, save, save! Your prompts and images are **lost** when you close the tab.
