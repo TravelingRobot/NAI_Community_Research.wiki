@@ -35,7 +35,10 @@ Many of the tags are somewhat counter-intuitive. Make sure to read the wiki entr
 
 ### Paint Her Black
 * In an attempt to get more diverse gens, _Alexei P_ discovered that `African-American` will generate characters with a “light mocha [skin] tone”
-* For darker skin, combine with `dark black skin`. Strengthen that term as needed (e.g., `African-American, {dark black skin}`) 
+* For darker skin, combine with `dark black skin`. Strengthen that term as needed (e.g., `African-American, {dark black skin}`)
+
+### Background
+Discord user _Myeong_Chung_ is working on a collection of prompts for specific background [here](https://docs.google.com/document/d/11sb3AOCE4B5CZeMELNL8PwWoIae2jkrdcz-UEJw_Ayc/edit?usp=drivesdk).
 
 # Use The _Undesired Content_ Field!
 The [_Undesired Content_ field](https://docs.novelai.net/image/undesiredcontent.html) is really useful to get rid of aspects of the image you do not want. Use it just like you would the prompt field, but in reverse – put in stuff you want _less_ off. The same rules as for the prompt apply here. So browsing potential tags can be useful here as well.
@@ -58,6 +61,8 @@ Prompt: `🌇🎆🎆🎆💑`
 <img src="https://cdn.discordapp.com/attachments/1026353970739941396/1026828346681741322/s-1312392669.png" width="200"/>
 
 _I have no idea why this should work!_ But apparently it does :shrug:.
+
+Discord user _A Mystery_ is working on an overview which emojis work well [here](https://docs.google.com/spreadsheets/d/1aTYr4723NSPZul6AVYOX56CVA0YP3qPos8rg4RwVIzA/edit#gid=0).
 
 # SAVE (Yourself From Losing Your Gens)!
 Make sure to save, save, save! Your prompts and images are **lost** when you close the tab.
