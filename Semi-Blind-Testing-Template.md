@@ -2,7 +2,7 @@
 * You would like to know whether the [attribute-format] is more effective for the lorebook than prose?
 * You wish to test if you prefer Krake or Euterpe?
 
-We humans have a unconscious tendency to judge things in a way that supports our prior beliefs (aka [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias). This makes it tricky to compare anything related to text gen (methods, models, etc) without falling prey to [observer bias](https://en.wikipedia.org/wiki/Observer_bias).
+We humans have a unconscious tendency to judge things in a way that supports our prior beliefs (aka [confirmation bias])(https://en.wikipedia.org/wiki/Confirmation_bias). This makes it tricky to compare anything related to text gen (methods, models, etc) without falling prey to the various types of [observer bias](https://en.wikipedia.org/wiki/Observer_bias).
 
 One method to avoid those tendencies is to rate outputs from different test conditions (for example outputs from different models) so that
 1. You do not know from what test condition the output originates
