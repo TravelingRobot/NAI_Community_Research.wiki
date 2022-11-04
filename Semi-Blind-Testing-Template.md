@@ -63,7 +63,9 @@ If you want more details on how to plan your sample size, click below.
 <details>
 <summary>Details on determining sample size</summary>
 
-The table above gives the minimum sample size for detecting a large difference with significance level = .1 and power = .8. _Large_ difference refers to what would be considered a large effect in the behavioral sciences (like psychology). I have no clue if that type of difference would actually be "large" in effect for _AI text gen_. It might end up meaning "massive" or "just about noticeable in everyday use". But since probably nobody really knows, it is the best educated guess I can make. I suspect that "small" differences will mostly not be noticeable in practice and "medium" might not be super relevant either, but I might be wrong. Anyway, below are more tables with the minimum number of required outputs for different effect sizes. You'll notice that for detecting smaller or medium differences, you will need _considerably_ more ratings. But maybe we'll get there one day if different people share their data, and we combine things…:
+The table above gives the minimum sample size for detecting a large difference with significance level = .1 and power = .8. _Large_ difference refers to what would be considered a large effect in the behavioral sciences (like psychology). I have no clue if that type of difference would actually be "large" in effect for _AI text gen_. It might end up meaning "massive" or "just about noticeable in everyday use". But since probably nobody really knows, it is the best educated guess I can make. I suspect that "small" differences will mostly not be noticeable in practice and "medium" might not be super relevant either, but I might be wrong.
+
+_Anyway_, below are more tables with the minimum number of required outputs for different effect sizes. You'll notice that for detecting smaller or medium differences, you will need _considerably_ more ratings. But maybe we'll get there one day if different people share their data, and we combine things…:
 
 #### Significance Level = .1 & Power = .8
 
