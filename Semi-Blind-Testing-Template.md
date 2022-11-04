@@ -51,10 +51,10 @@ You want to decide_beforehand_ how many outputs you want to collect and rate. To
 
 Test conditions | Outputs per condition (MINIMUM!)
 -|-
-2 | 16 (32 total)
-3 | 20 (60 total)
-4 | 24 (96 total)
-5 | 27 (135 total)
+2 | 53 (106 total)
+3 | 76 (228 total)
+4 | 89 (356 total)
+5 | 146 (730 total)
 
 _(This gives a sufficient sample size for detecting a medium effect with sig. level = .1, power = .8 even when correcting for multiple testing with [Bonferroni](https://en.wikipedia.org/wiki/Bonferroni_correction))_
 
