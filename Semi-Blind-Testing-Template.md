@@ -49,12 +49,12 @@ Power determines your ability to find a difference, if there actually is one. It
 ### d) Decide On Sample Size
 You want to decide_beforehand_ how many outputs you want to collect and rate. To make an informed guess here you need to consider the size of difference you would like to be able to detect, your significance level, your power, and the number of test conditions you would like to compare. If you want a rough guideline and move on, use the following table:
 
-Test conditions | Outputs _per condition_ (MINIMUM!)
+Test conditions | Outputs per condition (MINIMUM!)
 -|-
-2 | 14
-3 | 20
-4 | 24
-5 | 27
+2 | 16 (32 total)
+3 | 20 (60 total)
+4 | 24 (96 total)
+5 | 27 (135 total)
 
 _(This gives an sufficient sample size for detecting a medium effect with sig. level = .1, power = .8 and corrections for multiple testing)_
 
@@ -62,3 +62,68 @@ If you want more details on how to plan your sample size, click below.
 
 <details>
 <summary>Details on determining sample size</summary>
+
+The table above gives the minimum sample size for detecting a medium difference with significance level = .1 and power = .8. _Medium_ difference refers to what would be considered medium in the behavioral sciences (like psychology). I have no clue if that type of difference would actually be "medium" in effect for AI text gen. But since probably nobody really knows, it is the best educated guess I can make. I suspect that "small" differences will mostly not matter in practice, but I might be wrong. Anyway, here are more tables with the minimum number of required outputs for different effect sizes:
+
+#### Significance Level = .1 & Power = .8
+
+Test conditions | Small difference | Medium difference | Large difference
+-|-|-|-
+2 | 82 (164 total) | 16 (32 total) | 16 (32 total)
+3 | 117 (351 total) | 20 (60 total) | 16 (48 total)
+4 | 138 (552 total) | 24 (96 total) | 16 (64 total)
+5 | 155 (775 total) | 27 (135 total) | 16 (80 total)
+
+(Sample size for large difference could theoretically be even lower, but the method I use in the template requires a sample of 16+ per condition, so that is the absolute minimum)
+
+#### Significance Level = .05 & Power = .8
+
+Test conditions | Small difference | Medium difference | Large difference
+-|-|-|-
+2 | 104 (208 total) | 18 (36 total) | 16 (32 total)
+3 | 138 (552 total) | 24 (96 total) | 16 (48 total)
+4 | 162 (648 total) | 28 (112 total) | 16 (64 total)
+5 | 177 (885 total) | 30 (150 total) | 16 (80 total)
+
+Too lazy to do more of those right now, but if you are interested in any other combination of significance level and power, just let me know via discord (my user ID is in the footer).
+</details>
+
+## 2. Collect & Record Outputs
+Time to collect them outputs! Go make a copy of the template, so you can edit it, and start generating some outputs. Outputs can be generated manually or with [`nrt`](https://github.com/wbrown/novelai-research-tool). Record each output in tab `1 - Collect Outputs`. Note down the test condition for each output and copy-paste the output itself.
+
+**Careful when pasting in the actual output!** If you paste directly into the cell, line breaks will be interpreted as belonging to the next cell, which is bad.
+
+![image](https://user-images.githubusercontent.com/7428876/199864775-d0f45464-7f0e-47b4-9e63-438e3fa4d8d7.png)\
+_Don't do this!_
+
+Instead, paste it into the upper edit window, where line breaks are allowed.
+
+![image](https://user-images.githubusercontent.com/7428876/199865054-130f5544-a4e3-4b6d-b41b-c8fe52e0225e.png)\
+_Here is where you want to paste._
+
+Try not to read the output you are copy-pasting. You don't want to know what conditions each output comes from, remember?
+
+You are done with this step when you have recorded your previously determined number of outputs.
+
+## 3. Rate Outputs
+Move on to the tab `2 - Rate Outputs`. You will see all outputs randomly shuffled. The condition for each output is hidden now. Start rating each output on the measure you are interested in. A rating of 1 to 5 usually has enough resolution, but you can use whatever range of scores you like. 
+
+You are done with this step once you have rated all your outputs
+
+## 4. Test For Differences
+Time for tab `3 - Results`.
+
+Change the significance level if you something else than .1. 
+
+This tab allows up to 3 tests, if you want more just write down the value under `p` and redo the steps for the remaining tests.
+
+For each test you want to do, pick the conditions you would like to compare under `Categories to compare`.
+
+If you are only doing one single comparison between two testing condition, that is it – read the result under `Conclusion`. This will tell you which condition had the higher scores, if this difference is likely due to chance or might actually represent something real, and how big that effect is.
+
+If you are doing more than one comparison, there are a few extra steps. Note down the values that appear under `p` for each test. Then head over to [this link](https://www.sdmproject.com/utilities/?%20show=FDR). Fill in your p-values and hit calculate.\
+![image](https://user-images.githubusercontent.com/7428876/199866579-d8e4683b-646e-4fe5-8cdd-7d40ac6f5291.png)
+
+Below the input field, you will see 'corrected probabilities'. Note those down. Head back to the sheet and fill those in into the field for `corrected p`. _Now_ you can read the results under `Conclusion`. 
+
+Congrats! You ran a semi-blinded study and applied statistical analysis on the data. Only thing left to do is heading over to the NAI discord and reporting your results in #community-research.
