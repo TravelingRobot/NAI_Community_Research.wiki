@@ -50,7 +50,7 @@ A Power of 0.8 is commonly used in many scientific fields. It means you have a c
 </details>
 
 ### d) Decide On Sample Size
-You want to decide_beforehand_ how many outputs you want to collect and rate. To make an informed guess here, you need to consider the size of difference you would like to be able to detect, your significance level, your power, and the number of test conditions you would like to compare. If you are fine with only detecting large differences and potentially missing smaller ones, you can use the following table as a rough guideline and move on:
+You want to decide _beforehand_ how many outputs you want to collect and rate. To make an informed guess here, you need to consider the size of difference you would like to be able to detect, your significance level, your power, and the number of test conditions you would like to compare. If you are fine with only detecting large differences and potentially missing smaller ones, you can use the following table as a rough guideline and move on:
 
 Test conditions | Outputs per condition (MINIMUM!)
 -|-
