@@ -59,7 +59,7 @@ Test conditions | Outputs per condition (MINIMUM!)
 4 | 36 (144 total)
 5 | 40 (200 total)
 
-_(This gives a sufficient sample size for detecting a large effect with sig. level = .1, power = .8 even when correcting for multiple testing with [Bonferroni](https://en.wikipedia.org/wiki/Bonferroni_correction))_
+_(This gives a sufficient sample size for detecting a large effect with sig. level = .1, power = .8, even when correcting for multiple testing with [Bonferroni](https://en.wikipedia.org/wiki/Bonferroni_correction))_
 
 If you want more details on how to plan your sample size, click below.
 
