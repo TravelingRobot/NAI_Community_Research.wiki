@@ -1,5 +1,5 @@
 * You want to find out which preset is the best for _you_?
-* You would like to know whether the [attribute-format] is more effective for the lorebook than prose?
+* You would like to know whether the [attribute-style](https://rentry.co/lorebook-guide#attribute-style) is more effective for the lorebook than [prose](https://rentry.co/lorebook-guide#normal-sentence)?
 * You wish to test if you prefer Krake or Euterpe?
 
 We humans have an unconscious tendency to judge things in a way that supports our prior beliefs (aka [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias)). This makes it tricky to compare anything related to text gen (methods, models, presets etc.) without falling prey to the various types of [observer bias](https://en.wikipedia.org/wiki/Observer_bias).
