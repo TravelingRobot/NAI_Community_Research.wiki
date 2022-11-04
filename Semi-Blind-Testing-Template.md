@@ -8,7 +8,7 @@ One method to avoid those tendencies is to rate outputs from different test cond
 1. You do not know from what test condition the output originates
 2. You rate enough outputs that you have sufficient _statistical proof_ to be sure that any difference that you see between test conditions is not just due to chance.
 
-To make this possible for people with minimal statistical education, I created a Google Sheets template that automatizes parts of this process for you:
+To make this possible for people with no or minimal statistical education, I created a Google Sheets template that automatizes parts of this process for you:
 
 [**NAI Semi-Blind Testing Template**](https://docs.google.com/spreadsheets/d/1Y1f9J1Wj-PLYDfpvmq2LozHlhNhkWTXsKHWRUXGo3O0/edit?usp=sharing)
 
@@ -106,18 +106,18 @@ Try not to read the output you are copy-pasting. You don't want to know what con
 You are done with this step when you have recorded your previously determined number of outputs.
 
 ## 3. Rate Outputs
-Move on to the tab `2 - Rate Outputs`. You will see all outputs randomly shuffled. The condition for each output is hidden now. Start rating each output on the measure you are interested in. A rating of 1 to 5 usually has enough resolution, but you can use whatever range of scores you like. 
+Move on to the tab `2 - Rate Outputs`. You will see all outputs shuffled. The condition for each output is hidden now, so unless you have outstanding memory, you mostly shouldn't know what output comes from where. Start rating each output on the measure you are interested in. A rating of 1 to 5 usually has enough resolution, but you can use whatever range of scores you like. 
 
 You are done with this step once you have rated all your outputs
 
 ## 4. Test For Differences
 Time for tab `3 - Results`.
 
-Change the significance level if you something else than .1. 
+Change the significance level if you want something else than 0.1. 
 
 This tab allows up to 3 tests, if you want more just write down the value under `p` and redo the steps for the remaining tests.
 
-For each test you want to do, pick the conditions you would like to compare under `Categories to compare`.
+For each test you want to do, pick the conditions you would like to compare with the dropdown under `Categories to compare`.
 
 If you are only doing one single comparison between two testing condition, that is it – read the result under `Conclusion`. This will tell you which condition had the higher scores, if this difference is likely due to chance or might actually represent something real, and how big that effect is.
 
