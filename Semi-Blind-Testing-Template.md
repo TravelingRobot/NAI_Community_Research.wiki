@@ -47,34 +47,32 @@ Power determines your ability to find a difference, if there actually is one. It
 </details>
 
 ### d) Decide On Sample Size
-You want to decide_beforehand_ how many outputs you want to collect and rate. To make an informed guess here you need to consider the size of difference you would like to be able to detect, your significance level, your power, and the number of test conditions you would like to compare. If you want a rough guideline and move on, use the following table:
+You want to decide_beforehand_ how many outputs you want to collect and rate. To make an informed guess here you need to consider the size of difference you would like to be able to detect, your significance level, your power, and the number of test conditions you would like to compare. If you are fine with only detecting large differences and potentially missing smaller ones, you can use the following table as a rough guideline and move on:
 
 Test conditions | Outputs per condition (MINIMUM!)
 -|-
-2 | 53 (106 total)
-3 | 76 (228 total)
-4 | 89 (356 total)
-5 | 146 (730 total)
+2 | 21 (42 total)
+3 | 31 (93 total)
+4 | 36 (144 total)
+5 | 40 (200 total)
 
-_(This gives a sufficient sample size for detecting a medium effect with sig. level = .1, power = .8 even when correcting for multiple testing with [Bonferroni](https://en.wikipedia.org/wiki/Bonferroni_correction))_
+_(This gives a sufficient sample size for detecting a large effect with sig. level = .1, power = .8 even when correcting for multiple testing with [Bonferroni](https://en.wikipedia.org/wiki/Bonferroni_correction))_
 
 If you want more details on how to plan your sample size, click below.
 
 <details>
 <summary>Details on determining sample size</summary>
 
-The table above gives the minimum sample size for detecting a medium difference with significance level = .1 and power = .8. _Medium_ difference refers to what would be considered medium in the behavioral sciences (like psychology). I have no clue if that type of difference would actually be "medium" in effect for AI text gen. But since probably nobody really knows, it is the best educated guess I can make. I suspect that "small" differences will mostly not matter in practice, but I might be wrong. Anyway, here are more tables with the minimum number of required outputs for different effect sizes:
+The table above gives the minimum sample size for detecting a large difference with significance level = .1 and power = .8. _Large_ difference refers to what would be considered a large effect in the behavioral sciences (like psychology). I have no clue if that type of difference would actually be "large" in effect for _AI text gen_. It might end up meaning "massive" or "just about noticeable in everyday use". But since probably nobody really knows, it is the best educated guess I can make. I suspect that "small" differences will mostly not be noticeable in practice and "medium" might not be super relevant either, but I might be wrong. Anyway, below are more tables with the minimum number of required outputs for different effect sizes. You'll notice that for detecting smaller or medium differences, you will need _considerably_ more ratings. But maybe we'll get there one day if different people share their data, and we combine things…:
 
 #### Significance Level = .1 & Power = .8
 
 Test conditions | Small difference | Medium difference | Large difference
 -|-|-|-
-2 | 82 (164 total) | 16 (32 total) | 16 (32 total)
-3 | 117 (351 total) | 20 (60 total) | 16 (48 total)
-4 | 138 (552 total) | 24 (96 total) | 16 (64 total)
-5 | 155 (775 total) | 27 (135 total) | 16 (80 total)
-
-(Sample size for large difference could theoretically be even lower, but the method I use in the template requires a sample of 16+ per condition, so that is the absolute minimum)
+2 | 325 (650 total) | 53 (106 total) | 21 (42 total)
+3 | 465 (1395 total) | 76 (228 total) | 31 (93 total)
+4 | 548 (2192 total) | 89 (356 total) | 36 (144 total)
+5 | 614 (2456 total) | 100 (500 total) | 40 (200 total)
 
 #### Significance Level = .05 & Power = .8
 
