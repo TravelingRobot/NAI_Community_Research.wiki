@@ -44,7 +44,7 @@ Discord user _Myeong_Chung_ is working on a collection of prompts for specific b
 The [_Undesired Content_ field](https://docs.novelai.net/image/undesiredcontent.html) is really useful to get rid of aspects of the image you do not want. Use it just like you would the prompt field, but in reverse – put in stuff you want _less_ off. The same rules as for the prompt apply here. So browsing potential tags can be useful here as well.
 
 ## Unwanted Content Presets
-The presets already contain a selection of tags to subtract from your image. If you end up using one of those tags in your prompt, it no longer has an effect in _Unwanted Content_.
+The presets already contain a selection of tags to subtract from your image. Note that `nsfw` is part of those presets! However, if you use `nsfw` as a tag in your prompt, it is automatically removed from the preset. This seems only true for `nsfw`. Other tags will remain in the preset. So if you use the _Low Quality_ preset and also prompt for `lowres`, it would be present both in your prompt _and_ in your UC.
 
 ### Anime Models
 * _Low Quality_ contains: `nsfw, lowres, text, cropped, worst quality, low quality, normal quality, jpeg artifacts, signature, watermark, username, blurry`
