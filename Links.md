@@ -41,7 +41,7 @@ _(Everything from the UKB is worth a read, but I keep directing people to these 
 [Write All The Things – How to use NovelAI: the basics](https://www.writeallthethings.com/how-to-use-novelai/)
 
 # 4Chan Content Collections
-Usually well maintained and very up-to-date, but also very much NSFW. You have been warned.
+Very much NSFW. You have been warned.
 
 [The Rent-Free Module Repository](https://aidsrentfree.github.io/modules/)\
 [/aids/ Lorebook Repository](https://rentry.co/lorebooks)\
