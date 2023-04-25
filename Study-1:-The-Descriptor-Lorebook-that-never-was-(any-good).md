@@ -67,4 +67,4 @@ So as a first step, I wanted to do through testing on whether my "General Descri
 
 I started with Euterpe.
 
-# Study 1a: The Descriptor & Euterpe
+# Study 1a: Euterpe & The Descriptor
