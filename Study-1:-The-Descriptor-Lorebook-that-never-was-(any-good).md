@@ -47,7 +47,7 @@ I tried this out and compared the outputs to using the "Summary:" entry or no en
 
 I later added renamed that entry to "General Descriptor" and added entries for descriptions that focus on a specific sense.
 
-## Optimizing The Descriptor?
+## Optimizing The General Descriptor?
 However, I never thoroughly tested how to optimize this lorebook. Was over 600 tokens for the entry a bit much? Should I seperate the descriptions from each other? Where should I place the entry? etc.
 
 If I am honest, I never rigorously tested whether that lorebook works as intended at all. By "rigorously " I mean, doing robust testing, not just looking at a few outputs, deciding "I feel like this looks better" and move on. Robust testing would mean:
