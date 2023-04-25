@@ -50,7 +50,7 @@ I later added renamed that entry to "General Descriptor" and added entries for d
 ## Optimizing The General Descriptor?
 However, I never thoroughly tested how to optimize this lorebook. Was over 600 tokens for the entry a bit much? Should I seperate the descriptions from each other? Where should I place the entry? etc.
 
-If I am honest, I never rigorously tested whether that lorebook works as intended at all. By "rigorously " I mean, doing robust testing, not just looking at a few outputs, deciding "I feel like this looks better" and move on. Robust testing would mean:
+If I was honest, I never even rigorously tested whether that lorebook worked as intended at all. By "rigorously " I mean, doing robust testing, not just looking at a few outputs, deciding "I feel like this looks better" and move on. Robust testing would mean:
 
 1. Generate a large number of outputs from each condition
 2. Blind myself to them so I no longer know which output was generated with which entry
