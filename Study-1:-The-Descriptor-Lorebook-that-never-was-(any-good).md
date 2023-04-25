@@ -2,9 +2,10 @@ _A cautionary tale about confirmation bias._
 
 # Motivation
 The original goal of this study was twofold:
-a) Show how my [guide & template for semi-blind testing](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template) could be used to answer interesting questions about optimal usage of NAI.
-b) Explore how to optimize my [Descriptor Lorebook](https://github.com/TravelingRobot/NAI_lorebooks/tree/main/the_descriptor). What placement works best, whether to use seperators, how many tokens long it should be etc.
-c) Investigate whether the lorebook should be structured differently for Euterpe than for Krake.
+
+* Show how my [guide & template for semi-blind testing](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template) could be used to answer interesting questions about optimal usage of NAI.
+* Explore how to optimize my [Descriptor Lorebook](https://github.com/TravelingRobot/NAI_lorebooks/tree/main/the_descriptor). What placement works best, whether to use seperators, how many tokens long it should be etc.
+* Investigate whether the lorebook should be structured differently for Euterpe than for Krake.
 
 Some background about the Descriptor Lorebook first:
 
