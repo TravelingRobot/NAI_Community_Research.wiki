@@ -9,11 +9,9 @@ c) Investigate whether the lorebook should be structured differently for Euterpe
 Some background about the Descriptor Lorebook first:
 
 ## The Descriptor Lorebook
-The descriptor lorebook originates from the "Summaries, Sentiments, and Scenes" lorebook from Magenta.Darkstar. Part of the lorebook is a "Summary" entry, that contains 681 tokens and activated on `Summary:`.
-
-<details>
-  <summary>Click to see the content of the "Summary" entry</summary>
+The descriptor lorebook originates from the "Summaries, Sentiments, and Scenes" lorebook from Magenta.Darkstar. Part of the lorebook is a "Summary" entry, that contains 681 tokens, activated on `Summary:`, and looked like this:
   
+```
 Summary: she glanced at her love and smiles.
 The mahogany-haired adolescent girl glanced fleetingly at her rugged paramour, a crystalline sparkle in her eyes as she gazed happily upon his countenance. It was filled with an expression as enigmatic as shadows in the night. She pondered thoughtfully whether it would behoove her to request that she continue to follow him on his noble mission.
 Summary: Saphira was angry.
@@ -24,5 +22,49 @@ Summary: Humans are animals.
 For much of their history and all of prehistory, humans did not see themselves as being any different from the other animals among which they lived. Hunter-gatherers saw their prey as equals, if not superiors, and animals were worshipped as divinities in many traditional cultures. The humanist sense of a gulf between ourselves and other animals is an aberration. Feeble as it is today, the feeling of sharing a common destiny with other living things is embedded in the human psyche. Those who struggle to conserve what is left of the natural environment are moved by the love of living things, biophilia, the frail bond of feeling that ties humankind to the Earth.
 Summary: Feeling at peace, I walked toward the beach.
 I waited another couple of minutes, then started on a walk toward the highway and the beach. The air was peculiar, the way it just hung, motionless, drifting off the water, and the only sound was the faint hiss of little breakers running over rock jetties. There weren’t any cars on Highway 90, and only one streetlamp burned about 150 yards down the road. I stood on the corner in front of the condos and looked up at our place, the dark bedroom where Cheryl was sleeping, then walked out into the middle of the empty highway and crossed to the beach side where the sand was gritty under my shoes, then came back, looking all around, soaking up everything. With the lights out things seemed to have lost their power. It was like nothing was holding anything, the resistance was gone, that little pressure that’s always against you, obliging you, keeping you in place.
-</details>
+```
 
+This was intended to give scene instructions like `Summary: A fight breaks out`, giving you a purple prose block of a fight breaking out.
+
+My idea was to make use of placebomancer's experiments with `Description of:` described [here](https://naidb.miraheze.org/wiki/Directing_the_Narrative), and simply replace "Summary: ..." with "Description of: ...".
+
+So now the entry activated on `Description <...>:` and looked like this:
+
+```
+Description of how she glanced at her love and smiles:
+The mahogany-haired adolescent girl glanced fleetingly at her rugged paramour, a crystalline sparkle in her eyes as she gazed happily upon his countenance. It was filled with an expression as enigmatic as shadows in the night. She pondered thoughtfully whether it would behoove her to request that she continue to follow him on his noble mission.
+Description of Saphira being angry:
+Saphira’s muscled sides expanded and contracted as the great bellows of her lungs forced air through her scaled nostrils. Eragon thought of the raging inferno that she could now summon at will and send roaring out of her maw. It was an awesome sight when flames hot enough to melt metal rushed past her tongue and ivory teeth without harming them.
+Description of how I watch the tide:
+An alder leaf, loosened by wind, is drifting out with the tide. As it drifts, it bumps into the slender leg of a great blue heron staring intently through the rippled surface, then drifts on. The heron raises one leg out of the water and replaces it, a single step. As I watch, I, too, am drawn into the spread of silence. Slowly a bank of cloud approaches, slipping its bulged and billowing texture over the earth, folding the heron and the alder trees and my gazing body into the depths of a vast breathing being, enfolding us all within a common flesh, a common story now bursting with rain.
+Description of Humans being animals:
+For much of their history and all of prehistory, humans did not see themselves as being any different from the other animals among which they lived. Hunter-gatherers saw their prey as equals, if not superiors, and animals were worshipped as divinities in many traditional cultures. The humanist sense of a gulf between ourselves and other animals is an aberration. Feeble as it is today, the feeling of sharing a common destiny with other living things is embedded in the human psyche. Those who struggle to conserve what is left of the natural environment are moved by the love of living things, biophilia, the frail bond of feeling that ties humankind to the Earth.
+Description of how, feeling at peace, I walked toward the beach:
+I waited another couple of minutes, then started on a walk toward the highway and the beach. The air was peculiar, the way it just hung, motionless, drifting off the water, and the only sound was the faint hiss of little breakers running over rock jetties. There weren’t any cars on Highway 90, and only one streetlamp burned about 150 yards down the road. I stood on the corner in front of the condos and looked up at our place, the dark bedroom where Cheryl was sleeping, then walked out into the middle of the empty highway and crossed to the beach side where the sand was gritty under my shoes, then came back, looking all around, soaking up everything. With the lights out things seemed to have lost their power. It was like nothing was holding anything, the resistance was gone, that little pressure that’s always against you, obliging you, keeping you in place.
+```
+
+I tried this out and compared the outputs to using the "Summary:" entry or no entry at all. It seemed to was happy with the results so shared this lorebook as an alternative. 
+
+I later added renamed that entry to "General Descriptor" and added entries for descriptions that focus on a specific sense.
+
+## Optimizing The Descriptor?
+However, I never thoroughly tested how to optimize this lorebook. Was over 600 tokens for the entry a bit much? Should I seperate the descriptions from each other? Where should I place the entry? etc.
+
+If I am honest, I never rigorously tested whether that lorebook works as intended at all. By "rigorously " I mean, doing robust testing, not just looking at a few outputs, deciding "I feel like this looks better" and move on. Robust testing would mean:
+
+1. Generate a large number of outputs from each condition
+2. Blind myself to them so I no longer know which output was generated with which entry
+3. Rate the entries
+4. Conduct statistical tests on those ratings to make sure differences in ratings are not just random noise
+
+I provide a way to do this without any statistical knowledge [here](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template).
+ 
+I was fairly certain from comparing the outputs that my version worked as intended, and better than the "Summary" entry or no entry. However, it wouldn't hurt to make sure. After all, I knew that at least in theory I might have unintentionally made myself see only what I wanted to see (aka [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias)).
+
+Also, I knew the fine-tune data for Krake contained a few instances of `Summary:`. So maybe for Krake `Summary: ...` might actually work better, and in Euterpe `Description of ...:` might be the way to go?
+
+So as a first step, I wanted to do through testing on whether my "General Descriptor" actually worked as intended and was better than the "Summary:" entry or no entry for both Euterpe and Krake. Also, this would be a way to demonstrate how my [testing template](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template) to test relevant questions about how to optimize NAI usage and make confident conclusions about it.
+
+I started with Euterpe.
+
+# Study 1a: The Descriptor & Euterpe
