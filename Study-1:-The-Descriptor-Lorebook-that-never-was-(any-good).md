@@ -1,16 +1,16 @@
 _A cautionary tale about confirmation bias._
 
 # Motivation
-The original goal of this study was twofold:
+The original goals of this study were:
 
 * Show how my [guide & template for semi-blind testing](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template) could be used to answer interesting questions about optimal usage of NAI.
-* Explore how to optimize my [Descriptor Lorebook](https://github.com/TravelingRobot/NAI_lorebooks/tree/main/the_descriptor). What placement works best, whether to use seperators, how many tokens long it should be etc.
+* Explore how to optimize my [Descriptor Lorebook](https://github.com/TravelingRobot/NAI_lorebooks/tree/main/the_descriptor). What placement works best, whether to use separators, how many tokens long it should be etc.
 * Investigate whether the lorebook should be structured differently for Euterpe than for Krake.
 
 Some background about the Descriptor Lorebook first:
 
 ## The Descriptor Lorebook
-The descriptor lorebook originates from the "Summaries, Sentiments, and Scenes" lorebook from Magenta.Darkstar. Part of the lorebook is a "Summary" entry, that contains 681 tokens, activated on `Summary:`, and looked like this:
+The descriptor lorebook originates from the "Summaries, Sentiments, and Scenes" lorebook from Magenta.Darkstar. Part of the lorebook is a "Summary" entry, which contains 681 tokens, activated on `Summary:`, and looked like this:
   
 ```
 Summary: she glanced at her love and smiles.
@@ -44,12 +44,12 @@ Description of how, feeling at peace, I walked toward the beach:
 I waited another couple of minutes, then started on a walk toward the highway and the beach. The air was peculiar, the way it just hung, motionless, drifting off the water, and the only sound was the faint hiss of little breakers running over rock jetties. There weren’t any cars on Highway 90, and only one streetlamp burned about 150 yards down the road. I stood on the corner in front of the condos and looked up at our place, the dark bedroom where Cheryl was sleeping, then walked out into the middle of the empty highway and crossed to the beach side where the sand was gritty under my shoes, then came back, looking all around, soaking up everything. With the lights out things seemed to have lost their power. It was like nothing was holding anything, the resistance was gone, that little pressure that’s always against you, obliging you, keeping you in place.
 ```
 
-I tried this out and compared the outputs to using the "Summary:" entry or no entry at all. It seemed to was happy with the results so shared this lorebook as an alternative. 
+I tried this out and compared the outputs to using the "Summary:" entry or no entry at all. I was happy with the results, so I shared this lorebook as an alternative. 
 
 I later added renamed that entry to "General Descriptor" and added entries for descriptions that focus on a specific sense.
 
 ## Optimizing The General Descriptor?
-However, I never thoroughly tested how to optimize this lorebook. Was over 600 tokens for the entry a bit much? Should I seperate the descriptions from each other? Where should I place the entry? etc.
+However, I never thoroughly tested how to optimize this lorebook. Were over 600 tokens for the entry a bit much? Should I seperate the descriptions from each other? Where should I place the entry? etc.
 
 If I was honest, I never even rigorously tested whether that lorebook worked as intended at all. By "rigorously " I mean, doing robust testing, not just looking at a few outputs, deciding "I feel like this looks better" and move on. Robust testing would mean:
 
@@ -69,3 +69,17 @@ So as a first step, I wanted to do through testing on whether my "General Descri
 I started with Euterpe.
 
 # Study 1a: Euterpe & The Descriptor
+## Method
+I used my own [Semi Blind Testing Template](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template) to demonstrate how it could be used to conduct studies like this.
+### Test Conditions
+I wanted to test the lorebook in a test environment that was:
+
+* Full Context
+* Somewhat unclean context. I wanted to be sure that the lorebook would be robust in environments that were less than ideal.
+
+The last point meant testing the lorebook among other suboptimal lorebook entry and in a story context that was not nonsensical, but not free of contradictions either. When I designed the study, I thought this was a good idea to achieve a utility lorebook that works robustly under many conditions.
+In retrospect, I am not so sure if this idea was not a bit dumb, but it is what I went with.
+
+However, if you are concerned about whether this invalidates the results presented here, keep in mind that _all_ test conditions started from the same slightly suboptimal context. If the output was worse because of the context, this effect was true for control conditions as well as for utility lorebooks. The utility lorebook would either increase quality or it would not regardless of the baseline of that quality.
+
+ maybe not ideal to see how robust it could be in a not perfectly clean context.
