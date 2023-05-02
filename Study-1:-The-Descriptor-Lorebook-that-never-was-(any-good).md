@@ -77,7 +77,7 @@ I wanted to test the lorebook in full context, at least somewhat close to a typi
 Here is how I built the context:
 I used the Mass Effect lorebook from the sharing channel in the NAI discord. This lorebook turned out to be further from a well-constructed lorebook than I expected. The entries seem to be mostly mindlessly copy-pasted from a wiki, many with token counts of 900+ and beyond. So I needed to make some adjustments along the way. Before every generation I checked the current context and if any new lorebook entries had been activated. If so I manually edited the entries to be below 150 tokens.
 
-I prompted fairly minimal with `[ Tags: Mass Effect; Genre: science fiction ]` in memory and the following text in the story window:
+I prompted fairly minimal with `[ Tags: Mass Effect; Genre: science fiction ]` in memory, a dinkus (`***`) positioned just before story and the following text in the story window:
 
 ```
 [ The Citadel, Presidium ]
@@ -98,9 +98,6 @@ The task would be to generate a description of Shepard thinking of his ship, the
 * Generation using `Description of Shepard thinking of the Normandy:` with no utility lorebook
 * Generation using `Summary: Shepard is thinking of the Normandy.` with no utility lorebook
 * Generation using `Description of Shepard thinking of the Normandy:` with my Descriptor lorebook
-* Generation using `Summary: Shepard is thinking of the Normandy.` with the `Summary:` entry[^1]
+* Generation using `Summary: Shepard is thinking of the Normandy.` with the `Summary:` entry<sup>[1](#myfootnote1)</sup>
 
-huh wtf[^1]
-
-[^1]: fff
-
+<i><a name="myfootnote1">1</a>: The `Summary:` entry was identical to the one from "Summaries, Sentiments, and Scenes" lorebook from Magenta.Darkstar, but had slightly different positioning. The insertion order was 200 with insertion position -1. This would cause it to be positioned just before the Dinkus. Pilot testing suggested that this might have a slight positive effect on the output quality. The Descriptor lorebook used the same placement.</i>
