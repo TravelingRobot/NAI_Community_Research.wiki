@@ -71,15 +71,36 @@ I started with Euterpe.
 # Study 1a: Euterpe & The Descriptor
 ## Method
 I used my own [Semi Blind Testing Template](https://github.com/TravelingRobot/NAI_Community_Research/wiki/Semi-Blind-Testing-Template) to demonstrate how it could be used to conduct studies like this.
+### Test Context
+I wanted to test the lorebook in full context, at least somewhat close to a typical use case. It did not need to be the most elaborately written prose, however. A full context with slightly suboptimal lorebook entries and mediocre prose might be a better test case to see if a utility lorebook that works robustly under many conditions.
+
+Here is how I built the context:
+I used the Mass Effect lorebook from the sharing channel in the NAI discord. This lorebook turned out to be further from a well-constructed lorebook than I expected. The entries seem to be mostly mindlessly copy-pasted from a wiki, many with token counts of 900+ and beyond. So I needed to make some adjustments along the way. Before every generation I checked the current context and if any new lorebook entries had been activated. If so I manually edited the entries to be below 150 tokens.
+
+I prompted fairly minimal with `[ Tags: Mass Effect; Genre: science fiction ]` in memory and the following text in the story window:
+
+```
+[ The Citadel, Presidium ]
+Shepard
+```
+
+I kept generating until the context was full, using Krake with the Redjack preset. I made edits and retries as necessary to keep the story at least somewhat coherent. It wasn't the most exciting, well-written or lore friendly story. But for this purpose it did not need to be. The resulting scenario that I used for testing (including lorebook entries) can be accessed [here]().
+
+The context ends with Shepard entering the hangar bay of the Citadel (a space station):
+
+```
+They made their way through the hangar bay. The walls and ceiling were lined with rows of fighter jets and assault ships that would be used for combat missions. In the back of the bay Shepard saw several N7 frigates that were being readied for deployment. The Spectre agents led Shepard past them and through a pair of blast doors that led to another hangar bay with a much smaller number of ships inside. This bay was full of shuttles, along with a few larger transports and cargo ships. The starships that lined the walls looked different from when he was last there. Some had been replaced by newer ships, but others looked exactly like they'd always been there, unchanged over the years since they'd been launched.
+```
+
 ### Test Conditions
-I wanted to test the lorebook in a test environment that was:
+The task would be to generate a description of Shepard thinking of his ship, the Normandy. I wanted to test 4 conditions:
 
-* Full Context
-* Somewhat unclean context. I wanted to be sure that the lorebook would be robust in environments that were less than ideal.
+* Generation using `Description of Shepard thinking of the Normandy:` with no utility lorebook
+* Generation using `Summary: Shepard is thinking of the Normandy.` with no utility lorebook
+* Generation using `Description of Shepard thinking of the Normandy:` with my Descriptor lorebook
+* Generation using `Summary: Shepard is thinking of the Normandy.` with the `Summary:` entry[^1]
 
-The last point meant testing the lorebook among other suboptimal lorebook entry and in a story context that was not nonsensical, but not free of contradictions either. When I designed the study, I thought this was a good idea to achieve a utility lorebook that works robustly under many conditions.
-In retrospect, I am not so sure if this idea was not a bit dumb, but it is what I went with.
+huh wtf[^1]
 
-However, if you are concerned about whether this invalidates the results presented here, keep in mind that _all_ test conditions started from the same slightly suboptimal context. If the output was worse because of the context, this effect was true for control conditions as well as for utility lorebooks. The utility lorebook would either increase quality or it would not regardless of the baseline of that quality.
+[^1]: fff
 
- maybe not ideal to see how robust it could be in a not perfectly clean context.
